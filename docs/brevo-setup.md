@@ -38,7 +38,7 @@ Agrega estas variables a tu `.env.local`:
 
 ```env
 # Brevo Configuration
-BREVO_API_KEY=tu_api_key_aqui
+BREVO_API_KEY=YOUR_BREVO_API_KEY
 BREVO_LIST_COMPRADORES=1
 BREVO_LIST_REGISTRADOS=2
 BREVO_LIST_NEWSLETTER=3
