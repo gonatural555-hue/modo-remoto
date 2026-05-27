@@ -23,7 +23,7 @@ export default function BlogSectionLinks({
         <Link
           key={section.slug}
           href={`/${locale}/blog/${section.slug}`}
-          className="inline-flex items-center px-4 py-2 text-sm font-medium text-text-primary border border-white/10 rounded-full hover:border-accent-gold/60 hover:text-accent-gold transition-colors duration-200"
+          className="inline-flex items-center rounded-full border border-black/15 bg-white px-4 py-2 text-sm font-medium text-black/75 transition-all duration-200 hover:-translate-y-0.5 hover:border-black/30 hover:text-black"
         >
           {section.title}
         </Link>

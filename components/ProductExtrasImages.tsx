@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import { useTranslations } from "@/components/i18n/LocaleProvider";
 
 type Props = {
   images: string[];
@@ -9,6 +10,7 @@ type Props = {
 
 export default function ProductExtrasImages({ images, title }: Props) {
   const [isOpen, setIsOpen] = useState(false);
+  const t = useTranslations();
 
   if (images.length === 0) return null;
 
@@ -19,7 +21,7 @@ export default function ProductExtrasImages({ images, title }: Props) {
         onClick={() => setIsOpen(!isOpen)}
         className="flex items-center justify-between w-full text-left mb-4"
       >
-        <h2 className="text-2xl font-bold text-gray-900">Technical Details</h2>
+        <h2 className="text-2xl font-bold text-gray-900">{t("productExtras.title")}</h2>
         <svg
           className={`w-6 h-6 text-gray-600 transition-transform ${
             isOpen ? "rotate-180" : ""
@@ -46,7 +48,9 @@ export default function ProductExtrasImages({ images, title }: Props) {
             >
               <img
                 src={img}
-                alt={`${title} - Detalle técnico ${index + 1}`}
+                alt={t("productExtras.imageAlt")
+                  .replace("{{title}}", title)
+                  .replace("{{index}}", String(index + 1))}
                 className="w-full h-full object-contain"
               />
             </div>

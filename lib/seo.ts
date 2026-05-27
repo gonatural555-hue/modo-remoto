@@ -4,8 +4,6 @@ import { defaultLocale, locales, type Locale } from "@/lib/i18n/config";
 const OG_LOCALES: Record<Locale, string> = {
   en: "en_US",
   es: "es_ES",
-  fr: "fr_FR",
-  it: "it_IT",
 };
 
 export const LEGAL_SLUGS: Record<
@@ -15,26 +13,18 @@ export const LEGAL_SLUGS: Record<
   privacy: {
     en: "privacy-policy",
     es: "politica-de-privacidad",
-    fr: "politique-de-confidentialite",
-    it: "informativa-sulla-privacy",
   },
   cookies: {
     en: "cookie-policy",
     es: "politica-de-cookies",
-    fr: "politique-de-cookies",
-    it: "informativa-sui-cookie",
   },
   terms: {
     en: "terms-and-conditions",
     es: "terminos-y-condiciones",
-    fr: "conditions-generales",
-    it: "termini-e-condizioni",
   },
   disclaimer: {
     en: "disclaimer",
     es: "descargo-de-responsabilidad",
-    fr: "avis-de-non-responsabilite",
-    it: "esclusione-di-responsabilita",
   },
 };
 
@@ -60,15 +50,14 @@ export function buildAlternates({
   locale: Locale;
   pathByLocale: Record<Locale, string>;
 }) {
+  const languages: Record<string, string> = {};
+  for (const l of locales) {
+    languages[l] = toAbsoluteUrl(pathByLocale[l]);
+  }
+  languages["x-default"] = toAbsoluteUrl(pathByLocale[defaultLocale]);
   return {
     canonical: toAbsoluteUrl(pathByLocale[locale]),
-    languages: {
-      en: toAbsoluteUrl(pathByLocale.en),
-      es: toAbsoluteUrl(pathByLocale.es),
-      fr: toAbsoluteUrl(pathByLocale.fr),
-      it: toAbsoluteUrl(pathByLocale.it),
-      "x-default": toAbsoluteUrl(pathByLocale[defaultLocale]),
-    },
+    languages,
   };
 }
 

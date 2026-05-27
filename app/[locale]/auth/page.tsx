@@ -4,13 +4,14 @@ import { useEffect, useState, Suspense } from "react";
 import { useSearchParams, useRouter } from "next/navigation";
 import Link from "next/link";
 import AuthForm from "@/components/AuthForm";
-import { useLocale } from "@/components/i18n/LocaleProvider";
+import { useLocale, useTranslations } from "@/components/i18n/LocaleProvider";
 import { useUser } from "@/context/UserContext";
 
 function AuthPageContent() {
   const searchParams = useSearchParams();
   const router = useRouter();
   const locale = useLocale();
+  const t = useTranslations();
   const { isLoggedIn } = useUser();
   const [mounted, setMounted] = useState(false);
   
@@ -30,7 +31,7 @@ function AuthPageContent() {
   if (!mounted) {
     return (
       <main className="min-h-[100dvh] bg-dark-base flex items-center justify-center px-4">
-        <div className="text-text-muted">Cargando...</div>
+        <div className="text-text-muted">{t("authPage.loading")}</div>
       </main>
     );
   }
@@ -60,7 +61,7 @@ function AuthPageContent() {
               d="M15 19l-7-7 7-7"
             />
           </svg>
-          Volver
+          {t("authPage.back")}
         </Link>
 
         {/* Auth Form Container */}
@@ -77,7 +78,7 @@ export default function AuthPage() {
     <Suspense
       fallback={
         <main className="min-h-[100dvh] bg-dark-base flex items-center justify-center px-4">
-          <div className="text-text-muted">Cargando...</div>
+          <div className="text-text-muted">...</div>
         </main>
       }
     >

@@ -17,6 +17,39 @@ export type BlogSection = {
 
 export const blogSections: BlogSection[] = [
   {
+    title: "Empresa / Corporate",
+    slug: "empresa",
+    image: "/assets/images/blog/corporate-trust-cover.png",
+    seoTitle:
+      "Web corporativa, ecommerce y contenido: artículos para marcas serias",
+    description:
+      "Ideas sobre diseño web empresarial, ecommerce, blogs y presencia digital con foco en confianza, claridad y conversión.",
+    manifesto: [
+      "Esta sección agrupa artículos pensados para empresas y marcas que necesitan una web alineada con su estándar.",
+      "No es teoría suelta: es sobre estructura, mensaje, diseño y cómo la experiencia digital prepara ventas y reputación.",
+      "",
+      "Desde la primera impresión hasta el detalle del checkout, la idea es orden, honestidad y coherencia con lo que vendes.",
+    ],
+    subtopics: [
+      { label: "Web corporativa", slug: "web-corporativa" },
+      { label: "Ecommerce", slug: "ecommerce" },
+      { label: "Contenido y blog", slug: "contenido-blog" },
+      { label: "Posicionamiento", slug: "posicionamiento" },
+    ],
+    postSlugs: [
+      "web-vendedor-digital",
+      "pagina-web-barata-sale-cara",
+      "ecommerce-subir-productos-esperar-ventas",
+      "que-necesita-un-ecommerce-para-vender",
+      "blog-que-atrae-clientes",
+      "web-corporativa-confianza",
+      "negocios-sobreviviran-proxima-decada",
+      "your-website-is-part-of-your-reputation",
+      "modern-businesses-need-modern-systems",
+    ],
+    relatedProductIds: [],
+  },
+  {
     title: "Salir sin complicarse",
     slug: "outdoor-facil",
     image: "/assets/images/blog/banner01.webp",
@@ -42,19 +75,6 @@ export const blogSections: BlogSection[] = [
       { label: "Pesca recreativa", slug: "pesca-recreativa" },
       { label: "Snorkel y diving en familia", slug: "snorkel-diving-familia" },
       { label: "Actividades tranquilas", slug: "actividades-tranquilas" },
-    ],
-    postSlugs: [
-      "salir-sin-complicarse",
-      "trekking-facil-espana",
-      "trekking-facil-francia",
-      "trekking-facil-italia",
-      "camping-fin-de-semana-basico",
-      "camping-fin-de-semana-relax",
-      "no-mires-para-arriba",
-      "apps-camping-fin-de-semana",
-      "pesca-recreativa-apps-equipo",
-      "snorkel-diving-familia-europa",
-      "snorkel-familia-equipo-errores"
     ],
     relatedProductIds: [],
   },

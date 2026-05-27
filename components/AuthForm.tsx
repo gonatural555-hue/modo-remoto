@@ -3,7 +3,7 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import { useUser } from "@/context/UserContext";
 import { useRouter } from "next/navigation";
-import { useLocale } from "@/components/i18n/LocaleProvider";
+import { useLocale, useTranslations } from "@/components/i18n/LocaleProvider";
 
 type Tab = "login" | "register";
 
@@ -17,6 +17,7 @@ export default function AuthForm({ initialTab = "login", onSuccess, isPage = fal
   const { login, register } = useUser();
   const router = useRouter();
   const locale = useLocale();
+  const t = useTranslations();
   const [activeTab, setActiveTab] = useState<Tab>(initialTab);
   const [name, setName] = useState("");
   const [email, setEmail] = useState("");
@@ -34,10 +35,10 @@ export default function AuthForm({ initialTab = "login", onSuccess, isPage = fal
 
   const subtitle = useMemo(() => {
     if (activeTab === "login") {
-      return "Accedé a tu cuenta para ver pedidos y guardar datos";
+      return t("authForm.subtitle.login");
     }
-    return "Creá tu cuenta para acelerar futuras compras";
-  }, [activeTab]);
+    return t("authForm.subtitle.register");
+  }, [activeTab, t]);
 
   const handleInputFocus = (inputRef: React.RefObject<HTMLInputElement | null>) => {
     if (inputRef.current && isPage) {
@@ -90,7 +91,7 @@ export default function AuthForm({ initialTab = "login", onSuccess, isPage = fal
               ].join(" ")}
               aria-pressed={isActive}
             >
-              {tab === "login" ? "Iniciar sesión" : "Crear cuenta"}
+              {tab === "login" ? t("authForm.tabs.login") : t("authForm.tabs.register")}
             </button>
           );
         })}
@@ -98,7 +99,7 @@ export default function AuthForm({ initialTab = "login", onSuccess, isPage = fal
 
       <div className="mt-6 space-y-2">
         <h2 className="text-2xl font-semibold text-text-primary">
-          {activeTab === "login" ? "Bienvenido de nuevo" : "Creá tu cuenta"}
+          {activeTab === "login" ? t("authForm.heading.login") : t("authForm.heading.register")}
         </h2>
         <p className="text-sm text-text-muted">{subtitle}</p>
       </div>
@@ -107,7 +108,7 @@ export default function AuthForm({ initialTab = "login", onSuccess, isPage = fal
         {activeTab === "register" && (
           <div className="space-y-2">
             <label className="text-xs font-semibold uppercase tracking-[0.12em] text-text-muted">
-              Nombre
+              {t("authForm.fields.name")}
             </label>
             <input
               ref={nameInputRef}
@@ -116,7 +117,7 @@ export default function AuthForm({ initialTab = "login", onSuccess, isPage = fal
               onFocus={() => handleInputFocus(nameInputRef)}
               type="text"
               className="w-full rounded-xl border border-white/10 bg-dark-surface/70 px-3 sm:px-4 py-3 text-sm text-text-primary placeholder:text-text-muted/70 focus:border-accent-gold/60 focus:outline-none"
-              placeholder="Tu nombre"
+              placeholder={t("authForm.placeholders.name")}
               required
             />
           </div>
@@ -124,7 +125,7 @@ export default function AuthForm({ initialTab = "login", onSuccess, isPage = fal
 
         <div className="space-y-2">
           <label className="text-xs font-semibold uppercase tracking-[0.12em] text-text-muted">
-            Email
+            {t("authForm.fields.email")}
           </label>
           <input
             ref={emailInputRef}
@@ -133,14 +134,14 @@ export default function AuthForm({ initialTab = "login", onSuccess, isPage = fal
             onFocus={() => handleInputFocus(emailInputRef)}
             type="email"
             className="w-full rounded-xl border border-white/10 bg-dark-surface/70 px-3 sm:px-4 py-3 text-sm text-text-primary placeholder:text-text-muted/70 focus:border-accent-gold/60 focus:outline-none"
-            placeholder="tuemail@email.com"
+            placeholder={t("authForm.placeholders.email")}
             required
           />
         </div>
 
         <div className="space-y-2">
           <label className="text-xs font-semibold uppercase tracking-[0.12em] text-text-muted">
-            Contraseña
+            {t("authForm.fields.password")}
           </label>
           <input
             ref={passwordInputRef}
@@ -158,7 +159,7 @@ export default function AuthForm({ initialTab = "login", onSuccess, isPage = fal
           type="submit"
           className="w-full rounded-xl bg-text-primary px-4 py-3 text-sm font-semibold text-dark-base transition-colors duration-200 ease-out hover:bg-white"
         >
-          {activeTab === "login" ? "Iniciar sesión" : "Crear cuenta"}
+          {activeTab === "login" ? t("authForm.actions.login") : t("authForm.actions.register")}
         </button>
       </form>
     </div>

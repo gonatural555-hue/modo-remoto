@@ -15,9 +15,9 @@ type BlogGridProps = {
 
 export default function BlogGrid({ posts, ctaLabel }: BlogGridProps) {
   return (
-    <section className="py-16 md:py-20">
-      <div className="max-w-7xl mx-auto px-6 sm:px-10 lg:px-16">
-        <div className="grid gap-8 md:gap-10 md:grid-cols-2 lg:grid-cols-3">
+    <section className="pb-16 md:pb-20">
+      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div className="grid gap-6 md:grid-cols-2 md:gap-8 lg:grid-cols-3">
           {posts.map((post) => (
             <PostCard
               key={post.href}

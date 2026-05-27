@@ -1,4 +1,7 @@
+"use client";
+
 import Link from "next/link";
+import { useTranslations } from "@/components/i18n/LocaleProvider";
 
 export interface BreadcrumbItem {
   label: string;
@@ -10,8 +13,9 @@ type Props = {
 };
 
 export default function Breadcrumbs({ items }: Props) {
+  const t = useTranslations();
   return (
-    <nav aria-label="Breadcrumb" className="mb-4">
+    <nav aria-label={t("common.a11y.breadcrumb")} className="mb-4">
       <ol className="flex flex-wrap items-center gap-2 text-sm text-white">
         {items.map((item, index) => {
           const isLast = index === items.length - 1;

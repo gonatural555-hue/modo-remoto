@@ -22,8 +22,6 @@ export async function generateMetadata({
     pathByLocale: {
       en: "/en/blog/outdoor-facil",
       es: "/es/blog/outdoor-facil",
-      fr: "/fr/blog/outdoor-facil",
-      it: "/it/blog/outdoor-facil",
     },
     ogImage: section?.image,
   });
@@ -70,6 +68,9 @@ export default async function BlogOutdoorFacilPage({
       locale={locale}
       posts={posts}
       backLabel={messages.common.backToJournal}
+      sectionEyebrow={messages.blog.categoryPage.eyebrow}
+      subtopicsSrTitle={messages.blog.categoryPage.subtopicsSr}
+      postsSrTitle={messages.blog.categoryPage.postsSr}
     />
   );
 }

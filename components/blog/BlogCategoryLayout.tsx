@@ -6,6 +6,9 @@ type BlogCategoryLayoutProps = {
   locale: string;
   posts: { href: string; title: string; excerpt: string }[];
   backLabel: string;
+  sectionEyebrow: string;
+  subtopicsSrTitle: string;
+  postsSrTitle: string;
 };
 
 export default function BlogCategoryLayout({
@@ -13,13 +16,16 @@ export default function BlogCategoryLayout({
   locale,
   posts,
   backLabel,
+  sectionEyebrow,
+  subtopicsSrTitle,
+  postsSrTitle,
 }: BlogCategoryLayoutProps) {
   return (
     <main className="bg-dark-base">
       <section className="py-12 md:py-16">
         <div className="max-w-4xl mx-auto px-6 sm:px-10 lg:px-16">
           <p className="text-xs uppercase tracking-[0.3em] text-text-muted">
-            Blog
+            {sectionEyebrow}
           </p>
           <h1 className="mt-4 text-3xl md:text-4xl font-semibold text-text-primary">
             {section.title}
@@ -65,7 +71,7 @@ export default function BlogCategoryLayout({
 
       <section className="pb-16 md:pb-20">
         <div className="max-w-4xl mx-auto px-6 sm:px-10 lg:px-16">
-          <h2 className="sr-only">Posts</h2>
+          <h2 className="sr-only">{postsSrTitle}</h2>
           <div className="space-y-4">
             {posts.map((post) => (
               <Link

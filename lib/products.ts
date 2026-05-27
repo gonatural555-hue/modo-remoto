@@ -75,30 +75,8 @@ const PRODUCTS: Product[] = [
           "Includes individual carry bag",
         ],
       },
-      fr: {
-        title: "Canne à pêche télescopique en carbone ultralégère",
-        description:
-          "Canne télescopique ultralégère pour le spinning et le casting, fabriquée en fibre de carbone haute résistance. Pensée pour les pêcheurs qui recherchent sensibilité, puissance et portabilité dans un seul ensemble.",
-        features: [
-          "Fibre de carbone puissante, sensible et légère",
-          "Porte-moulinet renforcé antidérapant",
-          "Anneaux de guidage en céramique de haute qualité",
-          "Design télescopique compact et portable",
-          "Housse de transport individuelle incluse",
-        ],
-      },
-      it: {
-        title: "Canna da pesca telescopica in carbonio ultraleggera",
-        description:
-          "Canna telescopica ultraleggera per spinning e casting, realizzata in fibra di carbonio ad alta resistenza. Pensata per chi cerca sensibilità, potenza e portabilità in un unico attrezzo.",
-        features: [
-          "Fibra di carbonio potente, sensibile e leggera",
-          "Porta-mulinello rinforzato antiscivolo",
-          "Anelli guida in ceramica di alta qualità",
-          "Design telescopico compatto e portatile",
-          "Borsa di trasporto individuale inclusa",
-        ],
-      },
+
+
     },
   },
   {
@@ -143,30 +121,8 @@ const PRODUCTS: Product[] = [
           "Acabados premium",
         ],
       },
-      fr: {
-        title: "Canne UL/L en carbone plein pour truite",
-        description:
-          "Canne ultralégère conçue pour la pêche à la truite, avec une sensibilité maximale pour les techniques finesse et les petits leurres.",
-        features: [
-          "Blank en carbone plein très sensible",
-          "Pointe UL/L flexible et précise",
-          "Poids ultraléger et équilibré",
-          "Anneaux SIC résistants",
-          "Finitions premium",
-        ],
-      },
-      it: {
-        title: "Canna UL/L in carbonio pieno per trota",
-        description:
-          "Canna ultraleggera progettata per la pesca alla trota, con massima sensibilità per tecniche finesse e piccoli artificiali.",
-        features: [
-          "Blank in carbonio pieno ad alta sensibilità",
-          "Cimino UL/L flessibile e preciso",
-          "Peso ultraleggero e bilanciato",
-          "Anelli SIC resistenti",
-          "Finiture premium",
-        ],
-      },
+
+
     },
   },
   // ===== FISHING EQUIPMENT =====
@@ -212,30 +168,8 @@ const PRODUCTS: Product[] = [
           "Mango ergonómico antideslizante",
         ],
       },
-      fr: {
-        title: "Pince de pêche multifonction avec coupe-fil",
-        description:
-          "Outil compact et multifonction pour couper la ligne, retirer les hameçons et manipuler le poisson en sécurité. Idéal en eau douce et salée.",
-        features: [
-          "Coupe-fil intégré",
-          "Pointe dentée pour extraction d’hameçons profonds",
-          "Système de verrouillage de sécurité",
-          "Mâchoire à ressort assisté",
-          "Poignée ergonomique antidérapante",
-        ],
-      },
-      it: {
-        title: "Pinza da pesca multifunzione con tagliafilo",
-        description:
-          "Strumento compatto e multifunzione per tagliare la lenza, rimuovere ami e maneggiare il pesce in sicurezza. Ideale per acqua dolce e salata.",
-        features: [
-          "Tagliafilo integrato",
-          "Punta dentellata per estrazione profonda degli ami",
-          "Sistema di blocco di sicurezza",
-          "Morsa con molla assistita",
-          "Impugnatura ergonomica antiscivolo",
-        ],
-      },
+
+
     },
   },
   {
@@ -280,30 +214,8 @@ const PRODUCTS: Product[] = [
           "Bobina de aluminio mecanizado",
         ],
       },
-      fr: {
-        title: "Moulinet spinning BEARKING BKT",
-        description:
-          "Moulinet robuste conçu pour la pêche en eau douce et salée. Fluide, durable et avec une forte capacité de frein.",
-        features: [
-          "Frein max jusqu’à 18 kg",
-          "11 roulements en acier inoxydable",
-          "Rapport de transmission 5,2:1",
-          "Corps métallique résistant à l’eau",
-          "Bobine en aluminium usiné",
-        ],
-      },
-      it: {
-        title: "Mulinello spinning BEARKING BKT",
-        description:
-          "Mulinello robusto per pesca in acqua dolce e salata. Scorrevole, durevole e con alta capacità di frizione.",
-        features: [
-          "Freno massimo fino a 18 kg",
-          "11 cuscinetti in acciaio inox",
-          "Rapporto di trasmissione 5,2:1",
-          "Corpo metallico resistente all’acqua",
-          "Bobina in alluminio lavorato",
-        ],
-      },
+
+
     },
     variants: {
       type: "series",
@@ -358,28 +270,8 @@ const PRODUCTS: Product[] = [
           "Diseño outdoor",
         ],
       },
-      fr: {
-        title: "Masque de ski photochromique KAPVOE pour l’outdoor",
-        description:
-          "Masque de ski KAPVOE avec verres photochromiques, protection UV400 et traitement antibuée, idéal en conditions de lumière variables.",
-        features: [
-          "Verres photochromiques",
-          "Protection UV400",
-          "Traitement antibuée",
-          "Design outdoor",
-        ],
-      },
-      it: {
-        title: "Maschera da sci fotocromatica KAPVOE per outdoor",
-        description:
-          "Maschera da sci KAPVOE con lenti fotocromatiche, protezione UV400 e trattamento antiappannamento, ideale con luce variabile.",
-        features: [
-          "Lenti fotocromatiche",
-          "Protezione UV400",
-          "Trattamento antiappannamento",
-          "Design outdoor",
-        ],
-      },
+
+
     },
     variants: {
       type: "model",
@@ -435,28 +327,8 @@ const PRODUCTS: Product[] = [
           "Snow ready",
         ],
       },
-      fr: {
-        title: "Parka militaire à capuche pour homme — Outdoor & neige",
-        description:
-          "Parka technique style militaire avec capuche, conçue pour le froid, la neige et l’outdoor. Coupe-vent, chaude et robuste.",
-        features: [
-          "Isolation thermique",
-          "Capuche intégrée",
-          "Coupe-vent",
-          "Prête pour la neige",
-        ],
-      },
-      it: {
-        title: "Parka militare con cappuccio da uomo — Outdoor & neve",
-        description:
-          "Parka tecnica stile militare con cappuccio, pensata per freddo, neve e uso outdoor. Antivento, calda e robusta.",
-        features: [
-          "Isolamento termico",
-          "Cappuccio integrato",
-          "Antivento",
-          "Pronta per la neve",
-        ],
-      },
+
+
     },
     variants: [
       {
@@ -526,28 +398,8 @@ const PRODUCTS: Product[] = [
           "Snow ready",
         ],
       },
-      fr: {
-        title: "Veste en laine imperméable JNLN — Unisexe, thermique et coupe-vent",
-        description:
-          "Veste thermique, imperméable et coupe-vent, pensée pour l’outdoor et le froid avec protection réelle contre neige et vent.",
-        features: [
-          "Isolation thermique",
-          "Capuche intégrée",
-          "Coupe-vent",
-          "Prête pour la neige",
-        ],
-      },
-      it: {
-        title: "Giacca in lana impermeabile JNLN — Unisex termica antivento",
-        description:
-          "Giacca termica impermeabile e antivento, pensata per outdoor e clima freddo con protezione reale da neve e vento.",
-        features: [
-          "Isolamento termico",
-          "Cappuccio integrato",
-          "Antivento",
-          "Pronta per la neve",
-        ],
-      },
+
+
     },
     variants: [
       {
@@ -618,28 +470,8 @@ const PRODUCTS: Product[] = [
           "Snow ready",
         ],
       },
-      fr: {
-        title: "Veste en laine d’hiver thermique avec capuche",
-        description:
-          "Veste thermique en laine avec capuche, conçue pour l’hiver, l’outdoor et la neige. Chaleur douce et protection contre le froid et le vent.",
-        features: [
-          "Isolation thermique",
-          "Capuche intégrée",
-          "Coupe-vent",
-          "Prête pour la neige",
-        ],
-      },
-      it: {
-        title: "Giacca in lana invernale termica con cappuccio",
-        description:
-          "Giacca termica in lana con cappuccio, progettata per inverno, outdoor e neve. Calore morbido con protezione da freddo e vento.",
-        features: [
-          "Isolamento termico",
-          "Cappuccio integrato",
-          "Antivento",
-          "Pronta per la neve",
-        ],
-      },
+
+
     },
     variants: [
       {
@@ -708,28 +540,8 @@ const PRODUCTS: Product[] = [
           "Snow ready",
         ],
       },
-      fr: {
-        title: "Veste en laine d’hiver",
-        description:
-          "Veste thermique en laine pour l’hiver, pensée pour l’outdoor et la neige avec chaleur et confort.",
-        features: [
-          "Isolation thermique",
-          "Capuche intégrée",
-          "Coupe-vent",
-          "Prête pour la neige",
-        ],
-      },
-      it: {
-        title: "Giacca in lana invernale",
-        description:
-          "Giacca termica in lana per l’inverno, pensata per outdoor e neve con calore e comfort.",
-        features: [
-          "Isolamento termico",
-          "Cappuccio integrato",
-          "Antivento",
-          "Pronta per la neve",
-        ],
-      },
+
+
     },
     variants: [
       {
@@ -794,26 +606,8 @@ const PRODUCTS: Product[] = [
           "Uso outdoor y ciclismo",
         ],
       },
-      fr: {
-        title: "Lunettes de soleil Kapvoe UV400 pour VTT",
-        description:
-          "Lunettes sport UV400 pour VTT et route avec monture TR90 ultralégère, idéales pour l’outdoor et le cyclisme.",
-        features: [
-          "Protection UV400",
-          "Monture TR90 ultralégère",
-          "Usage outdoor et cyclisme",
-        ],
-      },
-      it: {
-        title: "Occhiali da sole Kapvoe UV400 per MTB",
-        description:
-          "Occhiali sportivi UV400 per MTB e strada con montatura TR90 ultraleggera, ideali per outdoor e ciclismo.",
-        features: [
-          "Protezione UV400",
-          "Montatura TR90 ultraleggera",
-          "Uso outdoor e ciclismo",
-        ],
-      },
+
+
     },
     variants: {
       type: "model",
@@ -871,26 +665,8 @@ const PRODUCTS: Product[] = [
           "Montura ligera",
         ],
       },
-      fr: {
-        title: "Lunettes de soleil photochromiques Kapvoe pour cyclisme (UV400)",
-        description:
-          "Lunettes photochromiques UV400 pour le cyclisme, avec ajustement confortable et verres adaptatifs.",
-        features: [
-          "Verre photochromique",
-          "Protection UV400",
-          "Monture légère",
-        ],
-      },
-      it: {
-        title: "Occhiali da sole fotocromatici Kapvoe per ciclismo (UV400)",
-        description:
-          "Occhiali fotocromatici UV400 per ciclismo con vestibilità comoda e lenti adattive per uso outdoor.",
-        features: [
-          "Lente fotocromatica",
-          "Protezione UV400",
-          "Montatura leggera",
-        ],
-      },
+
+
     },
     variants: {
       type: "model",
@@ -945,26 +721,8 @@ const PRODUCTS: Product[] = [
           "Uso outdoor",
         ],
       },
-      fr: {
-        title: "Masque facial thermique d’hiver ROCKBROS",
-        description:
-          "Masque thermique pour l’hiver, usage outdoor et cyclisme avec protection contre le froid et le vent.",
-        features: [
-          "Protection contre le froid",
-          "Taille unique",
-          "Usage outdoor",
-        ],
-      },
-      it: {
-        title: "Maschera facciale termica invernale ROCKBROS",
-        description:
-          "Maschera termica invernale per outdoor e ciclismo con protezione da freddo e vento.",
-        features: [
-          "Protezione dal freddo",
-          "Taglia unica",
-          "Uso outdoor",
-        ],
-      },
+
+
     },
   },
   {
@@ -1003,26 +761,8 @@ const PRODUCTS: Product[] = [
           "Uso ciclismo / outdoor",
         ],
       },
-      fr: {
-        title: "Masque polaire thermique ROCKBROS pour cyclisme",
-        description:
-          "Masque polaire thermique pour le cyclisme et l’outdoor, taille unique, coloris noir (YDWB001).",
-        features: [
-          "Taille unique",
-          "Couleur noire",
-          "Usage cyclisme / outdoor",
-        ],
-      },
-      it: {
-        title: "Maschera termica in pile ROCKBROS per ciclismo",
-        description:
-          "Maschera termica in pile per ciclismo e outdoor, taglia unica, colore nero (YDWB001).",
-        features: [
-          "Taglia unica",
-          "Colore nero",
-          "Uso ciclismo / outdoor",
-        ],
-      },
+
+
     },
   },
   {
@@ -1061,26 +801,8 @@ const PRODUCTS: Product[] = [
           "Uso MTB / ruta",
         ],
       },
-      fr: {
-        title: "Gants de cyclisme ROCKBROS mi-doigts antidérapants",
-        description:
-          "Gants mi-doigts pour l’été, antidérapants, idéaux pour VTT et route.",
-        features: [
-          "Mi-doigts",
-          "Antidérapants",
-          "Usage VTT / route",
-        ],
-      },
-      it: {
-        title: "Guanti da ciclismo ROCKBROS a mezzo dito antiscivolo",
-        description:
-          "Guanti da ciclismo a mezzo dito per l’estate, antiscivolo, ideali per MTB e strada.",
-        features: [
-          "Mezzo dito",
-          "Antiscivolo",
-          "Uso MTB / strada",
-        ],
-      },
+
+
     },
     variants: [
       {
@@ -1150,30 +872,8 @@ const PRODUCTS: Product[] = [
           "Recargable USB",
         ],
       },
-      fr: {
-        title: "Feu arrière vélo ROCKBROS USB — IPX6 / IPX7",
-        description:
-          "Feu arrière compact et étanche pour le cyclisme de nuit et la pluie.",
-        features: [
-          "Haute visibilité",
-          "Plusieurs modes d’éclairage",
-          "Résistant à l’eau",
-          "Compact",
-          "Rechargeable USB",
-        ],
-      },
-      it: {
-        title: "Luce posteriore bici ROCKBROS USB — IPX6 / IPX7",
-        description:
-          "Luce posteriore compatta e impermeabile per ciclismo notturno e pioggia.",
-        features: [
-          "Alta visibilità",
-          "Modalità di illuminazione multiple",
-          "Resistente all’acqua",
-          "Compatta",
-          "Ricaricabile USB",
-        ],
-      },
+
+
     },
   },
   {
@@ -1218,30 +918,8 @@ const PRODUCTS: Product[] = [
           "Recarga USB-C",
         ],
       },
-      fr: {
-        title: "Feu arrière ROCKBROS avec capteur de freinage intelligent (USB-C)",
-        description:
-          "Feu arrière intelligent avec capteur de freinage automatique pour une sécurité maximale.",
-        features: [
-          "Capteur de freinage automatique",
-          "Augmente l’intensité au freinage",
-          "Corps en aluminium",
-          "Étanche",
-          "Recharge USB-C",
-        ],
-      },
-      it: {
-        title: "Luce posteriore ROCKBROS con sensore di frenata intelligente (USB-C)",
-        description:
-          "Luce posteriore intelligente con sensore di frenata automatico per massima sicurezza.",
-        features: [
-          "Sensore di frenata automatico",
-          "Aumenta l’intensità in frenata",
-          "Corpo in alluminio",
-          "Impermeabile",
-          "Ricarica USB-C",
-        ],
-      },
+
+
     },
   },
   {
@@ -1286,30 +964,8 @@ const PRODUCTS: Product[] = [
           "Compatible con bicicletas, motos y balones",
         ],
       },
-      fr: {
-        title: "Mini compresseur électrique ROCKBROS 150 PSI",
-        description:
-          "Mini compresseur électrique portable pour vélo avec pression numérique jusqu’à 150 PSI.",
-        features: [
-          "Écran LED numérique",
-          "Pression jusqu’à 150 PSI",
-          "Rechargeable USB",
-          "Compact et portable",
-          "Compatible vélos, motos et ballons",
-        ],
-      },
-      it: {
-        title: "Mini compressore elettrico ROCKBROS 150 PSI",
-        description:
-          "Mini compressore elettrico portatile per bici con pressione digitale fino a 150 PSI.",
-        features: [
-          "Display LED digitale",
-          "Pressione fino a 150 PSI",
-          "Ricaricabile via USB",
-          "Compatto e portatile",
-          "Compatibile con bici, moto e palloni",
-        ],
-      },
+
+
     },
   },
   {
@@ -1350,28 +1006,8 @@ const PRODUCTS: Product[] = [
           "Ideal para MTB y ruta",
         ],
       },
-      fr: {
-        title: "Pantalon de cyclisme d’hiver ROCKBROS avec rembourrage 3D",
-        description:
-          "Pantalon de cyclisme thermique avec rembourrage 3D pour l’hiver.",
-        features: [
-          "Rembourrage 3D",
-          "Thermique pour l’hiver",
-          "Design ergonomique",
-          "Idéal VTT et route",
-        ],
-      },
-      it: {
-        title: "Pantaloni ciclismo invernali ROCKBROS con imbottitura 3D",
-        description:
-          "Pantaloni termici da ciclismo con imbottitura 3D per l’inverno.",
-        features: [
-          "Imbottitura 3D",
-          "Termici per l’inverno",
-          "Design ergonomico",
-          "Ideali per MTB e strada",
-        ],
-      },
+
+
     },
     variants: {
       type: "size",
@@ -1425,28 +1061,8 @@ const PRODUCTS: Product[] = [
           "Diseño deportivo",
         ],
       },
-      fr: {
-        title: "Veste thermique de cyclisme d’hiver ROCKBROS",
-        description:
-          "Veste thermique coupe-vent pour le cyclisme en hiver.",
-        features: [
-          "Coupe-vent",
-          "Thermique",
-          "Respirante",
-          "Design sportif",
-        ],
-      },
-      it: {
-        title: "Giacca termica invernale ROCKBROS per ciclismo",
-        description:
-          "Giacca termica antivento per il ciclismo invernale.",
-        features: [
-          "Antivento",
-          "Termica",
-          "Traspirante",
-          "Design sportivo",
-        ],
-      },
+
+
     },
     variants: {
       type: "size",
@@ -1507,44 +1123,8 @@ const PRODUCTS: Product[] = [
           "Comodidad pensada para largas distancias",
         ],
       },
-      fr: {
-        title: "Chaussures de Cyclisme Haute Performance — Route et VTT",
-        description:
-          "Chaussures de cyclisme conçues pour offrir un transfert de puissance optimal, un maintien précis et un confort durable.",
-        shortDescription:
-          "Chaussures de cyclisme pour un transfert de puissance efficace et un confort durable.",
-        longDescription: [
-          "Conçues pour les cyclistes exigeants, ces chaussures allient légèreté, respirabilité et rigidité pour maximiser l’efficacité sur route comme en VTT.",
-          "La tige perforée assure une ventilation constante, tandis que la semelle rigide optimise chaque coup de pédale.",
-          "Un choix polyvalent pour les longues sorties et les terrains variés.",
-        ],
-        features: [
-          "Tige perforée légère et respirante",
-          "Semelle rigide pour un transfert de puissance optimal",
-          "Système de serrage précis",
-          "Compatibles route et VTT",
-          "Confort longue durée",
-        ],
-      },
-      it: {
-        title: "Scarpe da Ciclismo ad Alte Prestazioni — Strada e MTB",
-        description:
-          "Scarpe da ciclismo progettate per offrire efficienza, comfort e controllo su strada e fuoristrada.",
-        shortDescription:
-          "Scarpe da ciclismo per efficienza e comfort costante su strada e MTB.",
-        longDescription: [
-          "Queste scarpe da ciclismo ad alte prestazioni sono pensate per ciclisti che ricercano un equilibrio perfetto tra rigidità, leggerezza e comfort.",
-          "La tomaia perforata garantisce una ventilazione continua, mentre la suola rigida assicura un’efficace trasmissione della potenza.",
-          "Adatte sia alla strada che al MTB, sono ideali per uscite lunghe e impegnative.",
-        ],
-        features: [
-          "Tomaia perforata e traspirante",
-          "Suola rigida per massima efficienza",
-          "Sistema di chiusura sicuro e preciso",
-          "Compatibili con configurazioni strada e MTB",
-          "Comfort progettato per lunghe distanze",
-        ],
-      },
+
+
     },
     variants: [
       {
@@ -1616,43 +1196,8 @@ const PRODUCTS: Product[] = [
           "Diseño minimalista",
         ],
       },
-      fr: {
-        title: "Chaussures de Cyclisme Haute Performance",
-        description:
-          "Chaussures de cyclisme conçues pour la vitesse, l’efficacité et le confort longue distance. Livraison gratuite incluse.",
-        shortDescription:
-          "Chaussures de cyclisme conçues pour la vitesse, l’efficacité et le confort longue distance.",
-        longDescription: [
-          "Conçues pour les cyclistes axés sur la performance, ces chaussures offrent une excellente transmission de puissance grâce à leur semelle rigide et une respirabilité optimale via une tige perforée.",
-          "Parfaites pour l’entraînement et la route, elles allient confort, maintien et design épuré.",
-        ],
-        features: [
-          "Tige perforée respirante",
-          "Semelle rigide haute performance",
-          "Système de serrage précis",
-          "Ajustement orienté route",
-          "Design minimal et moderne",
-        ],
-      },
-      it: {
-        title: "Scarpe da Ciclismo ad Alte Prestazioni",
-        description:
-          "Scarpe da ciclismo progettate per velocità, efficienza e comfort su lunghe distanze. Spedizione gratuita inclusa.",
-        shortDescription:
-          "Scarpe da ciclismo progettate per velocità, efficienza e comfort su lunghe distanze.",
-        longDescription: [
-          "Queste scarpe da ciclismo ad alte prestazioni sono pensate per ciclisti che cercano una trasmissione di potenza efficace e una calzata stabile.",
-          "La tomaia perforata migliora la ventilazione, mentre la suola rigida garantisce prestazioni costanti.",
-          "Ideali per ciclismo su strada e allenamento intenso.",
-        ],
-        features: [
-          "Tomaia perforata e traspirante",
-          "Suola rigida per massima efficienza",
-          "Sistema di chiusura sicuro",
-          "Fit orientato alla strada",
-          "Design essenziale",
-        ],
-      },
+
+
     },
     variants: [
       {
@@ -1730,43 +1275,8 @@ const PRODUCTS: Product[] = [
           "Diseño limpio y moderno",
         ],
       },
-      fr: {
-        title: "Chaussures de Cyclisme Performance",
-        description:
-          "Chaussures de cyclisme polyvalentes offrant efficacité, respirabilité et confort longue durée. Livraison gratuite incluse.",
-        shortDescription:
-          "Chaussures de cyclisme polyvalentes offrant efficacité, respirabilité et confort longue durée.",
-        longDescription: [
-          "Conçues pour les cyclistes à la recherche d’un équilibre entre performance et confort, ces chaussures disposent d’une tige respirante et d’une semelle rigide favorisant une transmission de puissance optimale.",
-          "Adaptées à l’entraînement comme aux sorties prolongées.",
-        ],
-        features: [
-          "Tige respirante perforée",
-          "Semelle rigide haute efficacité",
-          "Système de serrage précis",
-          "Ajustement confortable et performant",
-          "Design moderne et épuré",
-        ],
-      },
-      it: {
-        title: "Scarpe da Ciclismo Performance",
-        description:
-          "Scarpe da ciclismo versatili progettate per efficienza, traspirabilità e comfort prolungato. Spedizione gratuita inclusa.",
-        shortDescription:
-          "Scarpe da ciclismo versatili progettate per efficienza, traspirabilità e comfort prolungato.",
-        longDescription: [
-          "Queste scarpe da ciclismo offrono un equilibrio ideale tra comfort e prestazioni.",
-          "La tomaia perforata migliora la ventilazione, mentre la suola rigida garantisce una trasmissione di potenza efficace.",
-          "Perfette per allenamenti regolari e uscite più lunghe.",
-        ],
-        features: [
-          "Tomaia perforata e traspirante",
-          "Suola rigida ad alta efficienza",
-          "Sistema di chiusura sicuro",
-          "Calzata confortevole e performante",
-          "Design essenziale e moderno",
-        ],
-      },
+
+
     },
     variants: [
       {
@@ -1847,44 +1357,8 @@ const PRODUCTS: Product[] = [
           "Sensación de estabilidad y control",
         ],
       },
-      fr: {
-        title: "Chaussures VTT",
-        description:
-          "Chaussures de VTT conçues pour le contrôle, la stabilité et la maîtrise sur terrain technique. Livraison gratuite incluse.",
-        shortDescription:
-          "Chaussures de VTT conçues pour le contrôle, la stabilité et la maîtrise sur terrain technique.",
-        longDescription: [
-          "Ces chaussures de vélo tout-terrain sont adaptées aux conditions les plus exigeantes.",
-          "Leur tige renforcée assure durabilité et protection, tandis que la semelle offre une excellente adhérence, compatible pédales plates ou SPD.",
-          "Parfaites pour le trail, l’enduro et l’all-mountain.",
-        ],
-        features: [
-          "Versions Flat et SPD",
-          "Semelle à forte adhérence",
-          "Tige renforcée et résistante",
-          "Système de serrage précis",
-          "Sensation de stabilité et de contrôle",
-        ],
-      },
-      it: {
-        title: "Scarpe da Mountain Bike",
-        description:
-          "Scarpe da MTB progettate per controllo, stabilità e sicurezza sui terreni tecnici. Spedizione gratuita inclusa.",
-        shortDescription:
-          "Scarpe da MTB progettate per controllo, stabilità e sicurezza sui terreni tecnici.",
-        longDescription: [
-          "Queste scarpe da mountain bike offrono prestazioni affidabili nelle condizioni più impegnative.",
-          "La tomaia rinforzata garantisce resistenza, mentre la suola ad alta aderenza assicura stabilità con pedali flat o sistemi SPD.",
-          "Ideali per trail, enduro e all-mountain.",
-        ],
-        features: [
-          "Versioni Flat e SPD",
-          "Suola ad alta aderenza",
-          "Tomaia rinforzata",
-          "Sistema di chiusura preciso",
-          "Stabilità e controllo in ogni uscita",
-        ],
-      },
+
+
     },
     variants: [
       {
@@ -1961,42 +1435,8 @@ const PRODUCTS: Product[] = [
           "Detalles reflectantes para baja visibilidad",
         ],
       },
-      fr: {
-        title: "Veste Thermique de Cyclisme – Couche Performance Toute Saison",
-        description:
-          "Veste thermique de cyclisme conçue pour les sorties par temps froid et les longues distances. Livraison gratuite incluse.",
-        shortDescription:
-          "Veste thermique pour sorties par temps froid et longues distances.",
-        longDescription: [
-          "Isolation légère, tissu respirant et coupe ajustée pour une efficacité maximale sur le vélo.",
-          "Un vêtement pensé pour les cyclistes qui privilégient la fonction et la durabilité.",
-        ],
-        features: [
-          "Isolation thermique pour sorties par temps froid",
-          "Tissu respirant pour la gestion de l’humidité",
-          "Coupe ajustée optimisée pour la posture cycliste",
-          "Légère et compacte",
-          "Détails réfléchissants pour faible luminosité",
-        ],
-      },
-      it: {
-        title: "Giacca Termica da Ciclismo – Strato Performance per Tutte le Stagioni",
-        description:
-          "Giacca termica da ciclismo progettata per le uscite con clima freddo e le lunghe distanze. Spedizione gratuita inclusa.",
-        shortDescription:
-          "Giacca termica per uscite con clima freddo e lunghe distanze.",
-        longDescription: [
-          "Isolamento leggero, tessuto traspirante e vestibilità aderente per la massima efficienza in sella.",
-          "Ideale per ciclisti che cercano funzionalità e affidabilità nel tempo.",
-        ],
-        features: [
-          "Isolamento termico per uscite con clima freddo",
-          "Tessuto traspirante per il controllo dell’umidità",
-          "Vestibilità aderente ottimizzata per la postura in bici",
-          "Leggera e comprimibile",
-          "Dettagli riflettenti per visibilità ridotta",
-        ],
-      },
+
+
     },
     variants: {
       type: "size",
@@ -2061,48 +1501,8 @@ const PRODUCTS: Product[] = [
           "Detalles reflectantes para baja visibilidad",
         ],
       },
-      fr: {
-        title: "Veste Thermique de Cyclisme – Couche Longue Distance",
-        description:
-          "Protection discrète pour les longues sorties par temps froid et changeant.",
-        shortDescription:
-          "Couche technique pour sorties froides avec chaleur légère et coupe ajustée.",
-        longDescription: [
-          "Isolation légère et tissu respirant pour équilibrer chaleur et ventilation sur longues distances.",
-          "Détails techniques : manches articulées, poignets collés et coupe pensée pour la posture cycliste, facile à ranger.",
-          "Entretien : lavage à froid, séchage à l'air. Éviter les adoucissants et la chaleur.",
-          "Tailles internationales : choisissez votre taille habituelle pour une coupe ajustée.",
-          "Livraison gratuite incluse.",
-        ],
-        features: [
-          "Isolation thermique pour sorties par temps froid",
-          "Tissu respirant pour la gestion de l'humidité",
-          "Coupe ajustée optimisée pour la posture cycliste",
-          "Tailles internationales, coupe fidèle",
-          "Détails réfléchissants pour faible luminosité",
-        ],
-      },
-      it: {
-        title: "Giacca Termica da Ciclismo – Strato per Lunghe Distanze",
-        description:
-          "Protezione discreta per uscite lunghe con clima freddo e variabile.",
-        shortDescription:
-          "Strato tecnico per uscite fredde con calore leggero e vestibilità aderente.",
-        longDescription: [
-          "Isolamento leggero e tessuto traspirante per bilanciare calore e ventilazione sulle lunghe distanze.",
-          "Dettagli tecnici: maniche articolate, polsini sigillati e vestibilità pensata per la postura in bici, facile da riporre.",
-          "Cura: lavare a freddo, asciugare all'aria. Evitare ammorbidenti e calore elevato.",
-          "Taglie internazionali: scegli la tua taglia abituale per una vestibilità aderente.",
-          "Spedizione gratuita inclusa.",
-        ],
-        features: [
-          "Isolamento termico per uscite con clima freddo",
-          "Tessuto traspirante per il controllo dell'umidità",
-          "Vestibilità aderente ottimizzata per la postura in bici",
-          "Taglie internazionali, vestibilità fedele",
-          "Dettagli riflettenti per visibilità ridotta",
-        ],
-      },
+
+
     },
     variants: [
       {
@@ -2215,62 +1615,8 @@ const PRODUCTS: Product[] = [
             "Protección refinada para días fríos en montaña con abrigo respirable y silueta limpia.",
         },
       },
-      fr: {
-        title: "Veste Alpine Shell — Couche d’Hiver Silencieuse",
-        description:
-          "Couche d’hiver sobre pensée pour des mouvements maîtrisés en montagne.",
-        shortDescription:
-          "Shell protectrice, chaleur respirante et silhouette épurée pour de longues journées de neige.",
-        longDescription: [
-          "Conçue pour l’hiver avec une sensation technique et calme, elle équilibre protection et mobilité sans excès visuel.",
-          "Détails techniques : coupe articulée, poignets prêts pour la tempête et capuche épurée pour le port en couches.",
-          "Entretien : lavage à froid, séchage à l’air. Éviter les adoucissants et la chaleur.",
-          "Livraison gratuite incluse.",
-        ],
-        features: [
-          "Shell prêt pour le froid en montagne",
-          "Chaleur respirante au fini discret",
-          "Coupe articulée pour bouger librement",
-          "Profil léger pour superposition",
-          "Détails réfléchissants en faible lumière",
-        ],
-        seo: {
-          title: "Veste Alpine Shell pour l’Hiver | Go Natural",
-          description:
-            "Veste d’hiver sobre pour la montagne, chaleur respirante et protection épurée en conditions froides.",
-          ogTitle: "Veste Alpine Shell — Couche d’Hiver Silencieuse",
-          ogDescription:
-            "Protection raffinée pour la montagne avec chaleur respirante et silhouette nette.",
-        },
-      },
-      it: {
-        title: "Giacca Alpine Shell — Strato Invernale Silenzioso",
-        description:
-          "Strato invernale essenziale per muoversi con controllo in montagna.",
-        shortDescription:
-          "Shell protettiva con calore traspirante e linea pulita per lunghe giornate sulla neve.",
-        longDescription: [
-          "Progettata per l’inverno con un feeling tecnico e calmo, bilancia protezione e mobilità senza eccessi visivi.",
-          "Dettagli tecnici: taglio articolato, polsini protetti e cappuccio essenziale per la stratificazione.",
-          "Cura: lavare a freddo, asciugare all’aria. Evitare ammorbidenti e calore elevato.",
-          "Spedizione gratuita inclusa.",
-        ],
-        features: [
-          "Shell pronta per il freddo in montagna",
-          "Calore traspirante con finitura discreta",
-          "Taglio articolato per libertà di movimento",
-          "Profilo leggero per stratificazione",
-          "Dettagli riflettenti in scarsa luce",
-        ],
-        seo: {
-          title: "Giacca Alpine Shell Invernale | Go Natural",
-          description:
-            "Giacca invernale sobria per la montagna: calore traspirante, protezione pulita e movimento controllato.",
-          ogTitle: "Giacca Alpine Shell — Strato Invernale Silenzioso",
-          ogDescription:
-            "Protezione raffinata per la montagna con calore traspirante e linea pulita.",
-        },
-      },
+
+
     },
     variants: [
       {
@@ -2379,56 +1725,8 @@ const PRODUCTS: Product[] = [
             "Pantalón de nieve premium para montaña con protección térmica, tejido resistente y silueta técnica y sobria.",
         },
       },
-      fr: {
-        title: "Pantalon Alpine Snow — Protection d’Hiver Silencieuse",
-        description:
-          "Pantalon technique et sobre conçu pour bouger sereinement en hiver.",
-        shortDescription:
-          "Pantalon de neige au fini discret, pensé pour les journées froides en montagne.",
-        longDescription: [
-          "Conçu pour l’hiver, il équilibre protection thermique, tissu durable et silhouette épurée qui suit le mouvement.",
-          "Détails techniques : genoux articulés, renforts ciblés et taille étanche pour de longues journées par temps froid.",
-          "Entretien : lavage à froid, séchage à l’air. Éviter les adoucissants et la chaleur.",
-          "Livraison gratuite incluse.",
-        ],
-        features: [
-          "Protection thermique pour conditions hivernales",
-          "Shell résistant aux intempéries",
-          "Coupe articulée pour la liberté de mouvement",
-          "Zones renforcées pour la durabilité",
-          "Fini technique et discret",
-        ],
-        seo: {
-          title: "Pantalon Alpine Snow pour l’Hiver | Go Natural",
-          description:
-            "Pantalon de neige premium pour la montagne, protection thermique et tissu durable au design sobre et technique.",
-        },
-      },
-      it: {
-        title: "Pantaloni Alpine Snow — Protezione Invernale Silenziosa",
-        description:
-          "Pantalone tecnico e sobrio pensato per muoversi con calma in inverno.",
-        shortDescription:
-          "Pantaloni da neve dal finish discreto, ideali per le giornate fredde in montagna.",
-        longDescription: [
-          "Progettati per l’inverno, bilanciano protezione termica, tessuto resistente e una linea pulita che segue il movimento.",
-          "Dettagli tecnici: ginocchia articolate, rinforzi mirati e vita sigillata per giornate lunghe al freddo.",
-          "Cura: lavare a freddo, asciugare all’aria. Evitare ammorbidenti e calore elevato.",
-          "Spedizione gratuita inclusa.",
-        ],
-        features: [
-          "Protezione termica per condizioni invernali",
-          "Shell resistente alle intemperie",
-          "Taglio articolato per libertà di movimento",
-          "Zone rinforzate per maggiore durata",
-          "Finitura tecnica e discreta",
-        ],
-        seo: {
-          title: "Pantaloni Alpine Snow per l’Inverno | Go Natural",
-          description:
-            "Pantaloni da neve premium per la montagna con protezione termica, tessuto resistente e linea tecnica essenziale.",
-        },
-      },
+
+
     },
     variants: [
       {
@@ -2536,56 +1834,8 @@ const PRODUCTS: Product[] = [
             "Zapatillas premium para trekking en frío: agarre estable, protección resistente y una silueta sobria y técnica.",
         },
       },
-      fr: {
-        title: "Chaussures de Trekking — Stabilité Silencieuse",
-        description:
-          "Appui sûr pour les longues marches, avec une finition technique et discrète.",
-        shortDescription:
-          "Chaussures de trekking pensées pour le froid, la météo changeante et les longues journées en montagne.",
-        longDescription: [
-          "Équilibrées pour le trekking et les terrains d’hiver, elles combinent protection, adhérence et profil épuré pour un usage réel.",
-          "La construction privilégie le confort longue distance tout en conservant une esthétique premium et sobre.",
-          "Entretien : nettoyer avec un chiffon humide, sécher à l’air. Éviter la chaleur directe et l’humidité prolongée.",
-          "Livraison gratuite incluse.",
-        ],
-        features: [
-          "Protection thermique pour sentiers froids",
-          "Tige résistante aux conditions de montagne",
-          "Semelle intermédiaire stable pour la distance",
-          "Semelle externe à forte adhérence",
-          "Construction durable et discrète",
-        ],
-        seo: {
-          title: "Chaussures de Trekking d’Hiver | Go Natural",
-          description:
-            "Chaussures premium pour trekking hivernal : adhérence sûre, protection durable et silhouette sobre et technique.",
-        },
-      },
-      it: {
-        title: "Scarpe da Trekking — Stabilità Silenziosa",
-        description:
-          "Appoggio stabile per lunghe percorrenze, con finitura tecnica e discreta.",
-        shortDescription:
-          "Scarpe da trekking pensate per freddo, meteo variabile e lunghe giornate in montagna.",
-        longDescription: [
-          "Bilanciate per trekking e terreni invernali, uniscono protezione, grip e un profilo pulito adatto all’uso reale.",
-          "La costruzione sostiene il comfort sulle lunghe distanze mantenendo un’estetica premium e sobria.",
-          "Cura: pulire con panno umido, asciugare all’aria. Evitare calore diretto e saturazione prolungata.",
-          "Spedizione gratuita inclusa.",
-        ],
-        features: [
-          "Protezione termica per sentieri freddi",
-          "Tomaia resistente alle condizioni di montagna",
-          "Intersuola stabile per lunghe distanze",
-          "Suola ad alta trazione su terreni misti",
-          "Costruzione durevole e discreta",
-        ],
-        seo: {
-          title: "Scarpe da Trekking Invernali | Go Natural",
-          description:
-            "Scarpe premium per trekking invernale con grip stabile, protezione resistente e profilo sobrio e tecnico.",
-        },
-      },
+
+
     },
     variants: [
       {
@@ -2693,56 +1943,8 @@ const PRODUCTS: Product[] = [
             "Zapatillas premium para trekking con confort prolongado, agarre seguro y uso real en condiciones cambiantes.",
         },
       },
-      fr: {
-        title: "Chaussures de Trekking — Confort Longue Distance",
-        description:
-          "Confort et stabilité pensés pour les longues marches et l’usage réel sur sentier.",
-        shortDescription:
-          "Chaussures de trekking avec adhérence sûre, soutien discret et longues journées dehors.",
-        longDescription: [
-          "Conçues pour le trekking réel, elles équilibrent confort, adhérence et silhouette sobre adaptée aux longues distances.",
-          "La tige protège du froid et des variations météo avec une approche fonctionnelle et discrète.",
-          "Entretien : nettoyer avec un chiffon humide, sécher à l’air. Éviter la chaleur directe et l’humidité prolongée.",
-          "Livraison gratuite incluse.",
-        ],
-        features: [
-          "Confort stable pour longues marches",
-          "Adhérence fiable sur terrain mixte",
-          "Tige prête pour le froid",
-          "Maintien sûr sans volume excessif",
-          "Construction durable et discrète",
-        ],
-        seo: {
-          title: "Chaussures de Trekking Longue Distance | Go Natural",
-          description:
-            "Chaussures premium pour trekking avec confort prolongé, adhérence sûre et usage réel en conditions changeantes.",
-        },
-      },
-      it: {
-        title: "Scarpe da Trekking — Comfort per Lunghe Distanze",
-        description:
-          "Comfort e stabilità pensati per camminate lunghe e uso reale sui sentieri.",
-        shortDescription:
-          "Scarpe da trekking con trazione sicura, supporto discreto e lunghe giornate all’aperto.",
-        longDescription: [
-          "Progettate per il trekking reale, bilanciano comfort, grip e una linea sobria adatta alle lunghe distanze.",
-          "La tomaia protegge dal freddo e dai cambi meteo con un approccio funzionale e discreto.",
-          "Cura: pulire con panno umido, asciugare all’aria. Evitare calore diretto e saturazione prolungata.",
-          "Spedizione gratuita inclusa.",
-        ],
-        features: [
-          "Comfort stabile per camminate lunghe",
-          "Trazione affidabile su terreno misto",
-          "Tomaia pronta per il freddo",
-          "Calzata sicura senza volume eccessivo",
-          "Costruzione durevole e discreta",
-        ],
-        seo: {
-          title: "Scarpe da Trekking per Lunghe Distanze | Go Natural",
-          description:
-            "Scarpe premium da trekking con comfort prolungato, grip sicuro e uso reale in condizioni variabili.",
-        },
-      },
+
+
     },
     variants: [
       {
@@ -2823,36 +2025,8 @@ const PRODUCTS: Product[] = [
           "Unisex - Adultos",
         ],
       },
-      fr: {
-        title: "Masque de snorkeling intégral avec support caméra",
-        description:
-          "Masque intégral pour snorkeling et nage récréative avec vision panoramique 180°, système antibuée et support caméra amovible.",
-        features: [
-          "Vision panoramique 180°",
-          "Système antibuée",
-          "Système anti-fuite",
-          "Support caméra amovible",
-          "Joint en silicone médical",
-          "Taille : L/XL",
-          "Couleur : Noir",
-          "Unisexe - Adultes",
-        ],
-      },
-      it: {
-        title: "Maschera snorkeling full face con supporto per camera",
-        description:
-          "Maschera full face per snorkeling e nuoto ricreativo con visione panoramica 180°, sistema antiappannamento e supporto camera removibile.",
-        features: [
-          "Visione panoramica 180°",
-          "Sistema antiappannamento",
-          "Sistema anti-perdita",
-          "Supporto camera removibile",
-          "Guarnizione in silicone medicale",
-          "Taglia: L/XL",
-          "Colore: Nero",
-          "Unisex - Adulti",
-        ],
-      },
+
+
     },
     variants: {
       type: "color",
@@ -2913,34 +2087,8 @@ const PRODUCTS: Product[] = [
           "Unisex",
         ],
       },
-      fr: {
-        title: "Chaussettes d’eau en néoprène 3 mm",
-        description:
-          "Chaussettes en néoprène 3 mm pour protection thermique et semelle antidérapante en sports nautiques.",
-        features: [
-          "Néoprène 3 mm",
-          "Protection thermique moyenne",
-          "Semelle antidérapante",
-          "Design flexible",
-          "Tailles : S, M, L, XL",
-          "Couleur : Noir",
-          "Unisexe",
-        ],
-      },
-      it: {
-        title: "Calze d’acqua in neoprene 3 mm",
-        description:
-          "Calze in neoprene 3 mm per protezione termica e grip antiscivolo negli sport acquatici.",
-        features: [
-          "Neoprene 3 mm",
-          "Protezione termica media",
-          "Suola antiscivolo",
-          "Design flessibile",
-          "Taglie: S, M, L, XL",
-          "Colore: Nero",
-          "Unisex",
-        ],
-      },
+
+
     },
     variants: {
       type: "size",
@@ -3003,34 +2151,8 @@ const PRODUCTS: Product[] = [
           "Unisex",
         ],
       },
-      fr: {
-        title: "Gants de plongée en néoprène 3 mm",
-        description:
-          "Gants en néoprène 3 mm pour plongée, snorkeling et kayak, avec protection thermique et résistance aux coupures.",
-        features: [
-          "Néoprène 3 mm",
-          "Résistance aux coupures",
-          "Ajustement velcro",
-          "Bonne prise",
-          "Tailles : S, M, L, XL",
-          "Couleur : Noir",
-          "Unisexe",
-        ],
-      },
-      it: {
-        title: "Guanti da immersione in neoprene 3 mm",
-        description:
-          "Guanti in neoprene 3 mm per immersioni, snorkeling e kayak con protezione termica e resistenza al taglio.",
-        features: [
-          "Neoprene 3 mm",
-          "Resistenza al taglio",
-          "Chiusura in velcro",
-          "Buona presa",
-          "Taglie: S, M, L, XL",
-          "Colore: Nero",
-          "Unisex",
-        ],
-      },
+
+
     },
     variants: {
       type: "size",
@@ -3092,34 +2214,8 @@ const PRODUCTS: Product[] = [
           "Unisex",
         ],
       },
-      fr: {
-        title: "Palmes de snorkeling réglables de voyage",
-        description:
-          "Palmes réglables compactes, idéales pour le snorkeling et le voyage, compatibles avec des chaussons.",
-        features: [
-          "Talon ouvert réglable",
-          "Utilisation avec chaussons",
-          "Design compact de voyage",
-          "Sac inclus",
-          "Tailles : S/M, L/XL",
-          "Couleurs : Bleu, Noir, Vert, Rose, Gris",
-          "Unisexe",
-        ],
-      },
-      it: {
-        title: "Pinne da snorkeling da viaggio regolabili",
-        description:
-          "Pinne regolabili compatte, ideali per snorkeling e viaggio, compatibili con calzari.",
-        features: [
-          "Tallone aperto regolabile",
-          "Uso con calzari",
-          "Design compatto da viaggio",
-          "Borsa inclusa",
-          "Taglie: S/M, L/XL",
-          "Colori: Blu, Nero, Verde, Rosa, Grigio",
-          "Unisex",
-        ],
-      },
+
+
     },
     variants: {
       type: "color",
@@ -3183,34 +2279,8 @@ const PRODUCTS: Product[] = [
           "Unisex",
         ],
       },
-      fr: {
-        title: "Sac étanche PVC / sac à dos",
-        description:
-          "Sac étanche en PVC pour sports nautiques et activités outdoor.",
-        features: [
-          "Étanche",
-          "Fermeture enroulable",
-          "Léger et résistant",
-          "Usage polyvalent",
-          "Capacités : 10 L, 20 L, 30 L",
-          "Couleurs : Jaune, Noir, Vert",
-          "Unisexe",
-        ],
-      },
-      it: {
-        title: "Sacca stagna impermeabile in PVC / zaino",
-        description:
-          "Sacca stagna impermeabile in PVC per sport acquatici e outdoor.",
-        features: [
-          "Impermeabile",
-          "Chiusura arrotolabile",
-          "Leggera e resistente",
-          "Uso multiuso",
-          "Capacità: 10 L, 20 L, 30 L",
-          "Colori: Giallo, Nero, Verde",
-          "Unisex",
-        ],
-      },
+
+
     },
     variants: {
       type: "capacity_color",
@@ -3281,30 +2351,8 @@ const PRODUCTS: Product[] = [
           "Formato compacto y portable",
         ],
       },
-      fr: {
-        title: "Mini bouteille de plongée TRIMIX 0,5 L",
-        description:
-          "Mini bouteille TRIMIX de 0,5 L pour exploration côtière contrôlée et courtes immersions.",
-        features: [
-          "Capacité réelle : 0,5 L",
-          "Autonomie courte pour immersion de surface",
-          "Usage recommandé en faible profondeur",
-          "Construction durable pour environnement marin",
-          "Format compact et portable",
-        ],
-      },
-      it: {
-        title: "Mini bombola sub TRIMIX 0,5 L",
-        description:
-          "Mini bombola TRIMIX da 0,5 L per esplorazione costiera controllata e brevi immersioni.",
-        features: [
-          "Capacità reale: 0,5 L",
-          "Autonomia breve per immersione superficiale",
-          "Uso consigliato in basse profondità",
-          "Struttura resistente per ambiente marino",
-          "Formato compatto e portatile",
-        ],
-      },
+
+
     },
   },
   // ===== OUTDOOR & ADVENTURE =====
@@ -3357,30 +2405,8 @@ const PRODUCTS: Product[] = [
           "Pensada para carga compacta y transporte fácil",
         ],
       },
-      fr: {
-        title: "Glacière portable BISINNA (6 L, 13,5 L, 22 L)",
-        description:
-          "Conservation thermique compacte pour les vraies sorties. Silencieuse, fiable, prête à partir.",
-        features: [
-          "Isolation thermique stable pour de longues journées",
-          "Format portable pour campings et expéditions",
-          "Structure robuste pour un usage outdoor réel",
-          "Ouverture simple et fermeture fiable",
-          "Pensée pour une charge compacte et un transport facile",
-        ],
-      },
-      it: {
-        title: "Ghiacciaia portatile BISINNA (6L, 13,5L, 22L)",
-        description:
-          "Conservazione termica compatta per vere uscite. Silenziosa, affidabile, pronta a partire.",
-        features: [
-          "Isolamento termico stabile per giornate lunghe",
-          "Formato portatile per campeggio e spedizioni",
-          "Struttura robusta per uso outdoor reale",
-          "Apertura semplice e chiusura affidabile",
-          "Pensata per carico compatto e trasporto facile",
-        ],
-      },
+
+
     },
     variants: {
       type: "capacity",
@@ -3444,32 +2470,8 @@ const PRODUCTS: Product[] = [
           "Pensado para travesías, campamento y montaña",
         ],
       },
-      fr: {
-        title:
-          "Réchaud portable WIDESEA (réchaud, avec adaptateur, avec support stable)",
-        description:
-          "Réchaud portable WIDESEA pour une cuisine réelle au camp. Contrôle précis, format compact.",
-        features: [
-          "Contrôle précis de la flamme pour une cuisson sûre",
-          "Structure compacte et stable pour terrain réel",
-          "Allumage rapide et usage simple",
-          "Matériaux résistants à l’usage outdoor continu",
-          "Pensé pour les traversées, le camp et la montagne",
-        ],
-      },
-      it: {
-        title:
-          "Fornello portatile WIDESEA (fornello, con adattatore, con supporto stabile)",
-        description:
-          "Fornello WIDESEA portatile per cucina reale in campeggio. Controllo preciso, formato compatto.",
-        features: [
-          "Controllo preciso della fiamma per cottura sicura",
-          "Struttura compatta e stabile per terreno reale",
-          "Accensione rapida e uso semplice",
-          "Materiali resistenti all’uso outdoor continuo",
-          "Pensato per traversate, campeggio e montagna",
-        ],
-      },
+
+
     },
     variants: {
       type: "configuration",
@@ -3527,32 +2529,8 @@ const PRODUCTS: Product[] = [
           "Compacta y fácil de montar",
         ],
       },
-      fr: {
-        title: "Tente de camping ultralégère 1–2 personnes (économique)",
-        description:
-          "Tente compacte et ultralégère pour camping et trekking, idéale pour une ou deux personnes.",
-        features: [
-          "Capacité : 1–2 personnes",
-          "Saison : 3 saisons",
-          "Matériau : Polyester + fibre de verre",
-          "Imperméable : Oui",
-          "Poids : < 1,2 kg",
-          "Compacte et facile à monter",
-        ],
-      },
-      it: {
-        title: "Tenda da campeggio ultraleggera 1–2 persone (economica)",
-        description:
-          "Tenda compatta e ultraleggera per campeggio e trekking, ideale per una o due persone.",
-        features: [
-          "Capacità: 1–2 persone",
-          "Stagione: 3 stagioni",
-          "Materiale: Poliestere + fibra di vetro",
-          "Impermeabilità: Sì",
-          "Peso: <1,2 kg",
-          "Compatta e facile da montare",
-        ],
-      },
+
+
     },
     variants: {
       type: "capacity",
@@ -3609,32 +2587,8 @@ const PRODUCTS: Product[] = [
           "Diseño técnico premium",
         ],
       },
-      fr: {
-        title: "Tente Naturehike Cloud Up (Premium)",
-        description:
-          "Tente premium ultralégère conçue pour le trekking et le camping technique en conditions exigeantes.",
-        features: [
-          "Capacité : 1–3 personnes",
-          "Saison : 4 saisons",
-          "Matériau : Nylon 20D + aluminium",
-          "Imperméabilité : >3000 mm",
-          "Poids : Ultraléger",
-          "Design technique premium",
-        ],
-      },
-      it: {
-        title: "Tenda Naturehike Cloud Up (Premium)",
-        description:
-          "Tenda premium ultraleggera progettata per trekking e campeggio tecnico in condizioni impegnative.",
-        features: [
-          "Capacità: 1–3 persone",
-          "Stagione: 4 stagioni",
-          "Materiale: Nylon 20D + alluminio",
-          "Impermeabilità: >3000 mm",
-          "Peso: Ultralight",
-          "Design tecnico premium",
-        ],
-      },
+
+
     },
   },
   {
@@ -3682,32 +2636,8 @@ const PRODUCTS: Product[] = [
           "Diseño táctica resistente",
         ],
       },
-      fr: {
-        title: "Lampe torche LED tactique rechargeable 2000 LM",
-        description:
-          "Lampe LED tactique haute puissance pour camping, survie et activités nocturnes.",
-        features: [
-          "Puissance : 2000 lumens",
-          "Zoom : réglable",
-          "Rechargeable : USB",
-          "Étanche : Oui",
-          "Modes : Haut / Moyen / Bas",
-          "Design tactique robuste",
-        ],
-      },
-      it: {
-        title: "Torcia LED tattica ricaricabile 2000 LM",
-        description:
-          "Torcia LED tattica ad alta potenza per campeggio, sopravvivenza e attività notturne.",
-        features: [
-          "Potenza: 2000 lumen",
-          "Zoom: regolabile",
-          "Ricaricabile: USB",
-          "Impermeabile: Sì",
-          "Modalità: Alto / Medio / Basso",
-          "Design tattico resistente",
-        ],
-      },
+
+
     },
   },
   {
@@ -3755,32 +2685,8 @@ const PRODUCTS: Product[] = [
           "Fácil montaje",
         ],
       },
-      fr: {
-        title: "Lit de camping pliant 300 lb",
-        description:
-          "Lit pliant robuste et confortable pour le camping et les aventures outdoor.",
-        features: [
-          "Poids supporté : 150 kg",
-          "Matériau : Aluminium + Oxford",
-          "Pliable : Oui",
-          "Usage : Camping / Trekking",
-          "Confortable et stable",
-          "Montage facile",
-        ],
-      },
-      it: {
-        title: "Letto da campeggio pieghevole 300 lb",
-        description:
-          "Letto pieghevole resistente e comodo per campeggio e avventure outdoor.",
-        features: [
-          "Peso supportato: 150 kg",
-          "Materiale: Alluminio + Oxford",
-          "Pieghevole: Sì",
-          "Uso: Campeggio / Trekking",
-          "Comodo e stabile",
-          "Facile da montare",
-        ],
-      },
+
+
     },
     variants: {
       type: "color",
@@ -3838,32 +2744,8 @@ const PRODUCTS: Product[] = [
           "Incluye bolsa de compresión: Sí",
         ],
       },
-      fr: {
-        title: "Sac de couchage PACOONE (4 saisons)",
-        description:
-          "Sac de couchage pour camping, montagne et hiver. Conçu pour 4 saisons avec niveau thermique chaud.",
-        features: [
-          "Saison : 4 saisons",
-          "Matériau : Coton / fibre synthétique",
-          "Niveau thermique : Chaud",
-          "Poids : Léger",
-          "Portable : Oui",
-          "Sac de compression inclus : Oui",
-        ],
-      },
-      it: {
-        title: "Sacco a pelo PACOONE (4 stagioni)",
-        description:
-          "Sacco a pelo per campeggio, montagna e inverno. Progettato per 4 stagioni con livello termico caldo.",
-        features: [
-          "Stagione: 4 stagioni",
-          "Materiale: Cotone / fibra sintetica",
-          "Livello termico: Caldo",
-          "Peso: Leggero",
-          "Portatile: Sì",
-          "Sacca di compressione inclusa: Sì",
-        ],
-      },
+
+
     },
   },
   {
@@ -3911,32 +2793,8 @@ const PRODUCTS: Product[] = [
           "Incluye bolsa: Sí",
         ],
       },
-      fr: {
-        title: "Matelas auto-gonflant TARKA",
-        description:
-          "Matelas auto-gonflant pour trekking et camping léger. Ultra-léger et portable.",
-        features: [
-          "Type : matelas gonflable",
-          "Système : auto-gonflant",
-          "Matériau : Nylon + TPU",
-          "Poids : Ultra-léger",
-          "Portable : Oui",
-          "Sac inclus : Oui",
-        ],
-      },
-      it: {
-        title: "Materassino autogonfiante TARKA",
-        description:
-          "Materassino autogonfiante per trekking e campeggio leggero. Ultraleggero e portatile.",
-        features: [
-          "Tipo: materassino gonfiabile",
-          "Sistema: autogonfiante",
-          "Materiale: Nylon + TPU",
-          "Peso: Ultraleggero",
-          "Portatile: Sì",
-          "Sacca inclusa: Sì",
-        ],
-      },
+
+
     },
   },
   {
@@ -3984,32 +2842,8 @@ const PRODUCTS: Product[] = [
           "Uso: Outdoor / coche",
         ],
       },
-      fr: {
-        title: "Glacière rigide portable (25 L)",
-        description:
-          "Glacière rigide portable pour camping, pique-nique, pêche et plage. Haute rétention thermique jusqu’à 24–48 h.",
-        features: [
-          "Capacité : 25 L",
-          "Isolation thermique : haute rétention",
-          "Durée du froid : 24–48 h",
-          "Matériau : PP / PE / PU",
-          "Portable : Oui",
-          "Usage : Outdoor / voiture",
-        ],
-      },
-      it: {
-        title: "Ghiacciaia rigida portatile (25 L)",
-        description:
-          "Ghiacciaia rigida portatile per campeggio, picnic, pesca e spiaggia. Alta ritenzione termica fino a 24–48 ore.",
-        features: [
-          "Capacità: 25 L",
-          "Isolamento termico: alta ritenzione",
-          "Tempo di freddo: 24–48 h",
-          "Materiale: PP / PE / PU",
-          "Portatile: Sì",
-          "Uso: Outdoor / auto",
-        ],
-      },
+
+
     },
     variants: {
       type: "color",
@@ -4081,32 +2915,8 @@ const PRODUCTS: Product[] = [
           "Preparada para travesías de varios días",
         ],
       },
-      fr: {
-        title: "Sac à dos outdoor 50 L imperméable",
-        description:
-          "Sac à dos technique 50 L pour longues traversées. Imperméable, stable et conçu pour la vraie charge.",
-        features: [
-          "Capacité réelle 50 L pour charges prolongées",
-          "Matériau imperméable pour météo variable",
-          "Design ergonomique et stable en marche",
-          "Répartition du poids optimisée",
-          "Usage multi-environnement en trekking et camping",
-          "Prêt pour des traversées de plusieurs jours",
-        ],
-      },
-      it: {
-        title: "Zaino outdoor impermeabile 50 L",
-        description:
-          "Zaino tecnico da 50 L per traversate lunghe. Impermeabile, stabile e pensato per carichi reali.",
-        features: [
-          "Capacità reale 50 L per carichi prolungati",
-          "Materiale impermeabile per clima variabile",
-          "Design ergonomico e stabile in marcia",
-          "Distribuzione del peso ottimizzata",
-          "Uso multi-ambiente per trekking e campeggio",
-          "Pronto per traversate di più giorni",
-        ],
-      },
+
+
     },
     variants: {
       type: "color",

@@ -8,8 +8,31 @@
       "about": "About",
       "contact": "Contact Us"
     },
+    "menu": "Menu",
+    "close": "Close",
+    "ctaPrimary": "Let's build it",
+    "fullscreen": {
+      "navAriaLabel": "Fullscreen primary navigation",
+      "contactSectionAriaLabel": "Contact",
+      "socialSectionTitle": "Social",
+      "links": {
+        "home": "Home",
+        "aboutUs": "About Us",
+        "ourWorks": "Our Works",
+        "contactUs": "Contact Us"
+      },
+      "social": {
+        "instagram": "Instagram"
+      },
+      "contact": {
+        "label": "Contact",
+        "email": "inzaid.contact.us@gmail.com",
+        "note": "Tell us what you are building. We design and build websites with business intent."
+      }
+    },
     "greeting": "Hello",
-    "account": "Account"
+    "account": "Account",
+    "startProject": "Start a project"
   },
   "common": {
     "viewProduct": "View product",
@@ -19,7 +42,23 @@
     "readArticle": "Read article",
     "noImage": "No image",
     "exploreAll": "Explore all collections",
-    "backToJournal": "Back to journal"
+    "backToJournal": "Back to journal",
+    "a11y": {
+      "primaryNavigation": "Primary navigation",
+      "brandLogo": "INZAID",
+      "breadcrumb": "Breadcrumb",
+      "close": "Close",
+      "slides": "Slides",
+      "closeLightbox": "Close enlarged view",
+      "carousel": "Carousel",
+      "expandImageTitle": "{{title}} — Enlarge image",
+      "slideDotLabel": "{{category}} — {{index}}"
+    }
+  },
+  "heroVideo": {
+    "showPreviewButton": "Show website preview videos",
+    "previewSection": "Website preview videos",
+    "marqueeSegment": "SEE MORE"
   },
   "seo": {
     "home": {
@@ -56,6 +95,118 @@
     "titleLine2": "It’s going back to essentials.",
     "subtitle": "Gear designed for those who travel with intention.",
     "cta": "Explore the collection"
+  },
+  "inzaidHero": {
+    "headline": "The future of business is already online.",
+    "subheadline": "The way people buy changed. Technology changed. Attention changed. Yet many businesses still operate with structures built for another era. Modern businesses need modern systems.",
+    "ctaPrimary": "Let's build your website",
+    "ctaSecondary": "Selected work",
+    "mockupDesktopAlt": "Screen recording of a live website inside a desktop frame",
+    "mockupMobileAlt": "Screen recording of the mobile website inside a phone frame"
+  },
+  "inzaidHome": {
+    "portfolioGrid": {
+      "title": "Selected Work",
+      "subtitle": "Real digital experiences shaped to sell, guide and convert.",
+      "ctaAriaLabel": "View project",
+      "items": [
+        {
+          "key": "ecommerceWebsite",
+          "title": "Ecommerce Website",
+          "imageAlt": "Ecommerce storefront mockup"
+        },
+        {
+          "key": "businessWebsite",
+          "title": "Business Website",
+          "imageAlt": "Corporate website mockup"
+        },
+        {
+          "key": "blogPlatform",
+          "title": "Blog Platform",
+          "imageAlt": "Blog and editorial layout on a phone frame"
+        },
+        {
+          "key": "websiteRedesign",
+          "title": "Website Redesign",
+          "imageAlt": "Website redesign mockup"
+        },
+        {
+          "key": "premiumLanding",
+          "title": "Premium Landing Page",
+          "imageAlt": "Desktop landing page mockup"
+        },
+        {
+          "key": "mobileExperience",
+          "title": "Mobile Experience",
+          "imageAlt": "Mobile web experience mockup"
+        }
+      ]
+    },
+    "videoExperience": {
+      "desktop": {
+        "title": "Websites built to sell before they are built to impress.",
+        "subtitle": "Premium desktop experiences designed for clarity, trust and conversion."
+      },
+      "mobile": {
+        "title": "Mobile-first is no longer optional.",
+        "subtitle": "Every experience adapts to the way your customers actually browse, compare and buy."
+      }
+    }
+  },
+  "inzaidServices": {
+    "title": "Websites built to sell",
+    "subtitle": "Clear structure, performance, and an experience that earns trust. Four ways we work—one standard of craft.",
+    "cta": "Discuss your project",
+    "carouselPrev": "Previous slide",
+    "carouselNext": "Next slide",
+    "items": [
+      {
+        "key": "ecommerce",
+        "name": "Ecommerce websites",
+        "description": "Catalog, checkout, and storytelling that guide decisions—without noise."
+      },
+      {
+        "key": "corporate",
+        "name": "Business websites",
+        "description": "Credible presence for teams that need clarity, lead flow, and brand control."
+      },
+      {
+        "key": "redesign",
+        "name": "Website redesign",
+        "description": "Rebuild legacy sites with better information architecture and faster delivery."
+      },
+      {
+        "key": "blog",
+        "name": "Blog websites",
+        "description": "Editorial layouts and typography tuned for reading, discovery, and long-form trust."
+      }
+    ],
+    "slides": [
+      {
+        "category": "Ecommerce",
+        "title": "Conversion-led storefronts",
+        "description": "Focused paths, strong product rhythm, and performance where it matters.",
+        "imageAlt": "Example ecommerce website screenshot"
+      },
+      {
+        "category": "Business",
+        "title": "Corporate presence, distilled",
+        "description": "Messaging, proof, and contact flows built for serious inbound.",
+        "imageAlt": "Example corporate website screenshot"
+      },
+      {
+        "category": "Redesign",
+        "title": "From legacy to leverage",
+        "description": "A calmer system—structure first, then surface.",
+        "imageAlt": "Example redesign website screenshot"
+      },
+      {
+        "category": "Blog",
+        "title": "Editorial by design",
+        "description": "Quiet grids, generous rhythm, and typography that carries authority.",
+        "imageAlt": "Example blog layout in a narrow viewport"
+      }
+    ]
   },
   "categoriesSection": {
     "items": {
@@ -209,7 +360,7 @@
         {
           "title": "Contact",
           "paragraphs": [
-            "If you have questions about this policy or your data, contact us at go.natural.555@gmail.com."
+            "If you have questions about this policy or your data, contact us at inzaid.contact.us@gmail.com."
           ]
         }
       ],
@@ -260,7 +411,7 @@
         {
           "title": "Contact",
           "paragraphs": [
-            "For questions about cookies, contact us at go.natural.555@gmail.com."
+            "For questions about cookies, contact us at inzaid.contact.us@gmail.com."
           ]
         }
       ],
@@ -325,7 +476,7 @@
           "title": "Changes and contact",
           "paragraphs": [
             "We may update these terms as the business evolves. The latest version will always be available here.",
-            "Questions can be sent to go.natural.555@gmail.com."
+            "Questions can be sent to inzaid.contact.us@gmail.com."
           ]
         }
       ],
@@ -382,7 +533,7 @@
         {
           "title": "Contact",
           "paragraphs": [
-            "For questions about this disclaimer, contact us at go.natural.555@gmail.com."
+            "For questions about this disclaimer, contact us at inzaid.contact.us@gmail.com."
           ]
         }
       ],
@@ -394,7 +545,31 @@
     "companyTitle": "Company",
     "legalTitle": "Legal",
     "trustTitle": "Trust",
-    "brandBlurb": "Quiet outdoor gear for those who move with intention.",
+    "brandBlurb": "We design premium websites that sharpen your brand, increase conversion and scale with your business.",
+    "title": {
+      "line1": "Have a project in mind?",
+      "line2": "Tell us about it."
+    },
+    "ratingText": "Rating 5.0 - 24 reviews",
+    "form": {
+      "name": "Name & company",
+      "email": "Email",
+      "interest": "I'm interested in",
+      "budget": "Budget",
+      "message": "Tell us about your project",
+      "submit": "Send inquiry",
+      "sending": "Sending...",
+      "success": "Message sent successfully.",
+      "error": "We couldn't send your message. Please try again.",
+      "interests": {
+        "webDevelopment": "Web Development",
+        "ecommerce": "Ecommerce",
+        "redesign": "Redesign",
+        "branding": "Branding",
+        "uxUi": "UX/UI",
+        "blog": "Blog"
+      }
+    },
     "links": {
       "home": "Home",
       "products": "Products",
@@ -485,6 +660,7 @@
     }
   },
   "contactPage": {
+    "heroImageAlt": "Contact page hero image",
     "title": "Contact Us",
     "intro": "Do you have a question about our products, an order, or need help with something? We’re here to help. Our support team reviews every message and gets back as soon as possible.",
     "emailTitle": "Email",
@@ -505,1109 +681,608 @@
     }
   },
   "aboutPage": {
-    "metaTitle": "About Go Natural | Our Story and Values",
-    "metaDescription": "Learn the story of Go Natural. We design functional gear for a simpler, active, real life. Outdoor and lifestyle without excess.",
-    "heroTitle": "We design products for a simpler, active, real life",
-    "heroText": "Go Natural was born from the need for functional, well‑designed, accessible gear for people who live in motion. No complications, no excess, only what truly works.",
-    "storyTitle": "Why Go Natural exists",
-    "storyParagraphs": [
-      "Go Natural was born from the frustration of finding outdoor products that either cost too much or don’t deliver on what they promise. We got tired of paying for brands that sell style over function, and cheap products that break on first use.",
-      "We believe gear for adventure and active life should be accessible, durable, and honest. You don’t need the latest technology for a weekend hike, nor to pay double for a logo.",
-      "We select every product with real use in mind: backpacks that handle wear, clothing that washes and wears easily, accessories that actually improve your time outdoors. If we wouldn’t use it ourselves, we don’t sell it."
-    ],
-    "philosophyTitle": "What we sell (and what we don’t)",
-    "philosophyYesTitle": "What we do sell",
-    "philosophyYesItems": [
-      "Products tested in real use, not only in a lab",
-      "Gear that prioritizes function over aesthetics",
-      "Fair prices without excessive margins or fake discounts",
-      "Materials that last: we don’t sell fast fashion disguised as outdoor",
-      "Clean design that doesn’t look obsolete after two seasons"
-    ],
-    "philosophyNoTitle": "What we don’t sell",
-    "philosophyNoItems": [
-      "Products with unnecessary features that inflate the price",
-      "Ultra‑specialized gear you only use once a year",
-      "Promises of “revolutionary technology” that change nothing",
-      "Products that require complex maintenance or special care"
-    ],
-    "philosophyClosing": "Our criterion is simple: if it doesn’t improve your experience in a tangible way, it doesn’t belong here. We prefer a small, curated catalog over hundreds of products that don’t deliver.",
-    "valuesTitle": "Our values",
-    "values": [
-      {
-        "title": "Real functionality",
-        "text": "Each product should solve a concrete problem. We don’t add features for marketing, only what you actually need to use."
-      },
-      {
-        "title": "Design without excess",
-        "text": "Clean aesthetics that don’t go out of style. We prefer timeless design that works in the mountains and in the city."
-      },
-      {
-        "title": "Honest quality",
-        "text": "We don’t promise infinite durability, but we do make products that handle real use. If something fails, we acknowledge it and improve it."
-      },
-      {
-        "title": "Everyday use",
-        "text": "We design for people who move, not for display. Our products look good when used because they are made to be used."
-      }
-    ],
-    "trustTitle": "Trust and transparency",
-    "trust": [
-      {
-        "title": "Shipping",
-        "text": "We work with reliable shipping services. Delivery times depend on your location and the postal service. We don’t promise express delivery we can’t meet, but we are transparent about when you’ll receive your order."
-      },
-      {
-        "title": "Customer support",
-        "text": "We answer emails in under 48 hours. We don’t have a 24/7 call center, but we do have real people who know our products and can help you choose what you need."
-      },
-      {
-        "title": "Returns",
-        "text": "If a product doesn’t meet your expectations, you can return it in good condition within the first 30 days. No uncomfortable questions, we just want you to be satisfied with your purchase."
-      },
-      {
-        "title": "Checkout process",
-        "text": "Buying at Go Natural is simple: choose the product, pay securely, and receive your order. No hidden subscriptions, no surprise extra costs, no complications."
-      }
-    ],
-    "ctaTitle": "Explore our products",
-    "ctaText": "Discover functional gear designed for real use, without excess or complications.",
-    "ctaButton": "View the store"
+    "metaTitle": "About INZAID | Intelligent Digital Infrastructure",
+    "metaDescription": "Discover INZAID: a calm, premium digital infrastructure company building modern presence, automation and AI systems for the next generation of business.",
+    "hero": {
+      "eyebrow": "About INZAID",
+      "title": "Built for the next generation of business.",
+      "body": "INZAID builds premium digital systems through design, automation and artificial intelligence.",
+      "primaryCta": "Explore our vision",
+      "secondaryCta": "Start building"
+    },
+    "shift": {
+      "eyebrow": "The Shift",
+      "title": "Business is evolving.",
+      "body": [
+        "The way people buy changed.",
+        "Attention changed.",
+        "Technology changed.",
+        "Businesses are entering a new digital economy where speed, clarity and adaptability matter more than ever.",
+        "Yet many companies still operate with structures built for another era.",
+        "INZAID exists to help accelerate that transition."
+      ]
+    },
+    "why": {
+      "eyebrow": "Why We Exist",
+      "title": "Technology should simplify growth.",
+      "body": [
+        "We believe technology should reduce friction, not create more complexity.",
+        "Automation and artificial intelligence allow modern businesses to operate smarter, move faster and focus on what truly matters.",
+        "Our goal is not to complicate systems.",
+        "Our goal is to simplify them."
+      ]
+    },
+    "principles": {
+      "eyebrow": "Principles",
+      "title": "A calmer standard for digital evolution.",
+      "items": [
+        {
+          "title": "Clarity builds trust.",
+          "body": "Modern businesses need clear communication, precise positioning and clean digital experiences that make confidence immediate."
+        },
+        {
+          "title": "Efficiency is the new advantage.",
+          "body": "Modern tools allow businesses to grow faster with less friction, less repetition and more intelligent use of time."
+        },
+        {
+          "title": "Great design should be accessible.",
+          "body": "Premium digital presence should not be reserved for massive companies. It should be a real advantage for modern, ambitious teams."
+        },
+        {
+          "title": "The future belongs to adaptable businesses.",
+          "body": "The digital economy is evolving quickly. The companies that simplify, adapt and scale with technology will define what comes next."
+        }
+      ]
+    },
+    "systems": {
+      "eyebrow": "What We Build",
+      "title": "We build modern digital systems.",
+      "subtitle": "From premium websites to intelligent automation, we create scalable digital ecosystems designed for modern growth.",
+      "items": [
+        {
+          "title": "Digital Presence",
+          "body": "Web experiences designed to communicate value with clarity, authority and a premium first impression across every screen.",
+          "metric": "Signal Layer"
+        },
+        {
+          "title": "Ecommerce Systems",
+          "body": "Structured commerce experiences focused on trust, conversion and operational simplicity for brands ready to scale.",
+          "metric": "Commerce Layer"
+        },
+        {
+          "title": "Intelligent Automation",
+          "body": "Connected workflows that reduce manual friction, accelerate execution and create calmer daily operations.",
+          "metric": "Automation Layer"
+        },
+        {
+          "title": "AI Integration",
+          "body": "Applied intelligence that supports decision making, customer experience and internal efficiency without unnecessary complexity.",
+          "metric": "Intelligence Layer"
+        }
+      ]
+    },
+    "vision": {
+      "eyebrow": "Vision",
+      "title": "Looking beyond the traditional agency model.",
+      "body": [
+        "INZAID is evolving toward intelligent systems, advanced automation and next-generation digital infrastructure.",
+        "We believe the future will belong to businesses capable of adapting, simplifying and scaling through technology."
+      ]
+    },
+    "finalStatement": {
+      "eyebrow": "Final Statement",
+      "title": "The future already started.",
+      "body": "Businesses that adapt will define the next generation.",
+      "cta": "Start building"
+    }
   },
   "blog": {
     "title": "Journal",
-    "subtitle": "Stories about exploration, gear, and quiet journeys.",
+    "subtitle": "Insights on web design, branding, and conversion for brands that want to sell more.",
+    "heroEyebrow": "Journal",
     "intro": "Thoughts, stories, and insights for those who move with intention.",
+    "categoryPage": {
+      "eyebrow": "Blog",
+      "subtopicsSr": "Subtopics",
+      "postsSr": "Posts"
+    },
     "fieldGear": {
       "title": "Field Gear Used",
       "caption": "Selected for calm, reliable use in real conditions."
     },
     "posts": {
-      "quiet-journeys": {
-        "title": "Quiet journeys, clear horizons",
-        "excerpt": "Finding momentum in silence and distance, one trail at a time.",
-        "subtitle": "On distance, silence, and the value of unhurried movement.",
-        "intro": "Exploration begins long before the trail. It starts with intention, with a quiet decision to move through the world at a slower, more deliberate pace.",
+      "web-vendedor-digital": {
+        "title": "Your website isn't a business card — it's your digital salesperson",
+        "excerpt": "If your site exists just to check a box, you're losing visits that could become clients. A practical frame for treating it like a salesperson.",
+        "subtitle": "Clarity, trust, and a clear next step: what separates a decorative site from one that works for your business.",
+        "heroImage": "/assets/images/blog/POST-1.webp",
+        "intro": "Most businesses have a website for one reason: you're supposed to have one. Few define what job it should do. If your site merely exists, it takes up space without a clear function. When you treat it as what it really is —your digital salesperson— you change the message, the structure, and the outcomes you can expect.",
         "sections": [
           {
-            "heading": "The sound of less",
+            "heading": "The common mistake: pretty, but not persuasive",
             "paragraphs": [
-              "When noise fades, attention sharpens. The smallest textures of landscape become clear — the shape of light, the weight of wind, the rhythm of steps.",
-              "In that space, gear should feel invisible. Nothing sharp. Nothing loud. Just the essentials that keep you moving forward."
-            ],
-            "image": "/assets/images/categories/mountain-snow.webp"
+              "People rarely land on your site by accident. They're looking for a solution, comparing options, or testing whether you're credible. In seconds, your site should explain what you do, build trust, organize information, and guide a next step: book, quote, buy, or contact.",
+              "Many sites prioritize aesthetics over clarity. They photograph well, but visitors still can't answer what you offer, who it's for, or what to do next. A decorative site can look modern and still leave money on the table."
+            ]
           },
           {
-            "heading": "Movement with intention",
+            "heading": "If it doesn't sell (in the broad sense), you lose opportunities",
             "paragraphs": [
-              "Distance is not measured in miles but in moments. The pace you choose defines the story you tell yourself on the way.",
-              "We look for objects that support this rhythm — tools that are reliable, minimal, and built for the long horizon."
-            ],
-            "image": "/assets/images/hero/storysection.webp"
+              "Selling isn't only closing payment. It's qualifying the right people, handling common objections, reducing friction, and shortening the path to a serious conversation.",
+              "Picture a potential client arriving from search or a referral. They're interested, but your site lacks a clear offer, relevant proof, or a simple path forward. They leave not because they don't need you — they leave because your site didn't communicate clearly enough to decide. That happens every day."
+            ]
+          },
+          {
+            "heading": "What a high-performing website actually does",
+            "paragraphs": [
+              "A premium website isn't defined by heavy animation. It's defined by intent.",
+              "It states in seconds what problem you solve and for whom. It provides credible proof: process, experience, outcomes, or testimonials, depending on your industry. It uses a scannable structure: meaningful headings, short sections, clean hierarchy. It defines clear actions: one primary path and secondary options that don't compete. It aligns what you promise with what happens when someone reaches out.",
+              "You'll feel it in daily operations: fewer confused inquiries and more conversations with people who already understand how you can help."
+            ]
+          },
+          {
+            "heading": "Online presence vs. digital system",
+            "paragraphs": [
+              "Presence is logos, colors, and a bio. A system is a site that works with your business: attracts, filters, educates, and prepares visitors for the next step.",
+              "It works when you're offline, when a referral happens late at night, or when buyers compare vendors side by side. For services, that often means fewer misaligned calls and better briefs. For ecommerce, less abandonment and more completed purchases. For corporate sites, stronger credibility with partners, clients, and talent."
+            ]
+          },
+          {
+            "heading": "SEO: being found goes hand in hand with saying it clearly",
+            "paragraphs": [
+              "SEO isn't keyword stuffing. It's matching real search intent with what you truly offer, expressed through honest titles and clear pages. When your site communicates with precision —like a sharp salesperson— people and search engines understand your business faster. The usual outcome is more qualified traffic and less bounce from confusion."
+            ]
           }
         ],
-        "closing": "In the quiet between departure and arrival, you discover the journey was never about speed. It was about presence."
+        "closing": "Don't think of your website as a design asset floating online. Think of it as a tool that reflects your standard: how you explain, how you earn trust, and how easy you make the next step. The goal isn't a website — it's a website that works for growth. If you want to turn yours into a real growth tool, book a call with INZAID and we'll map it together."
       },
-      "edge-of-water": {
-        "title": "At the edge of water",
-        "excerpt": "On rhythm, breath, and the calm of open water.",
-        "subtitle": "A slow practice of breath, balance, and clear horizons.",
-        "intro": "Water changes the way we move. It asks for calm decisions, steady breath, and a quieter attention to the present.",
+      "pagina-web-barata-sale-cara": {
+        "title": "Why a cheap website ends up costing you more",
+        "excerpt": "You save upfront and lose clients later: why a low-cost site often costs twice as much in time, missed opportunities, and a full rebuild.",
+        "subtitle": "It's not about the price tag itself — it's assuming every website is the same. The gap is in how intentionally it was designed.",
+        "heroImage": "/assets/images/blog/POST-2.webp",
+        "intro": "Choosing a cheap website feels like a smart move — until it isn't. At first you save money; over time you start losing something far more valuable: customers.",
         "sections": [
           {
-            "heading": "A slower rhythm",
+            "heading": "The problem isn't wanting to save money",
             "paragraphs": [
-              "The surface never stays still. It reminds us to travel light, to take only what matters, and to return with less than we brought.",
-              "Gear here should be simple — quiet materials, subtle details, and trust you can feel without thinking about it."
-            ],
-            "image": "/assets/images/categories/water-sports.webp"
+              "There's nothing wrong with optimizing costs.",
+              "The problem is believing all websites are the same. They aren't.",
+              "A site can be a simple online presence or a business-generating tool. The difference isn't the invoice — it's how it was thought through."
+            ]
           },
           {
-            "heading": "Where silence meets movement",
+            "heading": "What usually comes with a \"cheap\" website",
             "paragraphs": [
-              "There is a clarity that only water brings. It sharpens the senses and softens the mind.",
-              "In that space, movement becomes a form of listening — a quiet conversation with the horizon."
-            ],
-            "image": "/assets/images/products/gn-outdoor-009/gallery1.webp"
+              "Most budget builds share the same issues: generic design that doesn't differentiate your brand, unclear messaging, poor mobile experience, slow speed, illogical structure, and little focus on conversion.",
+              "Most importantly: it wasn't built for the user — it was built to ship fast."
+            ]
+          },
+          {
+            "heading": "The invisible cost",
+            "paragraphs": [
+              "The real issue isn't what you pay. It's what you lose.",
+              "Every visitor who doesn't understand what you do leaves. Every prospect who doesn't trust you doesn't reach out. Every question your site fails to answer becomes a lost opportunity.",
+              "That won't show up on a receipt — but it hits your business directly."
+            ]
+          },
+          {
+            "heading": "You often pay twice for \"cheap\"",
+            "paragraphs": [
+              "Many businesses follow the same loop: ship a cheap site, it underperforms, opportunities slip away, then they rebuild. And they pay twice.",
+              "Not only in money — also in time, energy, and opportunities that don't come back."
+            ]
+          },
+          {
+            "heading": "What sets a well-built website apart",
+            "paragraphs": [
+              "A professional site isn't rushed — it's designed with intent.",
+              "It has clear structure, centers the user, communicates well, earns trust, and guides people toward an action.",
+              "It's not an expense. It's an investment."
+            ]
           }
         ],
-        "closing": "Some journeys are defined by stillness. Others by the way you learn to move within it."
+        "closing": "This isn't about paying more — it's about paying for something that works. A cheap site can look like a shortcut, but if it doesn't do its job, it becomes the most expensive mistake. If you're planning a website, get it right from day one. Book a call with INZAID and we'll shape a site that actually performs."
       },
-      "winter-lines": {
-        "title": "Lines in winter light",
-        "excerpt": "Soft layers and clear silhouettes for cold, quiet days.",
-        "subtitle": "Soft layers, strong silhouettes, and the calm of cold air.",
-        "intro": "Winter strips the landscape to its essentials. Light is sharper, air is quieter, and movement becomes deliberate.",
+      "ecommerce-subir-productos-esperar-ventas": {
+        "title": "Ecommerce: why uploading products and waiting for sales isn't enough",
+        "excerpt": "Listing your catalog and hoping for orders isn't a strategy: why a store without a plan is just a digital catalog — and what it takes to actually convert.",
+        "subtitle": "The \"I already have a shop\" myth: without guidance, trust, and UX, ecommerce doesn't sell itself.",
+        "heroImage": "/assets/images/blog/POST-3.webp",
+        "intro": "Launching an ecommerce has never been easier. You can upload products, connect payments, and go live in days. The hard part is still selling — because having a store online isn't the same as having a business that works.",
         "sections": [
           {
-            "heading": "Clarity in the cold",
+            "heading": "The myth of \"I already have a store\"",
             "paragraphs": [
-              "The season demands preparation, but not excess. Every layer should be intentional, every piece chosen for function and calm.",
-              "When the weather is honest, you need gear that is honest too — protective without noise."
-            ],
-            "image": "/assets/images/blog/winter.webp"
+              "Many teams think: \"We launched the shop — now sales should come.\" Reality disagrees.",
+              "Ecommerce without strategy is a digital catalog. It doesn't sell, guide, or persuade. That's why so many stores underperform."
+            ]
           },
           {
-            "heading": "The quiet of altitude",
+            "heading": "What high-performing ecommerce actually needs",
             "paragraphs": [
-              "Snow absorbs sound. The world becomes still, and the journey feels more internal.",
-              "In those conditions, simplicity is not a style. It's a necessity."
-            ],
-            "image": "/assets/images/products/gn-ski-snow-001/model-1/featured.webp"
+              "Revenue doesn't depend on the product alone. It depends on how the experience is built. These are the core pieces.",
+              "First impression: in seconds, people decide whether to trust you. Clean design, clear structure, and professional polish.",
+              "Absolute clarity: visitors must quickly understand what you sell, who it's for, and why it matters to them. If they have to think too hard, they leave.",
+              "Trust: no trust, no sale. Quality photos, clear descriptions, visible shipping policy, and credible signals.",
+              "User experience (UX): it has to be easy. Simple navigation, clear categories, a smooth path to purchase, and a flawless mobile experience.",
+              "Checkout: where many stores lose the sale. Long flows, unnecessary steps, or vague costs — every bit of friction hurts conversion."
+            ]
+          },
+          {
+            "heading": "The most expensive mistake",
+            "paragraphs": [
+              "Launching ecommerce isn't the mistake. Assuming it will sell on its own is.",
+              "Without structure, strategy, and ongoing optimization, there are no sustainable sales."
+            ]
+          },
+          {
+            "heading": "What separates stores that actually sell",
+            "paragraphs": [
+              "Stores that work have one thing in common: they aren't built to \"show products.\" They're built to sell.",
+              "Every section, line of copy, and image has a job."
+            ]
           }
         ],
-        "closing": "In winter, the line between comfort and clarity is thin. Choose the path that feels clean and calm."
+        "closing": "Ecommerce isn't a shop window — it's a system. And like any system, it has to be designed well to work. If you're building or already running a store and want it to sell for real, book a call with INZAID and we'll review how to optimize it."
       },
-      "calm-motion": {
-        "title": "Calm motion, long miles",
-        "excerpt": "Why pace matters more than speed on the road.",
-        "subtitle": "Why the steady pace outlasts the fast start.",
-        "intro": "Cycling is rhythm. A steady cadence carries you farther than intensity ever could.",
+      "que-necesita-un-ecommerce-para-vender": {
+        "title": "What an ecommerce needs to actually sell",
+        "excerpt": "An online store doesn't sell just because products are live. Here's what ecommerce needs to build trust, improve user experience, and turn visits into sales.",
+        "subtitle": "Ecommerce isn't a catalog on the web — it's a sales system where ecommerce design, clarity, and conversion work together.",
+        "heroImage": "/assets/images/blog/POST-4.webp",
+        "intro": "Launching ecommerce has never been easier. You can upload products, connect payments, and open a store in days. Selling is still hard — because having a shop online isn't the same as running a business that consistently turns visits into orders.",
         "sections": [
           {
-            "heading": "Cadence over speed",
+            "heading": "The myth of \"we already have an online store\"",
             "paragraphs": [
-              "There is grace in consistency. The road rewards those who know how to keep the pace even when the terrain shifts.",
-              "Equipment should support that rhythm — light, dependable, and easy to forget."
-            ],
-            "image": "/assets/images/categories/cycling.webp"
+              "Many teams assume that once the store is live, sales will follow. Usually, they don't — at least not on their own.",
+              "Without strategy, ecommerce becomes a digital catalog: it can display products and look fine, but it may not sell, earn trust, or convert traffic into purchases.",
+              "The issue isn't always the product. Often it's the experience: how the brand is presented, how information is organized, and how easy it is to complete a purchase."
+            ]
           },
           {
-            "heading": "The long horizon",
+            "heading": "First impressions set trust",
             "paragraphs": [
-              "Every mile adds to the story. The quieter the ride, the more you remember.",
-              "The best journeys are the ones you can repeat — again and again, without strain."
-            ],
-            "image": "/assets/images/products/gn-outdoor-002/featured04.webp"
+              "When someone lands on your store, they decide in seconds whether to stay. Visual design matters — not as decoration, but as a signal of professionalism, order, and safety.",
+              "Serious ecommerce development starts with concrete foundations: clean layout, clear structure, intuitive navigation, a polished mobile experience, quality images, and straightforward copy. If the store feels improvised, people hesitate — and hesitation kills sales."
+            ]
+          },
+          {
+            "heading": "Clarity before pretty visuals",
+            "paragraphs": [
+              "Your store should answer basic questions quickly: what you sell, who it's for, why it matters, how to buy, how long shipping takes, and what happens if something goes wrong.",
+              "If visitors have to hunt, guess, or trust blindly, they'll leave. Clarity reduces friction in the online store; less friction means better odds of ecommerce conversion without empty hype."
+            ]
+          },
+          {
+            "heading": "User experience is part of selling",
+            "paragraphs": [
+              "UX isn't a technical side quest — it's directly part of the sales process for ecommerce that actually performs.",
+              "That means clear categories, useful filters where they matter, well-built product pages, visible calls to action, and a path that doesn't force unnecessary clicks. Every extra click can cost a sale."
+            ]
+          },
+          {
+            "heading": "Checkout is where you win or lose the sale",
+            "paragraphs": [
+              "Many projects polish the front of the store and fail at the finish line: the customer already chose the product and intends to pay, but checkout is long, confusing, or opaque.",
+              "Strong checkout is fast, clear, feels secure, keeps steps minimal, and works flawlessly on mobile. That's where ecommerce-focused web design really shows up in the numbers."
+            ]
+          },
+          {
+            "heading": "Ecommerce that sells is designed as a system",
+            "paragraphs": [
+              "Stores that work aren't built only to showcase products — they're built to guide decisions. Each block has a role, each image reinforces trust, each line of copy reduces doubt, and each button moves people closer to purchase.",
+              "That's the gap between a generic online shop and strategic ecommerce aligned with development, content, and operations."
+            ]
           }
         ],
-        "closing": "Move with a calm rhythm. Let the horizon come to you."
+        "closing": "Ecommerce isn't a traditional storefront — it's a sales system. And like any system, it needs to be designed well to work. It's not just about uploading products; it's about building an experience with trust, clarity, and action. If you're launching a store or improving the one you have, book a call with INZAID and we'll shape an online store built to sell."
       },
-      "quiet-morning-at-camp": {
-        "title": "A Quiet Morning at Camp",
-        "excerpt": "The still window before the day begins, when camp feels suspended.",
-        "subtitle": "The moment before the day begins",
-        "intro": "There is a short window at camp when everything pauses. No wind yet. No footsteps. Just the soft sound of fabric moving as the tent breathes with the morning air. In that stillness, the day begins without asking anything from you.",
+      "blog-que-atrae-clientes": {
+        "title": "Why a well-built blog can attract clients every day",
+        "excerpt": "A blog isn't just content. Here's how a well-designed blog can drive traffic, build trust, and turn visitors into clients — day after day.",
+        "subtitle": "A company blog isn't random posts: it's a system that connects search intent, trust, and conversion — even when you're not publishing live.",
+        "heroImage": "/assets/images/blog/POST-5.webp",
+        "intro": "Many teams think a blog exists to \"produce content.\" That's the misunderstanding. A blog isn't for writing for its own sake — it's for attraction. When you treat it as a business asset — not a decorative section — how you plan, measure, and connect with prospects changes completely.",
         "sections": [
           {
-            "heading": "The pause before motion",
+            "heading": "The problem with most blogs",
             "paragraphs": [
-              "Before the first light clears the ridge, the campsite feels held in suspension. The ground is cool and slightly damp underfoot, carrying the memory of night. You hear the subtle click of a zipper, the slow settling of a sleeping pad, the whisper of a jacket being pulled on. These are small sounds, but they travel far in the early air, as if the landscape has turned down its volume to make room for them.",
-              "In that quiet, your body adjusts without being told. You notice the temperature shift between shade and the first sliver of sun. You notice the way the light pools on the earth, then moves, almost imperceptibly, as the morning turns. Nothing is urgent. The day has not started, and for a few minutes, you are not required to start it either."
-            ],
-            "image": "/assets/images/hero/storysection.webp"
+              "Too many blogs look the same: scattered articles, generic pieces, no clear strategy, and no measurable business goal.",
+              "The outcome is predictable: little real readership, inconsistent traffic, and few qualified conversations. The format isn't the issue — it's how the blog is used inside a content marketing program."
+            ]
           },
           {
-            "heading": "Less noise, more clarity",
+            "heading": "What a blog really is",
             "paragraphs": [
-              "Without notifications or schedules, attention shifts naturally. You see the texture of the tent fabric, the thin layer of dew on a rock, the way smoke from the first fire curls into a sky that is still pale. These details do not ask for action. They ask only for presence, and that is enough.",
-              "Clarity here is not the clean sharpness of a list completed. It is a softer clarity, the kind that comes when you let the morning arrive on its own. The mind quiets because it has nothing to defend or chase. You are not trying to manage the day, only to meet it."
-            ],
-            "image": "/assets/images/products/gn-outdoor-009/gallery.webp"
+              "A strong blog isn't just another site section — it's an attraction system.",
+              "That system can bring traffic from Google when posts match real searches, position your brand as a reference, answer your ideal client's questions, and move people toward conversion without pressure. Well-built URLs keep working even when you're not in meetings."
+            ]
           },
           {
-            "heading": "Why mornings outdoors feel different",
+            "heading": "The power of genuinely useful content",
             "paragraphs": [
-              "At camp, mornings are not rushed. There is no pressure to optimize them. Coffee tastes slower. Thoughts arrive unforced. The pace feels natural, because it is set by light and temperature, not by a clock. You follow the cues of the environment, and in doing so, you feel less fragmented.",
-              "This is why early hours outdoors carry a different weight. They are not about productivity. They are about alignment. You are where you are, doing only what the moment requires. The simplest actions feel complete. The day does not need to be filled yet. It only needs to begin."
-            ],
-            "image": "/assets/images/products/gn-outdoor-002/featured01.webp"
+              "The shift is publishing what people search for — not only what you want to say. When copy matches real intent, SEO stops being a gimmick and becomes clarity: honest titles, helpful pages, complete answers.",
+              "That builds trust, educates visitors, and reduces sales friction: people arrive better informed with fewer objections."
+            ]
           },
           {
-            "heading": "What stays with you",
+            "heading": "Blog + social: one connected system",
             "paragraphs": [
-              "Later, you might not remember the exact gear list. You might forget the brand of the mug or the color of the tent. But you remember how calm you felt. You remember the quiet before movement, the brief stretch of time when the world felt balanced and still.",
-              "That calm becomes the reason you return. It is not about chasing a bigger view or a longer trail. It is about re‑entering a pace that feels honest. The morning becomes a small ritual, a way of reminding yourself that silence is not empty, but full of what matters."
-            ],
-            "image": "/assets/images/products/gn-outdoor-002/featured02.webp"
+              "A blog rarely wins alone. It performs best paired with social: the blog deepens and organizes ideas; Instagram or TikTok capture attention and send new people to your site.",
+              "The key is alignment — same message, same next step: read, subscribe, book, or inquire. That's when a corporate blog stops being a filing cabinet and becomes part of a measurable content strategy."
+            ]
           },
           {
-            "heading": "Gear used",
+            "heading": "What a blog that works has in common",
             "paragraphs": [
-              "A compact sleeping system that stays warm without feeling heavy. It creates a quiet night and a slow transition into morning, without breaking the stillness.",
-              "A minimal camp stove for a single cup of coffee. It does its work quietly, turning a few minutes into a ritual rather than a routine."
+              "It has strategy: topics tied to what you sell and to market questions. It answers real doubts with scannable structure and thoughtful blog UX so reading feels effortless.",
+              "Every piece connects back to the business — services, proof, clear forms — and always guides a specific action. That's what separates filler from a blog that attracts clients consistently."
             ]
           }
         ],
-        "closing": "The moments that stay with us are rarely the loud ones. They are the quiet pauses, the small stretches of time when nothing is required and everything is present. A morning at camp is not a performance. It is a return to a slower tempo, a way of moving that feels less like doing and more like being."
+        "closing": "A blog isn't just content — it's a tool. Used well, it can be one of your strongest growth channels. If you want to build a blog that actually attracts clients, book a call with INZAID and we'll align strategy, web design, and SEO with your business goals."
       },
-      "salir-sin-complicarse": {
-        "title": "Salir a la naturaleza no tiene que ser complicado",
-        "excerpt": "Actividades simples, salidas reales y un ritmo que se adapta a la vida.",
-        "subtitle": "Salir sin complicarse",
-        "intro": "Hay una idea bastante instalada de que para salir a la naturaleza hay que saber mucho, tener buen estado físico o contar con equipo específico. Y la verdad es que no siempre es así. Muchas salidas empiezan con algo mucho más simple: ganas de estar afuera y un poco de tiempo.",
+      "web-corporativa-confianza": {
+        "title": "What a corporate website needs to earn trust",
+        "excerpt": "A corporate site isn't just information. See how design, structure, and clarity shape trust and positioning for your business.",
+        "subtitle": "A corporate website isn't only there to inform — it's there to position the brand and build trust from the first second.",
+        "heroImage": "/assets/images/blog/POST-6.webp",
+        "intro": "Your website says more about your business than you think. Before someone talks to you, asks about pricing, or fully understands what you do, they've already decided whether they trust you. In digital, that first read weighs as much as the formal proposal.",
         "sections": [
           {
-            "heading": "No hace falta planear una expedición",
+            "heading": "The decision happens before contact",
             "paragraphs": [
-              "No hace falta planear una expedición ni irse lejos. A veces alcanza con un sendero corto, una noche de camping o una mañana cerca del agua.",
-              "No todas las salidas tienen que ser una aventura. No todo el mundo busca superarse cada vez que sale.",
-              "Hay días en los que solo querés caminar sin pensar demasiado, armar una carpa sin apuro o sentarte a pescar aunque no piquen. Eso también es salir a la naturaleza.",
-              "Caminar por un sendero marcado, snorkelear cerca de la costa o pasar una noche en un camping equipado no te hace menos outdoor. Te hace realista."
-            ],
-            "image": "/assets/images/hero/storysection.webp"
+              "People don't study a site like a manual — they feel it. In seconds they judge whether the business looks serious, whether the offer feels professional, and whether the whole experience signals digital trust.",
+              "That early impression determines whether they stay, return, or leave. Enterprise web design isn't a cosmetic chapter — it's how your brand introduces itself to the world."
+            ]
           },
           {
-            "heading": "Actividades simples, disfrute real",
+            "heading": "The problem with many corporate sites",
             "paragraphs": [
-              "Las actividades más simples suelen ser las que más se repiten, justamente porque no exigen demasiado.",
-              "Caminatas cortas en montaña o bosque.",
-              "Camping de fin de semana.",
-              "Pesca recreativa en ríos, lagos o costa.",
-              "Snorkel en playas tranquilas.",
-              "Paseos en kayak o paddle en aguas calmas.",
-              "No requieren entrenamiento especial ni grandes decisiones. Se adaptan a la vida normal, no al revés."
-            ],
-            "image": "/assets/images/products/gn-outdoor-009/gallery.webp"
+              "Many companies have a website, but not a strong digital presence: unclear positioning, design that doesn't communicate intent, confusing structure, and scattered information.",
+              "The site exists, but it doesn't position or support sales. A professional business website should organize your story — not hide it behind generic blocks."
+            ]
           },
           {
-            "heading": "Menos presión, más constancia",
+            "heading": "What builds trust",
             "paragraphs": [
-              "Cuando salir no se siente pesado, salís más seguido. Y cuando salís más seguido, aprendés sin darte cuenta.",
-              "Aprendés a leer el clima, a elegir mejor qué llevar, a organizarte con menos cosas. Todo eso llega solo, sin forzarlo.",
-              "La naturaleza no pide que seas experto. Solo que estés presente."
-            ],
-            "image": "/assets/images/products/gn-outdoor-002/featured01.webp"
+              "A solid corporate site communicates clarity: what you do, who it's for, and how you help. Add an understandable content architecture, visual hierarchy that guides attention, and consistency across corporate design and digital branding.",
+              "Quality in imagery and typography isn't decoration — it's a signal of care. Those signals stack into a perception of rigor — or improvisation."
+            ]
           },
           {
-            "heading": "Empezar simple también es empezar bien",
+            "heading": "Trust is designed",
             "paragraphs": [
-              "Salir sin complicarse no es una etapa menor ni algo que haya que superar. Para mucha gente, es la forma más honesta de disfrutar el aire libre.",
-              "Y está bien que así sea."
-            ],
-            "image": "/assets/images/products/gn-outdoor-002/featured02.webp"
+              "Saying \"we're professionals\" isn't enough — it has to feel true. Spacing, navigation, section rhythm, and message clarity speak before long corporate copy does.",
+              "In practice, corporate design and content move together: every detail signals standards, process, and respect for the visitor's time."
+            ]
           },
           {
-            "heading": "Equipo usado",
+            "heading": "Digital positioning and commercial impact",
             "paragraphs": [
-              "Una carpa simple de armado rápido, pensada para una noche tranquila.",
-              "Un equipo básico de snorkel para playas calmas y salidas cortas."
+              "A strong corporate site raises brand perception, helps filter who you should work with, and prepares conversations with better-aligned briefs.",
+              "It also reduces sales friction: fewer loops explaining basics, more meetings with people who already understand scope and value. The site becomes a commercial tool — not just a showcase."
             ]
           }
         ],
-        "closing": "Salir a la naturaleza no tiene que ser complicado para sentirse verdadero. A veces lo más simple es lo que permite volver, una y otra vez, sin presión y con ganas."
+        "closing": "Trust isn't fully explained in one paragraph — it's perceived. And online, it's designed on purpose. If you want a site that truly represents your business, book a call with INZAID and we'll review structure, messaging, and enterprise web design focused on trust and conversion."
       },
-      "trekking-facil-espana": {
-        "title": "Top 10 trails fáciles para trekking en España",
-        "excerpt": "Senderos accesibles, distancias razonables y ritmo tranquilo para empezar.",
-        "subtitle": "Trekking fácil",
-        "intro": "España es uno de los países más fáciles para empezar a caminar al aire libre. Hay senderos bien marcados, distancias razonables y opciones para todos los ritmos. No hace falta irse a la alta montaña ni tener experiencia previa. Estos son algunos de los trails más accesibles para caminar tranquilo y disfrutar.",
+      "negocios-sobreviviran-proxima-decada": {
+        "title": "The Businesses That Will Survive the Next Decade",
+        "excerpt": "Most companies are not losing to competitors. They are losing to complexity. Why the next decade belongs to coherent digital systems, not fragmented operations.",
+        "subtitle": "Modern businesses are no longer defined only by digital presence. They are becoming living digital infrastructure.",
+        "heroImage": "/assets/images/blog/inzaid-hero-1280.png",
+        "intro": "Most companies are not losing to competitors. They are losing to complexity. There was a time when having a website was enough. Then came social media, paid ads, mobile-first design, content systems, automation, and now artificial intelligence. The modern business is no longer a company with a digital presence. It is a living digital infrastructure. And most businesses were never designed for that reality.",
         "sections": [
           {
-            "heading": "Trekking fácil",
+            "heading": "The invisible weight",
             "paragraphs": [
-              "Caminito del Rey (Málaga). Hoy está perfectamente acondicionado. Impone por las vistas, no por la dificultad.",
-              "Ruta de los Cahorros (Granada). Corta, entretenida y muy bien señalizada. Ideal para un día sin apuro.",
-              "Camino de Ronda (Costa Brava). Tramos costeros sencillos, con paradas naturales para descansar o meterse al agua.",
-              "Bosque de Irati – senderos principales (Navarra). Caminatas suaves, suelo estable y señalización clara."
-            ],
-            "image": "/assets/images/blog/easytrailspain/image.webp"
+              "Many companies appear modern from the outside. Clean logo. Good photography. Active Instagram account.",
+              "But internally, everything is fragmented. The website lives in one place. Customer communication in another. Sales somewhere else. Data nowhere.",
+              "Small inefficiencies become operational gravity. Over time, growth slows down not because the company lacks ambition — but because its systems cannot sustain momentum.",
+              "Modern business problems are increasingly architectural, not visual."
+            ]
           },
           {
-            "heading": "Opciones para caminar sin exigencia",
+            "heading": "Digital presence is becoming infrastructure",
             "paragraphs": [
-              "Ruta del Río Borosa (Jaén). Larga pero fácil. Se puede hacer por tramos.",
-              "Parque Natural de la Albufera (Valencia). Planos, accesibles y perfectos para caminar sin exigencia física.",
-              "Valle del Jerte – rutas cortas. Especialmente recomendables fuera de temporada alta.",
-              "Parque Natural del Delta del Ebro. Senderos planos, ideales para caminar tranquilo."
-            ],
-            "image": "/assets/images/blog/easytrailspain/image1.webp"
+              "A website used to function like a brochure. Now it behaves more like an operating system.",
+              "It manages communication, trust, sales, automation, customer flow, and brand perception. In many industries, the digital layer has become more important than the physical one.",
+              "The first interaction no longer happens in person. It happens through interfaces. And interfaces communicate more than information. They communicate precision, clarity, and capability.",
+              "A slow website creates doubt. A chaotic experience creates friction. A disconnected system creates silence. People feel digital instability immediately, even if they cannot explain it."
+            ]
           },
           {
-            "heading": "Caminar con calma",
+            "heading": "Automation is not about replacing humans",
             "paragraphs": [
-              "Montserrat – caminos bajos. Evitar las rutas técnicas y quedarse en los senderos principales.",
-              "Parque Nacional de Ordesa – accesos iniciales. Los primeros tramos son amplios y bien mantenidos.",
-              "Por qué funcionan. Porque no exigen ritmo, ni técnica, ni planificación compleja. Caminás, mirás alrededor y seguís."
-            ],
-            "image": "/assets/images/blog/easytrailspain/image2.webp"
+              "Most conversations around automation miss the point. The future is not about removing people. It is about removing repetition.",
+              "The companies growing fastest today are not necessarily larger. They are lighter. Less operational friction. Less manual movement. Less dependence on constant intervention.",
+              "Automation is becoming a form of design. Well-designed systems allow businesses to move calmly at scale. Without chaos. Without noise. Without burning energy on tasks that should already be invisible."
+            ]
+          },
+          {
+            "heading": "Artificial intelligence changes the speed of reality",
+            "paragraphs": [
+              "AI is not simply another software layer. It changes the pace at which businesses evolve.",
+              "Content creation accelerates. Research accelerates. Decision-making accelerates. Production accelerates.",
+              "But acceleration creates a new problem: most businesses are structurally too slow to absorb it. This is why many companies feel overwhelmed by AI instead of empowered by it.",
+              "The issue is rarely the technology itself. The issue is the absence of digital foundations capable of integrating new systems cleanly.",
+              "AI amplifies whatever already exists. If the structure is clear, growth becomes exponential. If the structure is chaotic, chaos scales too."
+            ]
+          },
+          {
+            "heading": "The future belongs to coherent systems",
+            "paragraphs": [
+              "The next generation of companies will not be defined only by branding, advertising, or trends. They will be defined by coherence.",
+              "A unified ecosystem where the website feels intentional, automation removes friction, communication feels aligned, design reflects clarity, and systems scale quietly in the background.",
+              "The strongest businesses of the future may appear simple from the outside. But underneath, they will operate like infrastructure: elegant, connected, and precise."
+            ]
+          },
+          {
+            "heading": "A different type of digital company",
+            "paragraphs": [
+              "INZAID was built around this idea. Not as a traditional agency, but as a long-term digital systems company focused on modern business evolution.",
+              "The goal is not simply to create websites. The goal is to design scalable digital environments capable of supporting growth, automation, intelligence, and clarity over time.",
+              "Because the future of business will not be built through isolated tools. It will be built through connected systems."
+            ]
           }
         ],
-        "closing": "Empezar por rutas simples no es elegir menos. Es elegir bien. El movimiento se vuelve natural, y el día se siente liviano. Eso es lo que hace que quieras salir otra vez."
+        "closing": "Technology is becoming invisible. The companies that adapt first will not necessarily be the loudest. They will be the clearest: the ones with fewer moving parts, better systems, calmer operations, and stronger digital foundations. In the coming years, digital presence will stop being a department. It will become the business itself. If your company is entering that transition, INZAID exists to help design the infrastructure behind it."
       },
-      "trekking-facil-francia": {
-        "title": "France is one of the easiest places to start walking outdoors and is not beacuse of the wine...",
-        "excerpt": "Well-kept trails and calm distances for a quiet day on foot.",
-        "subtitle": "Easy trekking",
-        "intro": "France has a vast, well‑maintained trail network. Many routes are designed for regular walkers, not mountaineers. Here, you do not need to go fast or far to have a good day outside.",
+      "your-website-is-part-of-your-reputation": {
+        "title": "Your Website Is Part of Your Reputation",
+        "excerpt": "Before anyone speaks to your company, they experience its interface. Why digital perception, friction, and coherence now shape trust as much as branding.",
+        "subtitle": "Before someone speaks to your company, they experience its interface.",
+        "heroImage": "/assets/images/blog/inzaid-hero-1280.png",
+        "intro": "Trust used to be built in person — a conversation, a storefront, a handshake. Now it begins in silence. A screen opens. A page loads. Someone observes your business for a few seconds. And in that moment, a decision is already forming.",
         "sections": [
           {
-            "heading": "Easy trails to start with",
+            "heading": "Digital Perception Happens Instantly",
             "paragraphs": [
-              "Gorges du Verdon, lower trails. Wide paths, open views, gentle elevation.",
-              "Normandy coastal path. Flat sections, clear signage, easy exit points if you get tired.",
-              "Lake Annecy trails. Ideal for walking without steep slopes.",
-              "Vosges Regional Park. Short routes, dense forest, clear wayfinding."
-            ],
-            "image": "/assets/images/blog/easytrailfrance/image.webp"
+              "Most people never analyze a website consciously. They feel it: the speed, the structure, the typography, the clarity, the friction.",
+              "A confusing experience creates uncertainty. A slow interface creates hesitation. An outdated design creates distance — not because users are overly critical, but because perception has become instinctive.",
+              "Modern consumers associate digital quality with operational quality. If the digital experience feels imprecise, they assume the business might be too."
+            ]
           },
           {
-            "heading": "Quiet routes with space to slow down",
+            "heading": "Reputation Is No Longer Built Only Through Branding",
             "paragraphs": [
-              "Stevenson Trail, first sections. History, nature, and reasonable distances.",
-              "Camargue nature trails. Flat ground and accessible all year.",
-              "Mont Saint‑Michel trails, dry zones. Easy walking without physical demand.",
-              "Parc National des Calanques, main routes. Choose the shorter marked access points."
-            ],
-            "image": "/assets/images/blog/easytrailfrance/image1.webp"
+              "For years, branding was treated as visual identity: a logo, a color palette, a slogan. But modern reputation behaves differently. It emerges from consistency.",
+              "How fast a website responds. How clean the navigation feels. How clearly information is presented. How seamless the interaction becomes.",
+              "Digital environments now shape emotional trust more than advertising campaigns. People trust what feels organized. They trust what feels intentional."
+            ]
           },
           {
-            "heading": "Walking without pressure",
+            "heading": "The New Storefront Is Invisible",
             "paragraphs": [
-              "Loire Valley rural paths. Gentle walks between villages.",
-              "Jura trails. Less crowded and very accessible.",
-              "The best part: you can walk without feeling like you are doing a sport. It is natural movement."
-            ],
-            "image": "/assets/images/blog/easytrailfrance/image2.webp"
+              "Many businesses still think of their website as a secondary asset — something static, something informational. But the role of a website has fundamentally changed. Today, it functions more like infrastructure.",
+              "It influences first impressions, purchasing confidence, perceived professionalism, customer retention, conversion behavior, and long-term brand memory.",
+              "In many industries, customers interact with the digital layer long before they interact with people. Sometimes they never interact with people at all. The experience itself becomes the company."
+            ]
+          },
+          {
+            "heading": "Friction Quietly Destroys Trust",
+            "paragraphs": [
+              "Trust rarely disappears dramatically. It fades through micro-friction: an interface that feels abandoned, broken responsiveness on mobile devices, inconsistent layouts, slow loading sections, confusing flows.",
+              "None of these elements seem catastrophic individually. Together, they create doubt. And doubt reduces action.",
+              "Modern users may never explain why they leave a website. But they feel when something lacks precision."
+            ]
+          },
+          {
+            "heading": "Design Is Becoming Behavioral",
+            "paragraphs": [
+              "The future of digital presence is not decoration. It is behavioral architecture.",
+              "Good design guides attention calmly. Good systems reduce cognitive effort. Good interfaces create emotional clarity.",
+              "This is why premium digital experiences feel different — not louder, but quieter. Everything unnecessary disappears. The interaction becomes fluid enough to feel natural. Almost invisible."
+            ]
+          },
+          {
+            "heading": "AI Will Increase the Importance of Trust",
+            "paragraphs": [
+              "Artificial intelligence is accelerating digital production: more websites, more content, more automation. But abundance changes perception.",
+              "When everything becomes easier to generate, authenticity becomes more visible. People begin searching for signals of coherence — signals that a company is real, structured, thoughtful, stable.",
+              "In this environment, digital presence becomes less about aesthetics alone and more about credibility architecture. The companies that stand out will not simply look modern. They will feel trustworthy at every layer."
+            ]
+          },
+          {
+            "heading": "A Website Reflects Operational Thinking",
+            "paragraphs": [
+              "Every digital interaction communicates something deeper than visuals. It reveals how a company thinks.",
+              "Structured systems communicate discipline. Clear communication reflects maturity. Elegant interfaces suggest operational clarity.",
+              "A chaotic digital presence often reflects internal fragmentation. A coherent one suggests stability. Customers notice this immediately — even unconsciously."
+            ]
+          },
+          {
+            "heading": "The Businesses People Trust Most Feel Calm",
+            "paragraphs": [
+              "The future of premium digital presence is not built through noise. It is built through clarity.",
+              "Interfaces that reduce friction. Systems that feel connected. Experiences that create confidence quietly.",
+              "This is where modern reputation is moving: toward calm precision."
+            ]
           }
         ],
-        "closing": "The day feels lighter when the trail is simple. You walk, look around, and keep going. That is enough."
+        "closing": "Your website is no longer a separate part of your business. It is part of your reputation, your credibility, your perceived value, and the decision people make before contacting you. In many cases, it becomes the first proof that your company understands the modern world — or the first signal that it does not. INZAID designs digital systems for businesses that understand this transition: not only to look modern, but to operate with clarity, trust, and long-term digital coherence."
       },
-      "trekking-facil-italia": {
-        "title": "The paths of the ancient Romans",
-        "excerpt": "Italy combines gentle routes with landscapes made for walking slowly.",
-        "subtitle": "Easy trekking",
-        "intro": "Italy brings together remarkable landscapes with routes designed for uncomplicated walking. Many trails link villages, lakes, and coasts, which makes them ideal for beginners.",
+      "modern-businesses-need-modern-systems": {
+        "title": "Modern Businesses Need Modern Systems",
+        "excerpt": "Growth becomes fragile when the structure behind it belongs to another era. Why fragmentation, not competition, is the quiet cost of outdated operations.",
+        "subtitle": "Growth becomes fragile when the structure behind it belongs to another era.",
+        "heroImage": "/assets/images/blog/inzaid-hero-1280.png",
+        "intro": "Many businesses still operate on systems designed for a slower world: separate tools, manual processes, disconnected communication, constant operational maintenance. At first, the friction feels manageable. Then growth arrives — and suddenly everything becomes heavier.",
         "sections": [
           {
-            "heading": "Easy trekking",
+            "heading": "Complexity Is Quiet",
             "paragraphs": [
-              "Cinque Terre, main trails. Choose the shorter, well‑maintained sections.",
-              "Lake Como, lakeside paths. Flat, accessible, and quietly beautiful.",
-              "Val di Funes, lower routes. Open landscape and simple walks.",
-              "Gargano National Park. Easy coastal paths."
-            ],
-            "image": "/assets/images/blog/easytrailitaly/image.webp"
-          },
-          {
-            "heading": "Routes with landscape and calm",
-            "paragraphs": [
-              "Dolomites, valley paths. Avoid elevation and stay on lower routes.",
-              "Path of the Gods (Amalfi, shorter sections). It impresses more by the views than the difficulty.",
-              "Lake Garda, marked trails. Many are flat or with gentle elevation.",
-              "Rural Tuscany, paths between towns. Walks without physical demand."
-            ],
-            "image": "/assets/images/blog/easytrailitaly/image1.webp"
-          },
-          {
-            "heading": "Walking without pressure",
-            "paragraphs": [
-              "Abruzzo National Park, family routes. Built for everyday walkers.",
-              "Sardinia coastal trails. Accessible and clearly marked.",
-              "Why Italy works so well. Because walking is part of the culture. The trails accompany rather than challenge."
-            ],
-            "image": "/assets/images/blog/easytrailitaly/image2.webp"
-          }
-        ],
-        "closing": "Easy trekking is not a step toward anything else. For many people, it is exactly what they want: walk, look, and return without feeling drained. That is nature too."
-      },
-      "atreverse-un-poco-mas": {
-        "title": "For those who dare to go a little further",
-        "excerpt": "Multi‑day trekking sounds complex, but it becomes simple with rhythm and order.",
-        "subtitle": "Multi‑day trekking",
-        "intro": "Multi‑day trekking often sounds harder than it is. In reality, many routes are designed for ordinary people: people who walk, get tired, rest, and keep going.",
-        "sections": [
-          {
-            "heading": "It is not walking harder, it is walking with more order",
-            "paragraphs": [
-              "You do not need to run, arrive first, or prove anything.",
-              "The goal is to keep a pace you can repeat each day, without spending everything on day one."
-            ],
-            "image": "/assets/images/blog/trekking/image5.webp"
-          },
-          {
-            "heading": "The difference is in the mind",
-            "paragraphs": [
-              "The main difference from a day hike is not in the legs, but in the mind.",
-              "Slower rhythm.",
-              "More frequent stops.",
-              "More even days.",
-              "The common mistake is to leave on day one as if it were a short hike. That is when early fatigue appears."
-            ],
-            "image": "/assets/images/blog/trekking/image6.webp"
-          },
-          {
-            "heading": "Choose routes built for multiple days",
-            "paragraphs": [
-              "To begin, look for:",
-              "Well‑marked trails.",
-              "Clear stages.",
-              "Easy access.",
-              "Options to shorten if needed.",
-              "Not every long trek is technical. Many are made to move without rush and sleep well."
-            ],
-            "image": "/assets/images/blog/trekking/image10.webp"
-          },
-          {
-            "heading": "What to bring (without overloading)",
-            "paragraphs": [
-              "On multi‑day trekking, every item is felt.",
-              "It helps to prioritize:",
-              "Clothes you can repeat.",
-              "Real warmth, not extra.",
-              "Simple food.",
-              "Water measured well.",
-              "What you do not use on the first day, you probably will not use later."
+              "Operational friction rarely appears dramatically. It accumulates silently: a delayed response, a duplicated task, a forgotten follow-up, an outdated workflow, a team waiting for information that already exists somewhere else.",
+              "The modern business loses more energy through fragmentation than through competition — not because people lack talent, but because the system itself creates resistance."
             ]
           },
           {
-            "heading": "Sleeping well is part of the plan",
+            "heading": "Traditional Structures Were Built for Stability",
             "paragraphs": [
-              "Walking tired is possible. Sleeping badly, not so much.",
-              "Make sure of:",
-              "Decent sleeping pad.",
-              "Bag suited to the climate.",
-              "Sheltered spot.",
-              "Sleeping well makes the next day start differently."
+              "Most operational models were designed around predictability: fixed schedules, linear communication, manual approvals, centralized control.",
+              "But modern business environments no longer move linearly. Information moves instantly. Customers expect immediacy. Teams operate across platforms, time zones, and devices.",
+              "The infrastructure supporting companies must evolve at the same speed as the environment surrounding them. Otherwise friction becomes structural."
+            ]
+          },
+          {
+            "heading": "Digital Infrastructure Is the New Foundation",
+            "paragraphs": [
+              "Technology is no longer an external layer added to the business. It is becoming the business itself: the website, the communication flow, the automation logic, the customer experience, the data structure.",
+              "Everything is connected now. And disconnected systems create invisible instability. A modern business cannot operate efficiently if every tool behaves like an isolated island."
+            ]
+          },
+          {
+            "heading": "The Problem Is Not Scale",
+            "paragraphs": [
+              "Many companies believe operational problems begin once they become large. But friction begins much earlier. Small inefficiencies multiply over time.",
+              "A process that wastes five minutes becomes hundreds of lost hours. A disconnected workflow becomes delayed decisions. A fragmented customer experience becomes reduced trust.",
+              "Growth amplifies structure. If the foundation lacks clarity, expansion increases pressure instead of momentum."
+            ]
+          },
+          {
+            "heading": "Automation Is Not About Speed Alone",
+            "paragraphs": [
+              "There is a misconception that automation exists only to make companies faster. But speed without structure creates chaos.",
+              "Modern systems are designed to create clarity. The goal is not simply acceleration — the goal is fluidity: reducing unnecessary movement, repetition, and operational noise.",
+              "The most advanced systems often feel invisible because they remove friction before it becomes visible."
+            ]
+          },
+          {
+            "heading": "Modern Companies Operate Like Ecosystems",
+            "paragraphs": [
+              "The future does not belong to businesses with the most tools. It belongs to businesses with the most coherent systems.",
+              "Where communication flows naturally. Where information remains connected. Where interfaces feel intentional. Where operations scale without constant intervention.",
+              "Modern infrastructure behaves less like software stacks and more like living ecosystems: adaptive, connected, quietly intelligent."
+            ]
+          },
+          {
+            "heading": "AI Will Expose Structural Weaknesses",
+            "paragraphs": [
+              "Artificial intelligence is accelerating every layer of business: content production, data analysis, communication, decision-making.",
+              "But AI also reveals structural inefficiencies faster than ever before. Businesses with fragmented systems struggle to integrate intelligence meaningfully.",
+              "The issue is rarely the technology itself. The issue is operational architecture. AI amplifies clarity — but it also amplifies chaos."
+            ]
+          },
+          {
+            "heading": "Simplicity Is Becoming a Competitive Advantage",
+            "paragraphs": [
+              "The future of business is not moving toward more visible complexity. It is moving toward elegant reduction: simpler workflows, cleaner systems, more intentional interfaces, less operational friction.",
+              "The companies that adapt successfully will not necessarily appear more complicated. They will appear calmer — because calm systems scale better."
+            ]
+          },
+          {
+            "heading": "A Different Kind of Digital Company",
+            "paragraphs": [
+              "INZAID exists for businesses entering this transition — not as a traditional agency focused only on aesthetics, but as a digital infrastructure company focused on long-term operational clarity.",
+              "Websites become systems. Automation becomes architecture. Design becomes behavioral. Technology becomes invisible.",
+              "The objective is not simply to modernize appearance. It is to modernize the way the business operates underneath."
             ]
           }
         ],
-        "closing": "The goal is not to finish fast. Multi‑day trekking works when you accept something simple: each day is a day. You do not rush ahead or make up for it. You walk, arrive, rest. And that is fine."
-      },
-      "camping-varios-dias-errores": {
-        "title": "Multi‑day camping: common mistakes and how to avoid them",
-        "excerpt": "Multiple nights ask for order, not more gear.",
-        "subtitle": "Multi‑day trekking",
-        "intro": "Sleeping one night while camping is easy. Sleeping several in a row asks for a bit more order. Not more gear, but better decisions.",
-        "sections": [
-          {
-            "heading": "Mistake 1: bringing too much “just in case”",
-            "paragraphs": [
-              "The classic. Extra clothes, utensils you never use, things that take space.",
-              "How to avoid it:",
-              "Think by days.",
-              "Choose pieces that serve more than one purpose.",
-              "Accept repeating.",
-              "Less weight, less fatigue."
-            ],
-            "image": "/assets/images/blog/trekking/image1.webp"
-          },
-          {
-            "heading": "Mistakes 2 and 3: food without a plan, constant disorder",
-            "paragraphs": [
-              "Improvising works for one night. After that it becomes uncomfortable.",
-              "How to avoid it:",
-              "Separate meals by day.",
-              "Prioritize simple foods.",
-              "Do not plan elaborate dishes.",
-              "Eating well is not eating complicated.",
-              "",
-              "When everything is mixed, everything feels heavier.",
-              "How to avoid it:",
-              "Use separate bags.",
-              "Keep the same place for each item.",
-              "Tidy a bit every morning.",
-              "Five minutes of order save many later."
-            ],
-            "image": "/assets/images/blog/trekking/image3.webp"
-          },
-          {
-            "heading": "Mistakes 4 and 5: ignoring the body, trying to do it all",
-            "paragraphs": [
-              "On longer outings, fatigue accumulates.",
-              "How to avoid it:",
-              "Stop before you are exhausted.",
-              "Sleep enough.",
-              "Eat even if you are not hungry.",
-              "Listening to the body is not slowing down, it is lasting.",
-              "",
-              "Too many plans end up weighing you down.",
-              "How to avoid it:",
-              "Leave open spaces.",
-              "Accept quieter days.",
-              "Do not fill every hour.",
-              "On multi‑day camping, rest counts too."
-            ],
-            "image": "/assets/images/blog/trekking/image11.webp"
-          }
-        ],
-        "closing": "More days do not mean more strain. In long trekking and in multi‑day camping, the key is the same: sustain the rhythm. It is not about making it harder. It is about making it possible. When that happens, enjoyment arrives on its own."
-      },
-      "ski-snowboard-centros-sin-limite": {
-        "title": "Ski and snowboard at resorts: enjoy without going to the limit",
-        "excerpt": "Resorts bring order to the day and let you enjoy without chasing extremes.",
-        "subtitle": "Ski and snowboard at resorts",
-        "intro": "For many people, ski and snowboard start and end at a resort. And there is nothing wrong with that. Marked runs, lifts, shelters, and services are designed so the day flows without surprises. You do not need to look for the extreme to have a good time.",
-        "sections": [
-          {
-            "heading": "The resort organizes the experience",
-            "paragraphs": [
-              "A resort removes many variables:",
-              "You know where you are.",
-              "You know where to go down.",
-              "You know where to stop.",
-              "That allows you to focus on what matters: sliding, resting, and going again.",
-              "For those who are not seeking risk, that structure adds a lot."
-            ],
-            "image": "/assets/images/blog/ski&snowboard/image1.webp"
-          },
-          {
-            "heading": "Choose runs that fit the day",
-            "paragraphs": [
-              "Not every run is for every day.",
-              "Green and blue runs to warm up.",
-              "Reds only if you have energy.",
-              "Avoid going down tired just “to try.”",
-              "Choosing well is part of the enjoyment.",
-              "",
-              "Fatigue arrives sooner than it seems. Cold, altitude, and constant effort take their toll.",
-              "Stop before you are exhausted.",
-              "Eat something even if you are not hungry.",
-              "Drink water, even in the cold.",
-              "A long day is not an endless day."
-            ],
-            "image": "/assets/images/blog/ski&snowboard/image3.webp"
-          },
-          {
-            "heading": "Comfortable gear and your own rhythm",
-            "paragraphs": [
-              "At resorts, comfort is what matters.",
-              "Boots that fit well, not too tight.",
-              "Layers that keep you warm without excess.",
-              "Goggles that do not bother you.",
-              "If something is uncomfortable, it gets worse as the hours pass.",
-              "",
-              "Snowboard and ski are not a competition.",
-              "You do not need to jump higher, go faster, or try runs you do not want.",
-              "Every run counts the same. Riding an easy run ten times can be better than suffering a hard one once.",
-              "",
-              "Knowing when to stop is part of the plan: when legs do not respond, when focus drops, when the cold starts to bite.",
-              "Go a bit further, not farther. Day by day, run by run.",
-              "No need to prove anything. No need to go to the limit.",
-              "For many people, that is exactly what they are looking for."
-            ],
-            "image": "/assets/images/blog/ski&snowboard/image11.webp"
-          }
-        ],
-        "closing": "Experiences are personal. What matters is that the day feels like yours, not imposed."
-      },
-      "primeros-centros-ski-europa": {
-        "title": "Recommended first ski resorts in Europe (for a calm start).",
-        "excerpt": "Resorts with easy runs, clear signage, and a calm pace to begin without pressure.",
-        "subtitle": "Ski and snowboard at resorts",
-        "intro": "Choosing your first ski resort makes a huge difference. Not all resorts are designed for beginners or for people who want to ski without pushing themselves. A good first resort is not the biggest or most famous. It is the one that structures the day, offers easy runs, and does not push you to go faster than you want.",
-        "sections": [
-          {
-            "heading": "Spain: easy starts",
-            "paragraphs": [
-              "Baqueira Beret — Official site: https://www.baqueira.es",
-              "Wide, well signposted, and with many progressive runs. You can start gently and stay there all day without getting bored.",
-              "Formigal — Official site: https://www.formigal-panticosa.com",
-              "A great balance of easy runs and services. Ideal for unhurried skiing and good breaks between runs.",
-              "Sierra Nevada — Official site: https://sierranevada.es",
-              "Accessible, sunny, and with long but friendly runs. A good option to combine ski and rest."
-            ],
-            "image": "/assets/images/blog/ski&snowboard/resort-europa/españa.webp"
-          },
-          {
-            "heading": "France: quiet, well connected resorts",
-            "paragraphs": [
-              "Les Gets — Official site: https://www.lesgets.com",
-              "Calm, family-friendly, and very beginner-oriented. Everything is close and well connected.",
-              "La Plagne — Official site: https://www.la-plagne.com",
-              "Lots of wide, long runs, ideal for building confidence without pressure.",
-              "Les Arcs — Official site: https://www.lesarcs.com",
-              "Choosing lower areas lets you ski comfortably without entering demanding zones."
-            ],
-            "image": "/assets/images/blog/ski&snowboard/resort-europa/francia.webp"
-          },
-          {
-            "heading": "Italy: relaxed rhythm and progressive pistes",
-            "paragraphs": [
-              "Val di Fassa — Official site: https://www.fassa.com",
-              "Quiet setting, progressive runs, and a relaxed pace. Great for learning without stress.",
-              "Livigno — Official site: https://www.livigno.eu",
-              "Consistent altitude, long and easy runs. Everything invites you to ski without hurry.",
-              "Cortina d'Ampezzo — Official site: https://www.cortina.dolomiti.org",
-              "Choose the right area and it is accessible even for beginners."
-            ],
-            "image": "/assets/images/blog/ski&snowboard/resort-europa/italia.webp"
-          },
-          {
-            "heading": "Austria: order and clear signage",
-            "paragraphs": [
-              "Saalbach — Official site: https://www.saalbach.com",
-              "Well organized, clear signage, and well-maintained runs.",
-              "Zell am See — Official site: https://www.zellamsee-kaprun.com",
-              "Perfect for combining gentle skiing and rest. Ideal for long days without pressure.",
-              "Mayrhofen — Official site: https://www.mayrhofen.at",
-              "Choosing beginner runs lets you progress calmly."
-            ],
-            "image": "/assets/images/blog/ski&snowboard/resort-europa/austria.webp"
-          }
-        ],
-        "closing": "What to look for in your first resort: plenty of green and blue runs, clear signage, services nearby, and simple access. That matters more than fame. Starting well means wanting to come back. A good first resort should not leave you exhausted or frustrated. It should leave you wanting another day. And when that happens, ski and snowboard stop being a challenge and become part of the plan."
-      },
-      "camping-fin-de-semana-basico": {
-        "title": "Do not tell me you forgot the...",
-        "excerpt": "The essentials for a comfortable weekend without carrying too much.",
-        "subtitle": "Weekend camping",
-        "intro": "A weekend camp does not need an endless list of items. In fact, the shorter the plan, the more sense it makes to bring only what is necessary. The goal is not to move house for two days, but to be comfortable without overthinking.",
-        "sections": [
-          {
-            "heading": "The basics for sleeping well",
-            "paragraphs": [
-              "<a href=\"/{{locale}}/products/gn-outdoor-001\">Easy‑to‑pitch tent</a>",
-              "<a href=\"/{{locale}}/products/gn-outdoor-008\">Sleeping pad or mat</a>",
-              "<a href=\"/{{locale}}/products/gn-outdoor-007\">Sleeping bag suited to the weather</a>",
-              "<a href=\"/{{locale}}/products/gn-outdoor-003\">Flashlight or headlamp</a>",
-              "It does not need to be the newest model. It needs to work."
-            ],
-            "image": "/assets/images/blog/banner01.webp"
-          },
-          {
-            "heading": "Clothes chosen well, not too many",
-            "paragraphs": [
-              "For two days, the key is to choose well, not to bring more.",
-              "One extra change.",
-              "A layer even in summer.",
-              "Comfortable shoes.",
-              "Something for rain.",
-              "Unused clothes end up taking space."
-            ],
-            "image": "/assets/images/blog/blog-hero.webp"
-          },
-          {
-            "heading": "Simple food that is easy to handle",
-            "paragraphs": [
-              "A weekend is not for cooking too much.",
-              "Meals that come together quickly.",
-              "Snacks.",
-              "Enough water.",
-              "Something warm in the morning.",
-              "Less cooking, more time outside."
-            ]
-          },
-          {
-            "heading": "Details that help",
-            "paragraphs": [
-              "They are not essential, but they make the experience more comfortable.",
-              "Sunscreen.",
-              "Repellent.",
-              "Trash bags.",
-              "Pocket knife or multitool.",
-              "Nothing rare, nothing technical."
-            ]
-          },
-          {
-            "heading": "Key idea",
-            "paragraphs": [
-              "If you are unsure about bringing something, you probably do not need it."
-            ]
-          }
-        ],
-        "closing": "A good weekend does not need much. The basics are enough when they work, and that is what lets the trip feel light."
-      },
-      "camping-fin-de-semana-relax": {
-        "title": "Time to relax, that’s it.",
-        "excerpt": "A short weekend works best without a schedule.",
-        "subtitle": "Weekend camping",
-        "intro": "A weekend camp does not need an agenda. It works precisely because there are no strict schedules. Even so, things always end up appearing to do.",
-        "sections": [
-          {
-            "heading": "Walking without a destination",
-            "paragraphs": [
-              "Most campgrounds have trails around them.",
-              "You do not need to cover miles. Sometimes a twenty‑minute walk already changes the air."
-            ]
-          },
-          {
-            "heading": "Read, look, do nothing",
-            "paragraphs": [
-              "It can sound unambitious, but it is not.",
-              "Reading for a while, sitting to look at the landscape, or simply staying still is often what you miss later."
-            ]
-          },
-          {
-            "heading": "Simple activities",
-            "paragraphs": [
-              "Fish even if nothing bites.",
-              "Put your feet in the water.",
-              "Play cards.",
-              "Cook without hurry.",
-              "It is not about filling time. It is about using it differently."
-            ]
-          },
-          {
-            "heading": "Night as the plan",
-            "paragraphs": [
-              "When the noise drops, the campground changes.",
-              "A long conversation, something warm to drink, or looking at the sky is usually enough."
-            ]
-          },
-          {
-            "heading": "Related products",
-            "paragraphs": [
-              "<a href=\"/{{locale}}/products/gn-outdoor-001\">Easy‑to‑pitch tent</a>",
-              "<a href=\"/{{locale}}/products/gn-outdoor-007\">Sleeping bag</a>",
-              "<a href=\"/{{locale}}/products/gn-outdoor-003\">Flashlight or headlamp</a>",
-              "<a href=\"/{{locale}}/products/gn-camping-survival-002\">Portable stove</a>"
-            ]
-          }
-        ],
-        "closing": "The best part of a short camp is the lack of pressure to make the most of it. Everything adds up."
-      },
-      "no-mires-para-arriba": {
-        "title": "Do not look up",
-        "excerpt": "A quiet night pause that needs nothing but a sky.",
-        "subtitle": "Weekend camping",
-        "intro": "One of the best parts of camping is something you do not plan: looking at the night sky. You do not need astronomy or a telescope.",
-        "sections": [
-          {
-            "heading": "Why you see more stars",
-            "paragraphs": [
-              "Far from cities there is less artificial light. That is why stars appear that we usually do not see.",
-              "After a few minutes, your eyes adjust and the sky changes."
-            ],
-            "image": "/assets/images/blog/dontlookup/dontlookup1.webp"
-          },
-          {
-            "heading": "The Milky Way",
-            "paragraphs": [
-              "If the sky is clear, you can often see a light band crossing the sky.",
-              "It is not a cloud. It is our galaxy seen from the inside."
-            ],
-            "image": "/assets/images/blog/dontlookup/dontlookup2.webp"
-          },
-          {
-            "heading": "Stars that are not stars",
-            "paragraphs": [
-              "Some points move slowly. They do not flicker.",
-              "They are usually satellites or space stations passing by."
-            ],
-            "image": "/assets/images/blog/dontlookup/dontlookup3.webp"
-          },
-          {
-            "heading": "Easy constellations to recognize",
-            "paragraphs": [
-              "The Big Dipper.",
-              "Orion, in winter.",
-              "The Southern Cross, depending on location.",
-              "You do not need to identify them all. One is enough."
-            ]
-          },
-          {
-            "heading": "A simple but real fact",
-            "paragraphs": [
-              "The light you see left those stars hundreds or thousands of years ago.",
-              "Thinking about it changes nothing, but it keeps you company."
-            ]
-          },
-          {
-            "heading": "Looking is enough",
-            "paragraphs": [
-              "Watching the sky while camping is not about learning.",
-              "It is about slowing down and looking up."
-            ]
-          }
-        ],
-        "closing": "The sky asks for nothing. Just a little silence and a look upward."
-      },
-      "apps-camping-fin-de-semana": {
-        "title": "Useful camping apps that actually help",
-        "excerpt": "A phone can be a quiet tool when it stays in its place.",
-        "subtitle": "Weekend camping",
-        "intro": "Camping is not about living in the past. A phone can be useful when it is used with intention: you take it out when needed, then it goes back to your pocket. These are a few apps that genuinely help on a weekend camp.",
-        "sections": [
-          {
-            "heading": "To see stars and constellations",
-            "paragraphs": [
-              "Star Walk 2",
-              "https://starwalk.space/",
-              "It is one of the simplest to use. Point your phone at the sky and it shows which stars, planets, or constellations you are looking at.",
-              "You do not need any astronomy knowledge. It works well even without signal, as long as GPS is on.",
-              "Good for:",
-              "Not guessing what you are seeing.",
-              "Understanding the sky without overthinking.",
-              "Sharing the moment with others."
-            ],
-            "image": "/assets/images/blog/appcamping/starwalk2.webp"
-          },
-          {
-            "heading": "Offline maps and trails",
-            "paragraphs": [
-              "Maps.me",
-              "https://maps.me/",
-              "Download the area map before you leave. It works offline and often shows trails, rural roads, and campsite access that other maps miss.",
-              "Useful for:",
-              "Finding nearby trails.",
-              "Getting back to camp without getting lost.",
-              "Moving calmly without depending on signal.",
-              "It is not for improvising adventures. It is for staying calm."
-            ],
-            "image": "/assets/images/blog/appcamping/maps.webp"
-          },
-          {
-            "heading": "Weather at a glance",
-            "paragraphs": [
-              "Windy",
-              "https://www.windy.com/",
-              "It is built for more technical use, but it is very useful when kept simple.",
-              "A quick look tells you:",
-              "If wind is coming.",
-              "If the night will cool down.",
-              "If rain is nearby.",
-              "Checking before pitching the tent can save you trouble."
-            ],
-            "image": "/assets/images/blog/appcamping/windy.webp"
-          },
-          {
-            "heading": "Night light without glare",
-            "paragraphs": [
-              "Torch (red‑light flashlight)",
-              "https://play.google.com/store/apps/details?id=com.devuni.flashlight",
-              "There are similar versions on iOS.",
-              "Red light matters in camp. It does not blind, does not disturb, and keeps your night vision.",
-              "Useful for:",
-              "Going to the bathroom.",
-              "Finding something without waking others.",
-              "Moving quietly.",
-              "Simple, but very useful."
-            ]
-          },
-          {
-            "heading": "Identify plants and surroundings",
-            "paragraphs": [
-              "Seek by iNaturalist",
-              "https://www.inaturalist.org/pages/seek_app",
-              "Point the camera at a plant, flower, or tree and it tells you what it is. It does not replace real knowledge, but it sparks curiosity.",
-              "Works well for:",
-              "Quiet walks.",
-              "Camping with kids.",
-              "Learning without effort."
-            ],
-            "image": "/assets/images/blog/appcamping/seek.webp"
-          },
-          {
-            "heading": "The phone as support, not the main event",
-            "paragraphs": [
-              "These apps are not for spending hours on a screen. They are for a short use, then the phone goes away.",
-              "You check a constellation. You glance at the weather. You find a trail.",
-              "Then you go back to what matters: being there."
-            ]
-          }
-        ],
-        "closing": "Used with intention, the phone does not pull you away from the experience. It helps you keep it simple."
-      },
-      "pesca-recreativa-apps-equipo": {
-        "title": "Recreational fishing: useful apps and simple gear to start",
-        "excerpt": "More time by the water, less pressure to get it right.",
-        "subtitle": "Recreational fishing",
-        "intro": "Recreational fishing is not a competition and not an exact science. Often it is just being near the water, casting a line, and seeing what happens. If something bites, great. If not, you were still outside. A small kit and a few simple tools are enough.",
-        "sections": [
-          {
-            "heading": "Apps that actually help when fishing calmly",
-            "paragraphs": [
-              "They do not replace experience, but they help you orient yourself and understand the environment.",
-              "For fishing spots and real experiences.",
-              "Fishbrain.",
-              "https://fishbrain.com/",
-              "It is an app where other anglers share catches, places, and moments. It does not guarantee anything, but it gives an idea of:",
-              "Which species show up in the area.",
-              "When people tend to go.",
-              "Where people usually fish from shore or river.",
-              "Useful for not arriving completely blind."
-            ],
-            "image": "/assets/images/blog/fishing/fishing2.webp"
-          },
-          {
-            "heading": "Weather and wind",
-            "paragraphs": [
-              "Windy.",
-              "https://www.windy.com/",
-              "In fishing, wind matters more than it seems. With Windy you can see whether it is better to go in the morning, wait, or change plans.",
-              "A quick look is enough:",
-              "Wind direction.",
-              "Intensity.",
-              "Changes through the day."
-            ]
-          },
-          {
-            "heading": "Offline maps and access points",
-            "paragraphs": [
-              "Maps.me.",
-              "https://maps.me/",
-              "Many good fishing spots are not signposted. With offline maps you can:",
-              "Find access to the water.",
-              "Get back without getting lost.",
-              "Locate rural roads.",
-              "It works well even without signal."
-            ]
-          },
-          {
-            "heading": "Simple gear for recreational fishing",
-            "paragraphs": [
-              "You do not need to invest much or know brands. To start, and for many people for good, this is enough.",
-              "The true basics:",
-              "A simple rod, telescopic or one‑piece.",
-              "A basic reel.",
-              "Pre‑rigged line or nylon.",
-              "Standard hooks.",
-              "Simple sinkers.",
-              "Nothing sophisticated. Nothing technical."
-            ],
-            "image": "/assets/images/blog/fishing/fishing1%20(1).webp"
-          },
-          {
-            "heading": "Things people often forget",
-            "paragraphs": [
-              "Cap or hat.",
-              "Sunscreen.",
-              "Water.",
-              "Something to sit on.",
-              "Trash bag.",
-              "Fishing comfortably changes the experience."
-            ]
-          },
-          {
-            "heading": "Where recreational fishing works best",
-            "paragraphs": [
-              "Calm rivers.",
-              "Lakes.",
-              "Reservoirs.",
-              "Sea coast in quiet areas.",
-              "You do not need to go far or find extreme places. The more accessible, the easier it is to return."
-            ]
-          },
-          {
-            "heading": "Fishing as an excuse",
-            "paragraphs": [
-              "In recreational fishing, the result is not always what matters. What matters is the time outside, the silence, the wait.",
-              "Casting the line is only the excuse. If something bites, great. If not, it was still worth it."
-            ]
-          },
-          {
-            "heading": "Related products",
-            "paragraphs": [
-              "<a href=\"/{{locale}}/products/gn-fishing-001\">Basic telescopic rod</a>",
-              "<a href=\"/{{locale}}/products/gn-fishing-eq-007\">Spinning reel</a>",
-              "<a href=\"/{{locale}}/products/gn-fishing-eq-006\">Fishing pliers</a>"
-            ]
-          }
-        ],
-        "closing": "Recreational fishing does not need more. A quiet place, simple gear, and time outside are enough."
-      },
-      "snorkel-diving-familia-europa": {
-        "title": "Family snorkel and diving: calm places to start in Europe",
-        "excerpt": "Clear water, easy access, and a relaxed pace for families.",
-        "subtitle": "Family snorkel and diving",
-        "intro": "Snorkeling is one of those activities that does not ask for much. A bit of clear water, basic gear, and the will to float and look down. No prior experience or training is needed. That is why it works so well for families. Everyone goes at their own pace, without pressure.",
-        "sections": [
-          {
-            "heading": "Spain",
-            "paragraphs": [
-              "Spain has very different coastlines, but several areas are ideal for calm snorkeling.",
-              "Costa Brava, Catalonia. Small coves, clear water, and rocky bottoms. You can walk in from the beach and there is already plenty to see.",
-              "Menorca. Probably one of the best places for family snorkeling. Sheltered beaches, low swell, and steady visibility.",
-              "Canary Islands, protected zones. On calm beaches without strong wind, marine life appears close to shore.",
-              "Why Spain works. Easy access, nearby services, and many family‑friendly beaches."
-            ],
-            "image": "/assets/images/blog/snorkeling/image.webp"
-          },
-          {
-            "heading": "France",
-            "paragraphs": [
-              "France is not the first place people think of for snorkeling, but it has well‑kept areas.",
-              "Côte d’Azur. Clear water and protected coves, best outside peak season.",
-              "Calanques, Marseille. Shore entries, rocky bottoms, and good visibility on calm days.",
-              "Corsica. Wide beaches and transparent water. A strong option for families.",
-              "The best of France. Protected zones, less crowding at certain times, and well‑preserved natural settings."
-            ],
-            "image": "/assets/images/blog/snorkeling/image1.webp"
-          },
-          {
-            "heading": "Italy",
-            "paragraphs": [
-              "Italy combines something key for family snorkeling: easy access, clear water, and a calm beach culture.",
-              "Sardinia. One of the best options in the Mediterranean. Shallow beaches and visible bottoms from shore.",
-              "Sicily, less urban areas. Very good snorkeling in quiet coves, especially away from large cities.",
-              "Cinque Terre, specific zones. Short, protected stretches where you can enter from the coast.",
-              "Why Italy works so well. The pace is relaxed and no one expects you to do more than you want."
-            ],
-            "image": "/assets/images/blog/snorkeling/image2.webp"
-          },
-          {
-            "heading": "Basic gear for family snorkeling",
-            "paragraphs": [
-              "You do not need much, but you do need the right basics.",
-              "A mask that fits well.",
-              "A simple snorkel.",
-              "Short fins, optional.",
-              "Sunscreen.",
-              "A UV shirt if the sun is strong.",
-              "Nothing technical, nothing complicated."
-            ],
-            "image": "/assets/images/blog/snorkeling/image3.webp"
-          },
-          {
-            "heading": "Simple rules that help",
-            "paragraphs": [
-              "Choose days without wind.",
-              "Avoid areas with currents.",
-              "Do not touch wildlife or the seabed.",
-              "Enter and exit through clear zones.",
-              "The goal is not to explore more, but to feel comfortable."
-            ],
-            "image": "/assets/images/blog/snorkeling/image4.webp"
-          },
-          {
-            "heading": "Snorkeling as a plan",
-            "paragraphs": [
-              "With family, snorkeling is not about achieving something. It is an excuse to be in the water, float, and share the moment.",
-              "Ten minutes is enough. Then you go back to the beach.",
-              "And that counts too."
-            ],
-            "image": "/assets/images/blog/snorkeling/image5.webp"
-          }
-        ],
-        "closing": "Family snorkeling asks for little more than calm water and shared time. That is enough."
-      },
-      "snorkel-familia-equipo-errores": {
-        "title": "Family snorkeling: simple gear and common mistakes to avoid",
-        "excerpt": "With basic gear and a few simple choices, everything feels easier.",
-        "subtitle": "Family snorkel and diving",
-        "intro": "Snorkeling is easy, but that does not mean it is all the same. With simple gear chosen well and a few common mistakes avoided, the experience changes a lot. It is not about doing it perfectly. It is about doing it comfortably.",
-        "sections": [
-          {
-            "heading": "Simple gear that is enough",
-            "paragraphs": [
-              "You do not need expensive kits or technical gear. For calm snorkeling, this is enough.",
-              "Mask. The most important piece. It has to fit the face well. Brand does not matter. Leaks do.",
-              "A simple trick: try it without the strap. If it stays in place, it fits.",
-              "A basic snorkel. The simpler the better. Tubes with many valves are often more uncomfortable for beginners.",
-              "A straight, classic snorkel is enough.",
-              "Short fins, optional. They help you move with less effort, but can be tiring if you are not used to them.",
-              "For families, short and soft fins are better.",
-              "A UV shirt or tee. It protects from sun and chafing, especially for kids or longer sessions."
-            ],
-            "image": "/assets/images/products/gn-water-007/gallery/gallery.webp"
-          },
-          {
-            "heading": "Common mistakes worth avoiding",
-            "paragraphs": [
-              "Choosing any day just because it is sunny. Sun is not the most important thing. Wind and swell matter more. A cloudy but calm day is better than a sunny day with wind.",
-              "Going too far from shore. For family snorkeling, the rule is simple: if you cannot stand, you do not need to go further. Most of what is interesting is close.",
-              "Expecting too much. Sometimes people enter the water expecting a documentary. That creates frustration.",
-              "In calm snorkeling, a short look is enough. If there is something, great. If not, that is fine too.",
-              "Using uncomfortable gear because it is already bought. If the mask hurts or leaks, it is not enjoyable. Better to change it or skip it that day.",
-              "Skipping breaks. Floating is more tiring than it seems. Get out, sit, drink water, and go back in when it feels right."
-            ],
-            "image": "/assets/images/products/gn-water-007/gallery/gallery1.webp"
-          },
-          {
-            "heading": "A simple tip almost no one says",
-            "paragraphs": [
-              "Snorkeling is not about swimming a lot. It is about floating calmly.",
-              "Move slowly, breathe evenly, and look without hurry. That alone changes everything.",
-              "Less gear, fewer problems. The simpler the gear, the fewer things can go wrong.",
-              "And when something is not perfect, it is fine.",
-              "Family snorkeling is not an activity you have to do well. It is an excuse to be in the water together.",
-              "And that is enough."
-            ],
-            "image": "/assets/images/products/gn-water-007/gallery/gallery2.webp"
-          }
-        ],
-        "closing": "With simple gear and clear choices, snorkeling feels comfortable. That is what makes everyone want to go back in."
+        "closing": "Modern businesses require more than digital presence. They require digital coherence. The future belongs to companies capable of reducing friction while increasing clarity — because in the next era of business, the strongest systems will not feel louder. They will feel seamless. INZAID builds modern digital systems for companies designed to grow with precision, clarity, and long-term scalability."
       }
     }
   },
@@ -1649,6 +1324,15 @@
         "gafas-ski-snow": "Ski and snow goggles",
         "precio-vs-calidad": "Price vs quality",
         "que-mirar-antes-de-comprar": "What to check before buying"
+      }
+    },
+    "empresa": {
+      "title": "Corporate / Business",
+      "subtopics": {
+        "web-corporativa": "Corporate websites",
+        "ecommerce": "Ecommerce",
+        "contenido-blog": "Content and blog",
+        "posicionamiento": "Positioning"
       }
     }
   },
@@ -1703,6 +1387,40 @@
         "",
         "Because going serious also means knowing when not to go."
       ]
+    },
+    "empresa": {
+      "title": "Corporate / Business",
+      "seoTitle": "Corporate sites, ecommerce, and content: articles for serious brands",
+      "description": "Articles on enterprise web design, ecommerce, blogs, and digital presence focused on trust, clarity, and conversion.",
+      "manifesto": [
+        "This section gathers articles for companies and brands that need a website aligned with their standard.",
+        "It is not loose theory: it is about structure, messaging, design, and how the digital experience prepares sales and reputation.",
+        "",
+        "From first impression to checkout details, the thread is order, honesty, and coherence with what you sell."
+      ]
+    }
+  },
+  "blogPostPage": {
+    "defaultCategory": "Insights",
+    "readingTimeLabel": "{minutes} min read",
+    "tocTitle": "Contents",
+    "relatedTitle": "Related posts",
+    "imageAlt": "Article image",
+    "ctaEyebrow": "Web project",
+    "ctaTitle": "Let's turn this insight into measurable growth.",
+    "ctaText": "We design premium web experiences for brands that want to communicate clearly and convert more.",
+    "ctaButton": "Open consultation",
+    "modal": {
+      "title": "Let's talk about your project",
+      "subtitle": "Share what you need and we will reply with a clear proposal.",
+      "name": "Name and company",
+      "email": "Email",
+      "message": "Tell us about your project",
+      "submit": "Send",
+      "sending": "Sending...",
+      "success": "Message sent successfully.",
+      "error": "We could not send your message. Please try again.",
+      "close": "Close"
     }
   },
   "categories": {
@@ -1797,14 +1515,6 @@
       "whatsapp": {
         "label": "Contact via WhatsApp",
         "hint": "We coordinate payment via message"
-      },
-      "paypal": {
-        "label": "PayPal",
-        "hint": "Pay securely with PayPal"
-      },
-      "paypal_pending": {
-        "label": "PayPal (coming soon)",
-        "hint": "We will send you the payment link"
       }
     },
     "orderSummary": "Order summary",
@@ -1818,6 +1528,40 @@
     "confirmOrder": "Confirm order",
     "confirming": "Confirming...",
     "terms": "By confirming your order, you accept our terms and conditions"
+  },
+  "authPage": {
+    "loading": "Loading...",
+    "back": "Back"
+  },
+  "authForm": {
+    "tabs": {
+      "login": "Log in",
+      "register": "Create account"
+    },
+    "heading": {
+      "login": "Welcome back",
+      "register": "Create your account"
+    },
+    "subtitle": {
+      "login": "Log in to view orders and save your data",
+      "register": "Create your account to speed up future purchases"
+    },
+    "fields": {
+      "name": "Name",
+      "email": "Email",
+      "password": "Password"
+    },
+    "placeholders": {
+      "name": "Your name",
+      "email": "you@email.com"
+    },
+    "actions": {
+      "login": "Log in",
+      "register": "Create account"
+    }
+  },
+  "productExtras": {
+    "title": "Technical details",
+    "imageAlt": "{{title}} - Technical detail {{index}}"
   }
 }
-

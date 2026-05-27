@@ -19,8 +19,6 @@ export async function generateMetadata({
     pathByLocale: {
       en: `/en/${LEGAL_SLUGS.privacy.en}`,
       es: `/es/${LEGAL_SLUGS.privacy.es}`,
-      fr: `/fr/${LEGAL_SLUGS.privacy.fr}`,
-      it: `/it/${LEGAL_SLUGS.privacy.it}`,
     },
   });
 }

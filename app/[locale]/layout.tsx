@@ -1,3 +1,4 @@
+import { Suspense } from "react";
 import { notFound } from "next/navigation";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
@@ -5,8 +6,12 @@ import { LocaleProvider } from "@/components/i18n/LocaleProvider";
 import { getMessages } from "@/lib/i18n/messages";
 import { locales, type Locale } from "@/lib/i18n/config";
 import CookieConsent from "@/components/CookieConsent";
-import RegistrationCTA from "@/components/RegistrationCTA";
 import SmoothScroll from "@/components/SmoothScroll";
+import CursorFollower from "@/components/CursorFollower";
+
+export function generateStaticParams() {
+  return locales.map((locale) => ({ locale }));
+}
 
 export default async function LocaleLayout({
   children,
@@ -26,11 +31,13 @@ export default async function LocaleLayout({
   return (
     <LocaleProvider locale={locale as Locale} messages={messages}>
       <SmoothScroll />
-      <Header />
+      <CursorFollower />
+      <Suspense fallback={null}>
+        <Header />
+      </Suspense>
       {children}
       <CookieConsent />
       <Footer />
-      <RegistrationCTA />
     </LocaleProvider>
   );
 }

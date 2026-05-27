@@ -22,8 +22,6 @@ export async function generateMetadata({
     pathByLocale: {
       en: "/en/blog/equipo-outdoor",
       es: "/es/blog/equipo-outdoor",
-      fr: "/fr/blog/equipo-outdoor",
-      it: "/it/blog/equipo-outdoor",
     },
     ogImage: section?.image,
   });
@@ -56,6 +54,9 @@ export default async function BlogEquipoOutdoorPage({
       locale={locale}
       posts={posts}
       backLabel={messages.common.backToJournal}
+      sectionEyebrow={messages.blog.categoryPage.eyebrow}
+      subtopicsSrTitle={messages.blog.categoryPage.subtopicsSr}
+      postsSrTitle={messages.blog.categoryPage.postsSr}
     />
   );
 }

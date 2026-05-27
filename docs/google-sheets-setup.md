@@ -80,7 +80,7 @@ Content-Type: application/json
       "items": [...],
       "totalAmount": 150.00,
       "currency": "USD",
-      "paymentMethod": "paypal",
+      "paymentMethod": "manual",
       "status": "completed",
       "createdAt": "2024-01-15T10:00:00Z"
     }

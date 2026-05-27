@@ -31,8 +31,7 @@ export type Order = {
   address: Address;
   date: string;
   status: string;
-  paymentMethod?: "manual" | "whatsapp" | "paypal";
-  paypalOrderId?: string;
+  paymentMethod?: "manual" | "whatsapp";
 };
 
 type UserState = {
