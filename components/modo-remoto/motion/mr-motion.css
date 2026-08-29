@@ -1,0 +1,1113 @@
+/* Modo Remoto — utilidades de scroll motion (solo /modo-remoto) */
+
+.mode-remote-root {
+  --scroll-progress: 0;
+  --section-progress: 0;
+  --modo-remoto-header-offset: 5rem;
+  --mr-exit-space: clamp(80px, 12vh, 150px);
+  /* Contiene floats del Hero y tracks anchos sin crear scrollport vertical. */
+  overflow-x: clip;
+}
+
+@media (min-width: 1024px) {
+  .mode-remote-root {
+    --modo-remoto-header-offset: 5.5rem;
+  }
+}
+
+.mr-scroll-scene {
+  --scroll-progress: 0;
+}
+
+/* ─── Header: forma parte de la escena del Giro ───────────────────────── */
+
+/* Header fijo en el Hero. `--mr-header-retreat` solo sube al salir
+   hacia la 2ª sección; no vuelve a bajar mid-funnel. */
+.mr-header {
+  --mr-header-retreat: 0;
+  transform: translate3d(0, calc(var(--mr-header-retreat) * -110%), 0);
+  opacity: calc(1 - var(--mr-header-retreat));
+  pointer-events: auto;
+  will-change: transform, opacity;
+  transition: none;
+}
+
+.mr-header[data-mr-header-retracted="true"] {
+  visibility: hidden;
+  pointer-events: none;
+}
+
+/* Menú abierto: el Header vuelve a escena aunque el Giro ya no esté activo. */
+.mr-header[data-mr-header-menu="open"] {
+  --mr-header-retreat: 0 !important;
+  visibility: visible;
+  pointer-events: auto;
+  opacity: 1;
+  transform: none;
+}
+
+.mr-hero-v3 {
+  --mr-hero-progress: 0;
+  --hero-container-height: min(74vh, 760px);
+  --hero-container-min-height: 420px;
+  --hero-main-min-height: min(62vh, 680px);
+  --hero-main-radius: 1.85rem;
+  --hero-main-object-position: 50% 50%;
+  --hero-vertical-top: 6%;
+  --hero-vertical-right: -12px;
+  --hero-vertical-width: 29%;
+  --hero-vertical-max-width: 200px;
+  --hero-vertical-aspect: 4 / 5;
+  --hero-vertical-radius: 1.35rem;
+  --hero-vertical-object-position: 50% 50%;
+  --hero-small-bottom: -8px;
+  --hero-small-left: 8px;
+  --hero-small-width: 24%;
+  --hero-small-max-width: 165px;
+  --hero-small-aspect: 1 / 1;
+  --hero-small-radius: 1.2rem;
+  --hero-small-object-position: 50% 50%;
+  --mr-hero-float-radius: 1.75rem;
+  --hero-mobile-object-position: 50% 28%;
+  --hero-mobile-overlay-top: 0.55;
+  --hero-mobile-overlay-mid: 0.28;
+  --hero-mobile-overlay-bottom: 0.82;
+  --hero-copy-title-scale: 1.16;
+  --hero-copy-title-x: 0px;
+  --hero-copy-title-y: -52px;
+  --hero-copy-title-max-ch: 18ch;
+  --hero-copy-subtitle-scale: 1.68;
+  --hero-copy-subtitle-x: 0px;
+  --hero-copy-subtitle-y: 118px;
+  --hero-copy-cta-scale: 1.16;
+  --hero-copy-cta-x: 0px;
+  --hero-copy-cta-y: -20px;
+}
+
+/* Mobile: sin offsets de layout desktop (evitan copy cortado / desordenado). */
+@media (max-width: 767px) {
+  .mr-hero-v3 {
+    --hero-copy-title-scale: 1;
+    --hero-copy-title-x: 0px;
+    --hero-copy-title-y: 0px;
+    --hero-copy-title-max-ch: 14ch;
+    --hero-copy-subtitle-scale: 1;
+    --hero-copy-subtitle-x: 0px;
+    --hero-copy-subtitle-y: 0px;
+    --hero-copy-cta-scale: 1;
+    --hero-copy-cta-x: 0px;
+    --hero-copy-cta-y: 0px;
+  }
+
+  .mr-hero-layout__title,
+  .mr-hero-layout__subtitle,
+  .mr-hero-layout__cta {
+    transform: none;
+  }
+
+  .mr-hero-mobile-copy__title {
+    max-width: 14ch;
+    margin-inline: auto;
+    font-size: clamp(1.85rem, 8.2vw, 2.35rem) !important;
+    line-height: 1.05 !important;
+    letter-spacing: -0.035em;
+  }
+}
+
+.mr-hero-v3__collage-stage {
+  height: var(--hero-container-height);
+  min-height: var(--hero-container-min-height);
+}
+
+.mr-hero-v3__media-main,
+.mr-hero-v3__media-main-inner {
+  min-height: var(--hero-main-min-height);
+}
+
+.mr-hero-v3__media-main {
+  border-radius: var(--hero-main-radius);
+}
+
+.mr-hero-v3__media-vertical {
+  border-radius: var(--hero-vertical-radius);
+}
+
+.mr-hero-v3__media-small {
+  border-radius: var(--hero-small-radius);
+}
+
+.mr-hero-v3__media-vertical-inner {
+  aspect-ratio: var(--hero-vertical-aspect);
+}
+
+.mr-hero-v3__media-small-inner {
+  aspect-ratio: var(--hero-small-aspect);
+}
+
+.mr-hero-v3__media-image {
+  object-position: var(--hero-main-object-position);
+}
+
+.mr-hero-v3__media-image--vertical {
+  object-position: var(--hero-vertical-object-position);
+}
+
+.mr-hero-v3__media-image--small {
+  object-position: var(--hero-small-object-position);
+}
+
+.mr-hero-v3__mobile-bg {
+  object-position: var(--hero-mobile-object-position);
+}
+
+.mr-hero-v3__mobile-overlay {
+  background: linear-gradient(
+    to bottom,
+    rgba(17, 17, 15, var(--hero-mobile-overlay-top)),
+    rgba(17, 17, 15, var(--hero-mobile-overlay-mid)),
+    rgba(17, 17, 15, var(--hero-mobile-overlay-bottom))
+  );
+}
+
+/* Desktop — escena sticky + salida por scroll */
+.mr-hero-v3__scroll-scene {
+  --mr-hero-exit-runway-vh: 2.6;
+  --mr-hero-exit-hold: 0.015;
+  --mr-hero-warm-white: #f7f3ec;
+  --mr-hero-problema-bg: #11110f;
+  min-height: calc(
+    100svh + var(--mr-hero-exit-runway-vh) * 100svh - var(--modo-remoto-header-offset)
+  );
+  min-height: calc(
+    100dvh + var(--mr-hero-exit-runway-vh) * 100dvh - var(--modo-remoto-header-offset)
+  );
+  background-color: color-mix(
+    in srgb,
+    transparent calc((1 - var(--mr-hero-exit-bg, 0)) * 100%),
+    var(--mr-hero-problema-bg)
+  );
+}
+
+.mr-hero-v3__sticky-viewport {
+  position: sticky;
+  top: var(--modo-remoto-header-offset);
+  height: calc(100svh - var(--modo-remoto-header-offset));
+  height: calc(100dvh - var(--modo-remoto-header-offset));
+  overflow: visible;
+}
+
+.mr-hero-v3__collage-stage {
+  overflow: visible;
+}
+
+.mr-hero-v4__sticky-viewport {
+  top: 0;
+  height: 100svh;
+  height: 100dvh;
+}
+
+.mr-hero-v4__scroll-scene.mr-hero-v3__scroll-scene {
+  min-height: calc(100svh + var(--mr-hero-exit-runway-vh) * 100svh);
+  min-height: calc(100dvh + var(--mr-hero-exit-runway-vh) * 100dvh);
+}
+
+.mr-hero-v4__scrim {
+  background:
+    linear-gradient(
+      to bottom,
+      rgba(17, 17, 15, 0.52) 0%,
+      rgba(17, 17, 15, 0.38) 38%,
+      rgba(17, 17, 15, 0.62) 100%
+    ),
+    radial-gradient(circle at 50% 44%, rgba(17, 17, 15, 0.34) 0%, transparent 58%);
+}
+
+.mr-hero-v4__copy-glow {
+  background: radial-gradient(
+    ellipse at 50% 48%,
+    rgba(17, 17, 15, 0.42) 0%,
+    rgba(17, 17, 15, 0.18) 42%,
+    transparent 72%
+  );
+}
+
+/* Layout Hero (dev) — posición/escala del copy, sin pelear con exit transforms */
+.mr-hero-layout__title {
+  transform: translate3d(var(--hero-copy-title-x, 0px), var(--hero-copy-title-y, 0px), 0)
+    scale(var(--hero-copy-title-scale, 1));
+  transform-origin: center center;
+}
+
+/* El límite en `ch` vive en el h1: ahí el ch se calcula con la display font. */
+.mr-hero-layout__title-text {
+  max-width: var(--hero-copy-title-max-ch, 18ch);
+  margin-inline: auto;
+}
+
+.mr-hero-layout__subtitle {
+  transform: translate3d(var(--hero-copy-subtitle-x, 0px), var(--hero-copy-subtitle-y, 0px), 0)
+    scale(var(--hero-copy-subtitle-scale, 1));
+  transform-origin: center center;
+}
+
+.mr-hero-layout__cta {
+  transform: translate3d(var(--hero-copy-cta-x, 0px), var(--hero-copy-cta-y, 0px), 0)
+    scale(var(--hero-copy-cta-scale, 1));
+  transform-origin: center center;
+}
+
+.mr-hero-v4__float--left {
+  left: clamp(1rem, 2.5vw, 2.5rem);
+  top: 50%;
+  width: clamp(200px, 24vw, 360px);
+  transform: translate3d(0, -50%, 0);
+  opacity: 1;
+}
+
+.mr-hero-v4__float--right {
+  right: clamp(1rem, 2.5vw, 2.5rem);
+  top: 50%;
+  width: clamp(200px, 24vw, 360px);
+  transform: translate3d(0, -50%, 0);
+  opacity: 1;
+}
+
+.mr-hero-v4__float-inner--left,
+.mr-hero-v4__float-inner--right {
+  aspect-ratio: 2 / 3;
+  border-radius: var(--mr-hero-float-radius);
+}
+
+.mr-hero-v4__float-card {
+  border-radius: var(--mr-hero-float-radius);
+  box-shadow:
+    0 26px 60px -30px rgba(17, 17, 15, 0.58),
+    0 0 0 1px rgba(247, 243, 236, 0.14);
+}
+
+.mr-hero-v4__float-media {
+  transform: scale(1);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .mr-hero-v4__float-card {
+    transition: box-shadow 0.9s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  .mr-hero-v4__float-media {
+    will-change: transform, filter;
+    transition:
+      transform 2.2s cubic-bezier(0.16, 1, 0.3, 1),
+      filter 1.1s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  /* Shadow bloom: la sombra se abre y se difumina en vez de endurecerse. */
+  .mr-hero-v4__float-card:hover {
+    box-shadow:
+      0 56px 128px -40px rgba(17, 17, 15, 0.72),
+      0 18px 44px -22px rgba(17, 17, 15, 0.4),
+      0 0 0 1px rgba(247, 243, 236, 0.3);
+  }
+
+  .mr-hero-v4__float-card:hover .mr-hero-v4__float-media {
+    filter: brightness(1.05) saturate(1.04);
+  }
+
+  /* Ken Burns: deriva lenta, con dirección opuesta en cada card. */
+  .mr-hero-v4__float--left .mr-hero-v4__float-card:hover .mr-hero-v4__float-media {
+    transform: scale(1.06) translate3d(1.6%, -1.4%, 0);
+  }
+
+  .mr-hero-v4__float--right .mr-hero-v4__float-card:hover .mr-hero-v4__float-media {
+    transform: scale(1.06) translate3d(-1.6%, -1.4%, 0);
+  }
+}
+
+/* ─── El problema: escena editorial + track vertical de fotos ─────────── */
+
+.mr-pain {
+  /* La card manda: alto disponible acotado y ancho derivado de su proporción. */
+  --mr-pain-card-h: min(74vh, 780px);
+  --mr-pain-card-w: min(30vw, calc(var(--mr-pain-card-h) * 0.64));
+  --mr-pain-gap: clamp(18px, 2vw, 32px);
+  --mr-pain-peek: clamp(44px, 4.6vw, 92px);
+  --mr-lock-aside-width: 44%;
+  --mr-lock-aside-pad: clamp(1.5rem, 4.5vw, 6rem);
+  --mr-pain-panel-bg: #551c2a;
+  --mr-pain-panel-radius: clamp(48px, 3.8vw, 64px);
+  /*
+    El 100% se resuelve contra el track-area (ancho completo del viewport):
+    la card activa queda anclada a la derecha del panel y solo asoma un peek
+    de la siguiente.
+  */
+  --mr-pain-track-pad-start: max(
+    calc(var(--mr-lock-aside-width) + clamp(28px, 3vw, 56px)),
+    calc(100% - var(--mr-pain-card-w) - var(--mr-pain-gap) - var(--mr-pain-peek))
+  );
+  --mr-pain-track-pad-end: calc(var(--mr-pain-gap) + var(--mr-pain-peek));
+}
+
+/* Sin Header en escena, la escena ocupa el viewport completo. */
+.mr-pain .mr-scroll-lock-viewport {
+  top: 0;
+  height: 100svh;
+  height: 100dvh;
+}
+
+/*
+  Salida de escena: el runway posterior al recorrido horizontal se solapa con
+  la sección siguiente (margin negativo), así la escena se retira encima
+  mientras la próxima queda al descubierto.
+*/
+.mr-pain[data-mr-scene-exit="on"] {
+  --mr-pain-exit-runway: 100svh;
+  --mr-pain-exit-runway: 100dvh;
+  position: relative;
+  z-index: 2;
+  margin-bottom: calc(-1 * var(--mr-pain-exit-runway));
+  /* El fondo vive dentro de la escena para poder abrirse; `clip` no crea
+     contenedor de scroll, así el sticky del runway sigue funcionando. */
+  background: transparent;
+  overflow-x: clip;
+}
+
+.mr-pain[data-mr-scene-exit="on"] .mr-scroll-lock-section--snap {
+  min-height: calc(100svh + var(--mr-pain-exit-runway));
+  min-height: calc(100dvh + var(--mr-pain-exit-runway));
+}
+
+/* Fondo propio de la escena: al abrirse deja ver la sección de abajo. */
+.mr-pain .mr-scroll-lock-viewport::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  background: #fcfaf6;
+  opacity: calc(1 - var(--mr-lock-exit-bg, 0));
+}
+
+/* La placa editorial se retira completa, sin desarmar título ni subtítulo. */
+.mr-pain[data-mr-scene-exit="on"] .mr-scroll-lock-aside {
+  transform: translate3d(calc(var(--mr-lock-exit-move, 0) * -104%), 0, 0);
+  opacity: calc(1 - var(--mr-lock-exit-fade, 0));
+  will-change: transform, opacity;
+}
+
+/* Las slides suben en bloque conservando su posición horizontal. */
+.mr-pain[data-mr-scene-exit="on"] .mr-scroll-lock-track {
+  transform: translate3d(
+    var(--locked-horizontal-x, 0px),
+    calc(var(--mr-lock-exit-move, 0) * -72vh),
+    0
+  );
+  opacity: calc(1 - var(--mr-lock-exit-fade, 0));
+  will-change: transform, opacity;
+}
+
+/* Ya retirada, la escena no intercepta la sección revelada. */
+.mr-pain .mr-scroll-lock-section[data-scene-exiting="true"] .mr-scroll-lock-viewport {
+  pointer-events: none;
+}
+
+/* Capa editorial: cubre el track por la izquierda y solo redondea el
+   costado que se asoma sobre las slides. */
+.mr-pain .mr-scroll-lock-aside {
+  padding-inline: var(--mr-lock-aside-pad) clamp(1.5rem, 3vw, 3rem);
+  padding-block: clamp(1.5rem, 4vh, 3rem) clamp(4rem, 9vh, 6.5rem);
+  background: var(--mr-pain-panel-bg);
+  border-radius: 0 var(--mr-pain-panel-radius) var(--mr-pain-panel-radius) 0;
+  box-shadow:
+    1px 0 0 0 rgb(247 243 236 / 0.05),
+    24px 0 44px -30px rgb(35 10 17 / 0.6);
+}
+
+/* Mobile: misma capa editorial, a sangre y abierta hacia las cards. */
+.mr-pain-mobile-copy {
+  background: var(--mr-pain-panel-bg);
+  border-bottom-right-radius: clamp(36px, 11vw, 56px);
+}
+
+.mr-pain-copy {
+  max-width: 30rem;
+  /* Centro óptico: leve compensación hacia arriba del centro geométrico. */
+  transform: translate3d(0, -1.5vh, 0);
+}
+
+.mr-pain-copy__title {
+  color: #f5f2ec;
+}
+
+.mr-pain-copy__title-secondary {
+  color: rgb(245 242 236 / 0.84);
+}
+
+/* Tablet: el fallback vertical no usa panel burdeos; el título va sobre fondo claro. */
+@media (min-width: 768px) and (max-width: 1023px) {
+  .mr-pain-copy__title {
+    color: #11110f;
+  }
+
+  .mr-pain-copy__title-secondary {
+    color: rgb(17 17 15 / 0.78);
+  }
+}
+
+.mr-pain-word {
+  display: inline-block;
+  opacity: 0;
+  transform: translate3d(0, 0.36em, 0);
+  filter: blur(8px);
+  transition:
+    opacity 0.56s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.62s cubic-bezier(0.22, 1, 0.36, 1),
+    filter 0.56s cubic-bezier(0.22, 1, 0.36, 1);
+  transition-delay: var(--mr-word-delay, 0ms);
+}
+
+.mr-pain-accent {
+  opacity: 0;
+  transform: translate3d(0, 16px, 0);
+  transition:
+    opacity 0.7s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+  transition-delay: var(--mr-accent-delay, 400ms);
+}
+
+.mode-remote-root[data-mr-hero-handoff-ready="true"] .mr-pain-reveal .mr-pain-word,
+.mr-pain-reveal.is-visible .mr-pain-word {
+  opacity: 1;
+  transform: translate3d(0, 0, 0);
+  filter: blur(0);
+}
+
+.mode-remote-root[data-mr-hero-handoff-ready="true"] .mr-pain-reveal .mr-pain-accent,
+.mr-pain-reveal.is-visible .mr-pain-accent {
+  opacity: 1;
+  transform: translate3d(0, 0, 0);
+}
+
+.mr-pain-card {
+  position: relative;
+  display: flex;
+  height: 100%;
+  width: 100%;
+  flex-direction: column;
+  overflow: hidden;
+  border-radius: 1.75rem;
+  border: 1px solid rgb(247 243 236 / 0.1);
+  background: #15140f;
+  padding: clamp(0.9rem, 1.2vw, 1.35rem);
+  box-shadow: 0 34px 70px -44px rgb(17 17 15 / 0.55);
+  transition:
+    transform 0.65s cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 0.65s ease,
+    box-shadow 0.65s ease;
+}
+
+.mr-pain-card[data-active="false"] {
+  transform: scale(0.968);
+  border-color: rgb(247 243 236 / 0.06);
+  box-shadow: 0 20px 46px -38px rgb(17 17 15 / 0.4);
+}
+
+/*
+  Último tramo antes de quedar tapada por el panel. El ocultamiento real es
+  geométrico (panel encima); esto solo suaviza el borde de entrada.
+  `--mr-panel-cover` lo escribe el track por frame, sin tocar su translateX.
+*/
+.mr-scroll-lock-panel .mr-pain-card {
+  opacity: calc(1 - var(--mr-panel-cover, 0));
+  filter: blur(calc(max(0, var(--mr-panel-cover, 0) - 0.55) * 4.4px));
+}
+
+.mr-pain-card__media {
+  position: relative;
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow: hidden;
+  border-radius: 1.1rem;
+  background: rgb(247 243 236 / 0.05);
+}
+
+.mr-pain-card--stacked {
+  height: auto;
+}
+
+.mr-pain-card--stacked .mr-pain-card__media {
+  flex: 0 0 auto;
+  aspect-ratio: 4 / 5;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .mr-header {
+    transform: none;
+    opacity: 1;
+    will-change: auto;
+  }
+
+  .mr-header[data-mr-header-retracted="true"] {
+    visibility: hidden;
+    pointer-events: none;
+    opacity: 0;
+  }
+
+  .mr-pain-word,
+  .mr-pain-accent {
+    opacity: 1;
+    transform: none;
+    filter: none;
+    transition: none;
+  }
+
+  .mr-pain-copy {
+    transform: none;
+  }
+
+  .mr-pain-card {
+    transform: none;
+    transition: none;
+  }
+}
+
+
+.mr-hero-v3__media-exit {
+  will-change: transform, opacity;
+  transform-origin: center center;
+}
+
+.mr-hero-v3__sticky-backdrop {
+  background-color: color-mix(
+    in srgb,
+    transparent calc((1 - var(--mr-hero-exit-bg, 0)) * 100%),
+    var(--mr-hero-problema-bg)
+  );
+}
+
+@keyframes mr-hero-v3-media-main-in {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 22px, 0) scale(0.94);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+}
+
+@keyframes mr-hero-v3-media-secondary-in {
+  from {
+    opacity: 0;
+    transform: translate3d(var(--mr-hero-enter-x, 0), var(--mr-hero-enter-y, 0), 0) scale(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+}
+
+@keyframes mr-hero-v3-word-in {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 16px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes mr-hero-v3-copy-in {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 18px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+.mr-hero-v3__enter--main {
+  opacity: 0;
+  animation: mr-hero-v3-media-main-in 0.9s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.mr-hero-v3__enter--secondary-a {
+  --mr-hero-enter-x: 32px;
+  --mr-hero-enter-y: 0px;
+  animation: mr-hero-v3-media-secondary-in 0.85s cubic-bezier(0.22, 1, 0.36, 1) 0.2s forwards;
+  opacity: 0;
+}
+
+.mr-hero-v3__enter--secondary-b {
+  --mr-hero-enter-x: -24px;
+  --mr-hero-enter-y: 28px;
+  animation: mr-hero-v3-media-secondary-in 0.85s cubic-bezier(0.22, 1, 0.36, 1) 0.34s forwards;
+  opacity: 0;
+}
+
+.mr-hero-v3__word {
+  opacity: 0;
+  animation: mr-hero-v3-word-in 0.55s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.mr-hero-v3__copy-reveal {
+  animation: mr-hero-v3-copy-in 0.65s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+@media (min-width: 768px) {
+  .mr-hero-v3__scroll-hint-label {
+    color: rgb(247 243 236 / 0.78);
+    font-size: clamp(0.75rem, 0.65rem + 0.25vw, 0.875rem);
+    font-weight: 700;
+    letter-spacing: 0.18em;
+    text-shadow: 0 1px 12px rgb(17 17 15 / 0.45);
+    text-transform: uppercase;
+  }
+
+  .mr-hero-v3__scroll-hint-line {
+    height: 2px;
+    width: clamp(4.5rem, 5rem + 1vw, 6.5rem);
+    background: linear-gradient(
+      90deg,
+      rgb(247 243 236 / 0.85),
+      rgb(247 243 236 / 0.28)
+    );
+  }
+
+  .mr-hero-v4__bg-exit {
+    will-change: transform, opacity;
+    transform: scale(calc(1 + var(--mr-hero-exit-bg, 0) * 0.06));
+    opacity: calc(1 - var(--mr-hero-exit-bg, 0));
+  }
+
+  .mr-hero-v4__exit-title {
+    will-change: transform, opacity;
+    transform: translate3d(0, calc(var(--mr-hero-exit-title, 0) * -26vh), 0);
+    opacity: calc(1 - clamp(0, var(--mr-hero-exit-title, 0) / 0.6, 1));
+  }
+
+  .mr-hero-v4__exit-copy {
+    will-change: transform, opacity;
+    transform: translate3d(0, calc(var(--mr-hero-exit-copy, 0) * -20vh), 0);
+    opacity: calc(1 - clamp(0, var(--mr-hero-exit-copy, 0) / 0.72, 1));
+  }
+
+  .mr-hero-v4__copy-glow {
+    opacity: calc(1 - clamp(0, var(--mr-hero-exit-copy, 0) / 0.8, 1));
+  }
+
+  .mr-hero-v4__float--left {
+    transform: translate3d(calc(var(--mr-hero-exit-media, 0) * -72vw), -50%, 0)
+      scale(calc(1 + var(--mr-hero-exit-media, 0) * 0.03));
+    opacity: calc(1 - clamp(0, (var(--mr-hero-exit-media, 0) - 0.55) / 0.4, 1));
+  }
+
+  .mr-hero-v4__float--right {
+    transform: translate3d(calc(var(--mr-hero-exit-media, 0) * 72vw), -50%, 0)
+      scale(calc(1 + var(--mr-hero-exit-media, 0) * 0.03));
+    opacity: calc(1 - clamp(0, (var(--mr-hero-exit-media, 0) - 0.55) / 0.4, 1));
+  }
+
+  .mr-hero-v3__scroll-hint {
+    opacity: calc(1 - max(0, (var(--mr-hero-progress, 0) - var(--mr-hero-exit-hold, 0.015)) * 2.6));
+    transform: translate3d(0, calc(var(--mr-hero-progress, 0) * 12px), 0);
+  }
+
+  .mr-hero-v3__scroll-hint-arrow {
+    font-size: 1.125rem;
+    line-height: 1;
+    opacity: 0.85;
+  }
+
+  .mr-hero-v3__scroll-hint--overlay .mr-hero-v3__scroll-hint-label,
+  .mr-hero-v3__scroll-hint--mobile .mr-hero-v3__scroll-hint-label {
+    color: rgb(247 243 236 / 0.78);
+    text-shadow: 0 1px 12px rgb(17 17 15 / 0.45);
+  }
+
+  .mr-hero-v3__scroll-hint--overlay .mr-hero-v3__scroll-hint-line,
+  .mr-hero-v3__scroll-hint--mobile .mr-hero-v3__scroll-hint-line {
+    background: linear-gradient(
+      90deg,
+      rgb(247 243 236 / 0.85),
+      rgb(247 243 236 / 0.28)
+    );
+  }
+
+  .mr-hero-v3__exit-shell {
+    background-color: color-mix(
+      in srgb,
+      var(--mr-hero-warm-white) calc((1 - var(--mr-hero-exit-bg, 0)) * 100%),
+      var(--mr-hero-problema-bg)
+    );
+    opacity: calc(1 - clamp(0, (var(--mr-hero-exit-bg, 0) - 0.88) / 0.12, 1));
+  }
+
+  .mr-hero-v3__scroll-scene[data-hero-exiting="true"] .mr-hero-v3__copy {
+    position: relative;
+    z-index: 7;
+  }
+
+  .mr-hero-v3__scroll-scene[data-hero-exiting="true"] .mr-hero-v3__media-exit {
+    z-index: 8;
+  }
+
+  .mr-hero-v3__scroll-scene[data-hero-exiting="true"] .mr-hero-v3__media-card {
+    pointer-events: none;
+  }
+}
+
+.mr-pain-stack__card {
+  transform: translate3d(0, calc((1 - var(--card-progress)) * 40px), 0)
+    scale(calc(0.94 + var(--card-progress) * 0.06));
+  opacity: calc(0.35 + var(--card-progress) * 0.65);
+}
+
+.mr-pain-stack__card.is-active {
+  transform: translate3d(0, 0, 0) scale(1);
+  opacity: 1;
+  z-index: 10;
+}
+
+
+.mr-scroll-lock-section {
+  position: relative;
+  /* Contiene el track horizontal: sin esto el documento gana scrollbar-x. */
+  overflow-x: clip;
+  min-height: calc(100svh - var(--modo-remoto-header-offset) + var(--mr-exit-space));
+  min-height: calc(100dvh - var(--modo-remoto-header-offset) + var(--mr-exit-space));
+}
+
+/* Con snap al viewport la escena nunca puede medir menos que la pantalla:
+   así, alineada al top, no asoma la sección siguiente por abajo. */
+.mr-scroll-lock-section--snap {
+  min-height: max(
+    100svh,
+    calc(100svh - var(--modo-remoto-header-offset) + var(--mr-exit-space))
+  );
+  min-height: max(
+    100dvh,
+    calc(100dvh - var(--modo-remoto-header-offset) + var(--mr-exit-space))
+  );
+}
+
+.mr-scroll-lock-viewport {
+  position: sticky;
+  top: var(--modo-remoto-header-offset);
+  height: calc(100svh - var(--modo-remoto-header-offset));
+  height: calc(100dvh - var(--modo-remoto-header-offset));
+  display: flex;
+  flex-direction: column;
+  overflow: clip;
+  overflow: hidden;
+}
+
+.mr-scroll-lock-header {
+  flex: 0 0 auto;
+  max-height: 25%;
+  overflow: hidden;
+}
+
+/*
+  Composición en dos columnas: el track ocupa todo el viewport y la columna
+  fija se superpone encima. Así las cards pasan por debajo del panel en vez
+  de cortarse contra el borde de un contenedor.
+*/
+.mr-scroll-lock-viewport--split {
+  display: block;
+}
+
+.mr-scroll-lock-aside {
+  position: relative;
+  display: flex;
+  min-width: 0;
+  flex: 1 1 auto;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.mr-scroll-lock-viewport--split .mr-scroll-lock-track-area {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  overflow: hidden;
+}
+
+.mr-scroll-lock-viewport--split .mr-scroll-lock-aside {
+  position: absolute;
+  inset-block: 0;
+  left: 0;
+  z-index: 2;
+  width: var(--mr-lock-aside-width, 44%);
+  flex: 0 0 auto;
+}
+
+/* El indicador no participa del centrado óptico del copy. */
+.mr-scroll-lock-aside__progress {
+  position: absolute;
+  bottom: clamp(1.25rem, 3.5vh, 2.75rem);
+  left: var(--mr-lock-aside-pad, 2rem);
+  right: clamp(1.5rem, 3vw, 3rem);
+}
+
+.mr-scroll-lock-track-area {
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow: hidden;
+  overflow: clip;
+}
+
+.mr-scroll-lock-track {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  width: max-content;
+  height: 100%;
+  transform: translate3d(var(--locked-horizontal-x, 0px), 0, 0);
+}
+
+.mr-scroll-lock-panel {
+  flex: 0 0 auto;
+}
+
+.mr-scroll-lock-footer {
+  flex: 0 0 auto;
+}
+
+.mr-creators-scroll-lock-section {
+  position: relative;
+  min-height: calc(100svh - var(--modo-remoto-header-offset) + clamp(90px, 12vh, 150px));
+  min-height: calc(100dvh - var(--modo-remoto-header-offset) + clamp(90px, 12vh, 150px));
+}
+
+.mr-creators-scroll-lock-viewport {
+  position: sticky;
+  top: var(--modo-remoto-header-offset);
+  height: calc(100svh - var(--modo-remoto-header-offset));
+  height: calc(100dvh - var(--modo-remoto-header-offset));
+  overflow: clip;
+  overflow: hidden;
+}
+
+.mr-creators-scene {
+  --creators-progress: 0;
+  --samuel-progress: 0;
+  --transition-progress: 0;
+  --aguasanta-progress: 0;
+  --aguasanta-exit-progress: 0;
+  --together-progress: 0;
+  /* Aire inferior reservado para el indicador de actos. */
+  --mr-creators-chrome: clamp(4.5rem, 10vh, 7rem);
+}
+
+.mr-creators-scene__layer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding-bottom: var(--mr-creators-chrome);
+  will-change: transform, opacity, filter;
+}
+
+/*
+  Rack focus: la capa activa queda nítida y las anteriores pierden foco de
+  forma progresiva y reversible, ligada al progreso del scroll.
+*/
+.mr-creators-scene__layer--samuel {
+  z-index: 1;
+  /* Adelanta la pérdida de foco para que Aguasanta tome el relevo antes. */
+  --samuel-defocus: min(1, var(--transition-progress) * 1.35);
+  opacity: calc(
+    (1 - var(--samuel-defocus) * 0.72) * (1 - var(--together-progress) * 0.55)
+  );
+  transform: translate3d(calc(var(--transition-progress) * -7vw), 0, 0)
+    scale(calc(1 - var(--transition-progress) * 0.06));
+  filter: blur(calc(var(--samuel-defocus) * 10px + var(--together-progress) * 5px));
+}
+
+.mr-creators-scene__layer--aguasanta {
+  z-index: 2;
+  opacity: calc(
+    (var(--transition-progress) * 0.65 + var(--aguasanta-progress) * 0.85) *
+      (1 - var(--aguasanta-exit-progress) * 0.8)
+  );
+  transform: translate3d(calc((1 - var(--aguasanta-progress)) * 5vw), 0, 0)
+    scale(calc(0.94 + var(--aguasanta-progress) * 0.06 - var(--aguasanta-exit-progress) * 0.04));
+  /* Entra enfocándose y termina de aclararse antes de la mitad de su acto. */
+  filter: blur(
+    calc(
+      (1 - min(1, var(--aguasanta-progress) * 2.5)) * 3px +
+        var(--aguasanta-exit-progress) * 12px
+    )
+  );
+}
+
+.mr-creators-scene__layer--together {
+  z-index: 3;
+  opacity: var(--together-progress);
+  transform: scale(calc(0.94 + var(--together-progress) * 0.06));
+  filter: blur(calc((1 - min(1, var(--together-progress) * 1.35)) * 8px));
+}
+
+/*
+  Las medias se derivan de la altura útil de la escena en lugar de un aspect
+  fijo: así entran completas en laptops de poca altura, sin deformarse.
+*/
+.mr-creators-scene .mr-creators-act__media-main {
+  margin-inline: auto;
+  max-width: calc((100svh - var(--mr-creators-chrome) - 5rem) * 5 / 6);
+  max-width: calc((100dvh - var(--mr-creators-chrome) - 5rem) * 5 / 6);
+}
+
+.mr-creators-scene .mr-creators-together__media {
+  /* Descuenta copy + gap + aire para que la escena final no toque los bordes. */
+  max-width: min(
+    48rem,
+    calc((100svh - var(--mr-creators-chrome) - 19rem) * 16 / 9)
+  );
+  max-width: min(
+    48rem,
+    calc((100dvh - var(--mr-creators-chrome) - 19rem) * 16 / 9)
+  );
+}
+
+.mr-creators-scene__layer--samuel .mr-creators-act__media-main {
+  transform: translate3d(calc((1 - var(--samuel-progress)) * 52px), 0, 0)
+    scale(calc(0.93 + var(--samuel-progress) * 0.07));
+}
+
+.mr-creators-scene__layer--samuel .mr-creators-act__media-secondary {
+  transform: translate3d(calc((1 - var(--samuel-progress)) * -18px), 0, 0);
+}
+
+.mr-creators-scene__layer--samuel .mr-creators-act__copy {
+  transform: translate3d(0, calc((1 - var(--samuel-progress)) * 30px), 0);
+}
+
+.mr-creators-scene__layer--samuel .mr-creators-act__name-bg {
+  transform: translate3d(calc(var(--samuel-progress) * 12px), -50%, 0);
+}
+
+.mr-creators-scene__layer--samuel .mr-creators-act__tag {
+  opacity: calc(0.35 + var(--samuel-progress) * 0.65);
+}
+
+.mr-creators-scene__layer--aguasanta .mr-creators-act__media-main {
+  transform: translate3d(calc((1 - var(--aguasanta-progress)) * -52px), 0, 0)
+    scale(calc(0.93 + var(--aguasanta-progress) * 0.07));
+}
+
+.mr-creators-scene__layer--aguasanta .mr-creators-act__media-secondary {
+  transform: translate3d(calc((1 - var(--aguasanta-progress)) * 14px), 0, 0);
+}
+
+.mr-creators-scene__layer--aguasanta .mr-creators-act__copy {
+  transform: translate3d(0, calc((1 - var(--aguasanta-progress)) * 30px), 0);
+}
+
+.mr-creators-scene__layer--aguasanta .mr-creators-act__name-bg {
+  transform: translate3d(calc(var(--aguasanta-progress) * -10px), -50%, 0);
+}
+
+.mr-creators-scene__layer--aguasanta .mr-creators-act__tag {
+  opacity: calc(0.35 + var(--aguasanta-progress) * 0.65);
+}
+
+.mr-creators-scene__layer--together .mr-creators-together__media {
+  transform: translate3d(
+      calc((1 - var(--together-progress)) * -40px),
+      0,
+      0
+    )
+    scale(calc(0.95 + var(--together-progress) * 0.05));
+}
+
+.mr-creators-scene__layer--together .mr-creators-together__copy {
+  transform: translate3d(0, calc((1 - var(--together-progress)) * 24px), 0);
+  opacity: calc(0.4 + var(--together-progress) * 0.6);
+}
+
+.mr-creators-scene:not([data-active="true"]) .mr-creators-scene__layer {
+  will-change: auto;
+}
+
+.mr-pricing-card {
+  transform: translate3d(0, calc((1 - var(--scroll-progress)) * 48px), 0)
+    scale(calc(0.92 + var(--scroll-progress) * 0.08))
+    rotate(calc((1 - var(--scroll-progress)) * 2deg));
+  opacity: calc(0.7 + var(--scroll-progress) * 0.3);
+}
+
+.mr-final-cta__card {
+  transform: scale(calc(0.88 + var(--scroll-progress) * 0.12));
+  transform-origin: center center;
+}
+
+.mr-audience__positive {
+  transform: translate3d(calc((1 - var(--scroll-progress)) * -24px), 0, 0);
+}
+
+.mr-audience__negative {
+  transform: translate3d(calc((1 - var(--scroll-progress)) * 24px), 0, 0);
+}
+
+.mr-resources-row-a {
+  transform: translate3d(calc(var(--scroll-progress) * -80px), 0, 0);
+}
+
+.mr-resources-row-b {
+  transform: translate3d(calc(var(--scroll-progress) * 80px), 0, 0);
+}
+
+.mr-content-stack__item {
+  position: sticky;
+  transform: scale(calc(1 - var(--stack-index, 0) * 0.02));
+  transform-origin: top center;
+}
+
+.mr-faq-shell {
+  transform: scale(calc(0.96 + var(--scroll-progress) * 0.04));
+  transform-origin: top center;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .mr-hero-v3__copy,
+  .mr-hero-v4__bg-exit,
+  .mr-hero-v4__exit-title,
+  .mr-hero-v4__exit-copy,
+  .mr-hero-v4__copy-glow,
+  .mr-hero-v4__float-media,
+  .mr-hero-v3__media-card,
+  .mr-hero-v3__sticky-backdrop,
+  .mr-hero-v3__exit-shell,
+  .mr-hero-v3__word,
+  .mr-hero-v3__copy-reveal,
+  .mr-hero-v3__scroll-hint {
+    transform: none !important;
+    opacity: 1 !important;
+    animation: none !important;
+  }
+  .mr-pain-stack__card,
+  .mr-scroll-lock-track,
+  .mr-scroll-lock-panel,
+  .mr-creators-scene__layer,
+  .mr-creators-act__media-main,
+  .mr-creators-act__copy,
+  .mr-creators-together__media,
+  .mr-creators-together__copy {
+    transform: none !important;
+    opacity: 1 !important;
+    filter: none !important;
+  }
+  .mr-pricing-card,
+  .mr-final-cta__card,
+  .mr-audience__positive,
+  .mr-audience__negative,
+  .mr-resources-row-a,
+  .mr-resources-row-b,
+  .mr-content-stack__item,
+  .mr-faq-shell {
+    transform: none !important;
+    opacity: 1 !important;
+  }
+}
