@@ -112,7 +112,7 @@ export default function ModeRemoteHeader() {
           <Link
             href="/"
             className={[
-              "group absolute left-1/2 top-1/2 inline-flex shrink-0 -translate-x-1/2 -translate-y-1/2 rounded-lg outline-none focus-visible:ring-2 focus-visible:ring-mr-sky-blue focus-visible:ring-offset-2",
+              "group absolute left-1/2 top-1/2 inline-flex max-w-[min(11.5rem,calc(100%-7.75rem))] shrink-0 -translate-x-[62%] -translate-y-1/2 rounded-lg outline-none focus-visible:ring-2 focus-visible:ring-mr-sky-blue focus-visible:ring-offset-2 sm:max-w-none sm:-translate-x-1/2 lg:max-w-none",
               isHeroTheme ? "focus-visible:ring-offset-mr-soft-black/40" : "focus-visible:ring-offset-mr-warm-white",
             ].join(" ")}
             aria-label="Modo Remoto — inicio"
@@ -123,7 +123,7 @@ export default function ModeRemoteHeader() {
               width={186}
               height={22}
               className={[
-                "h-7 w-auto transition-transform duration-300 group-hover:scale-[1.03] sm:h-8",
+                "h-6 w-auto max-w-full transition-transform duration-300 group-hover:scale-[1.03] sm:h-7 lg:h-8",
                 isHeroTheme ? "brightness-0 invert" : "",
               ].join(" ")}
               priority
