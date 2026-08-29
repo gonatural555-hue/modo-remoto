@@ -114,7 +114,7 @@ export const MODE_REMOTE_SEO = {
 // ─── Configuración comercial ───────────────────────────────────────────────
 
 export const modeRemoteConfig = {
-  currentPrice: 16.99,
+  currentPrice: 18.99,
   regularPrice: 30,
   currency: "USD",
   checkoutUrl:
