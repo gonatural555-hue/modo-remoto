@@ -90,7 +90,7 @@ Usar esta lista antes de publicar la landing en producción. No marcar ítems co
 ## 12. Producción / Comercial
 
 - [ ] Precio regular USD 30 confirmado
-- [ ] Precio actual USD 16.99 confirmado
+- [ ] Precio actual USD 18.99 confirmado
 - [ ] Probar checkout Hotmart en dispositivo real
 - [ ] Probar WhatsApp con mensaje precargado
 - [ ] Confirmar soporte por chat incluido
